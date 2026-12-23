@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Atalanté — Custodi dell'equilibrio naturale</title>
+  <meta name="description" content="Atalanté: custodi dell'equilibrio naturale. Lotto n. 01 in verde e arancione con scritta gialla, CMS-ready e Stripe Payment Links." />
   <style>
     :root {
       --green: #183224;
@@ -11,71 +12,150 @@
       --orange: #b84a14;
       --orange-2: #dc621c;
       --yellow: #ffe600;
+      --yellow-soft: #fff066;
       --line: rgba(255, 230, 0, 0.35);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: var(--green);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, var(--green) 0%, #1d3b2b 58%, #282116 100%);
       color: var(--yellow);
-      line-height: 1.45;
+      line-height: 1.5;
     }
     a { color: var(--yellow); text-decoration: none; }
 
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.25rem; }
+
+    /* HEADER */
     header {
-      background: linear-gradient(90deg, var(--green), var(--orange));
+      background: linear-gradient(90deg, var(--green) 0%, var(--orange) 100%);
       border-bottom: 1px solid var(--line);
       position: sticky;
       top: 0;
-      z-index: 20;
+      z-index: 50;
     }
-    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 1.25rem; }
     .nav {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 1rem;
       padding: 0.85rem 0;
-      gap: 1rem;
     }
-    .brand { font-weight: 900; letter-spacing: 0.16em; text-transform: uppercase; }
-    .nav-links { display: flex; gap: 1.2rem; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; }
-
-    section { padding: 3rem 0; }
-    .head {
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 900;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    .brand svg { width: 32px; height: 32px; flex: 0 0 auto; }
+    .nav-links {
       display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 1rem;
-      margin-bottom: 1.5rem;
-      padding-bottom: 0.65rem;
-      border-bottom: 1px solid var(--line);
+      gap: 1.2rem;
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
     }
-    h1 { font-size: clamp(2rem, 4vw, 3rem); text-transform: uppercase; line-height: 1.05; }
-    h2 { font-size: clamp(1.35rem, 2.5vw, 1.9rem); text-transform: uppercase; }
+    .nav-links a:hover { color: var(--yellow-soft); text-decoration: underline; }
+    .pill {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.32rem 0.68rem;
+      border: 1px solid var(--yellow);
+      border-radius: 999px;
+      background: rgba(24, 50, 36, 0.82);
+      white-space: nowrap;
+    }
 
+    /* TRUST BAR */
+    .trust-bar {
+      background: var(--orange);
+      border-bottom: 1px solid var(--line);
+      text-align: center;
+      padding: 0.68rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    /* HERO */
     .hero {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: 1.08fr 0.92fr;
       gap: 1.5rem;
-      padding: 2.5rem 0;
+      padding: 2.8rem 0 2.2rem;
       align-items: center;
     }
-    .hero-copy { display: flex; flex-direction: column; gap: 1rem; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--yellow-soft);
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.06;
+      text-transform: uppercase;
+      margin: 0.45rem 0 0.85rem;
+    }
+    .hero-copy p { font-size: 0.98rem; max-width: 54ch; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
     .btn {
       display: inline-block;
-      padding: 0.75rem 1.2rem;
+      padding: 0.78rem 1.25rem;
       border: 1px solid var(--yellow);
       border-radius: 4px;
       font-size: 0.82rem;
       font-weight: 800;
       text-transform: uppercase;
+      letter-spacing: 0.06em;
     }
     .btn-orange { background: var(--orange-2); }
     .btn-green { background: var(--green-2); }
 
-    .steps, .kit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+    /* SECTIONS */
+    section { padding: 3rem 0; }
+    .head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--line);
+    }
+    h2 { font-size: clamp(1.38rem, 2.5vw, 1.95rem); text-transform: uppercase; }
+    .meta { font-size: 0.82rem; color: var(--yellow-soft); font-weight: 700; }
+
+    /* FILTERS */
+    .filters { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-bottom: 1.35rem; }
+    .filter-btn {
+      background: var(--green-2);
+      color: var(--yellow);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 0.45rem 0.85rem;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--orange-2);
+      border-color: var(--yellow);
+    }
+
+    /* GRIDS */
+    .steps, .kit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; }
     .prod-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
 
     .step, .card {
@@ -85,7 +165,7 @@
       display: flex;
       flex-direction: column;
     }
-    .step { padding: 1.35rem; gap: 0.45rem; }
+    .step { padding: 1.4rem; gap: 0.45rem; }
     .bg-green { background: var(--green-2); }
     .bg-orange { background: var(--orange); }
 
@@ -101,9 +181,9 @@
       position: absolute;
       top: 0.65rem;
       left: 0.65rem;
-      background: rgba(24, 50, 36, 0.9);
+      background: rgba(24, 50, 36, 0.92);
       border: 1px solid var(--yellow);
-      padding: 0.2rem 0.5rem;
+      padding: 0.22rem 0.52rem;
       border-radius: 3px;
       font-size: 0.68rem;
       font-weight: 800;
@@ -111,40 +191,124 @@
     }
 
     .card-body { padding: 1rem; display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
-    .meta { font-size: 0.8rem; opacity: 0.95; }
+    .card-title { font-size: 1rem; font-weight: 900; }
+    .variant-row { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; margin-top: 0.15rem; }
+    .swatch {
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid var(--line);
+      color: var(--yellow);
+      border-radius: 3px;
+      padding: 0.18rem 0.48rem;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    .swatch.active { border-color: var(--yellow); background: var(--orange-2); }
+
     .foot {
       margin-top: auto;
-      padding-top: 0.7rem;
+      padding-top: 0.72rem;
       border-top: 1px solid var(--line);
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 0.5rem;
     }
-    .price { font-weight: 900; font-size: 1.1rem; }
+    .price { font-weight: 900; font-size: 1.12rem; }
     .buy {
       background: var(--green);
       border: 1px solid var(--yellow);
-      padding: 0.48rem 0.8rem;
+      padding: 0.48rem 0.82rem;
       border-radius: 4px;
       font-size: 0.76rem;
       font-weight: 800;
       text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .card.bg-orange .buy { background: var(--green); }
+    .card.bg-green .buy { background: var(--orange-2); }
+
+    /* INFO & CMS BOX */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.15rem;
+    }
+    .info-card {
+      background: var(--green);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 1.3rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .info-card h3 { font-size: 0.9rem; text-transform: uppercase; }
+    .info-card p { font-size: 0.86rem; color: var(--yellow-soft); }
+
+    /* LEGAL MODAL / DRAWER */
+    dialog {
+      margin: auto;
+      max-width: 680px;
+      width: calc(100% - 2rem);
+      background: var(--green);
+      color: var(--yellow);
+      border: 1px solid var(--yellow);
+      border-radius: 6px;
+      padding: 1.5rem;
+    }
+    dialog::backdrop { background: rgba(0, 0, 0, 0.72); }
+    .dialog-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 0.65rem;
+      margin-bottom: 1rem;
+    }
+    .dialog-body { display: flex; flex-direction: column; gap: 0.7rem; font-size: 0.9rem; color: var(--yellow-soft); }
+    .close-btn {
+      background: var(--orange-2);
+      color: var(--yellow);
+      border: 1px solid var(--yellow);
+      border-radius: 4px;
+      padding: 0.35rem 0.7rem;
+      font-weight: 800;
+      cursor: pointer;
     }
 
+    /* FOOTER */
     footer {
       border-top: 1px solid var(--line);
-      padding: 2rem 0;
-      font-size: 0.82rem;
+      padding: 2.2rem 0;
+      font-size: 0.83rem;
       background: #12261b;
     }
-    .footer-grid { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      align-items: center;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .footer-links button {
+      background: none;
+      border: none;
+      color: var(--yellow);
+      font-size: 0.83rem;
+      font-weight: 700;
+      text-decoration: underline;
+      cursor: pointer;
+    }
 
-    @media (max-width: 960px) {
-      .hero, .steps, .kit-grid { grid-template-columns: 1fr; }
+    @media (max-width: 980px) {
+      .hero, .steps, .kit-grid, .info-grid { grid-template-columns: 1fr; }
       .prod-grid { grid-template-columns: repeat(2, 1fr); }
     }
-    @media (max-width: 560px) {
+    @media (max-width: 580px) {
       .nav-links { display: none; }
       .prod-grid { grid-template-columns: 1fr; }
     }
@@ -154,23 +318,37 @@
 
   <header>
     <div class="wrap nav">
-      <a href="#" class="brand">Atalanté</a>
+      <a href="#" class="brand">
+        <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="#ffe600" stroke-width="2.5" />
+          <path d="M20 8L30 30H25.5L23.3 25H16.7L14.5 30H10L20 8ZM18.3 21.2H21.7L20 16.5L18.3 21.2Z" fill="#ffe600" />
+        </svg>
+        <span>Atalanté</span>
+      </a>
       <nav class="nav-links">
         <a href="#sistema">Sistema</a>
         <a href="#kit">Kit</a>
         <a href="#catalogo">Catalogo</a>
+        <a href="#info">Info</a>
       </nav>
+      <span class="pill">Lotto n. 01 · 100 pz</span>
     </div>
   </header>
 
+  <div class="trust-bar">
+    Spedizione 24/48h (€6,90 · gratis &gt;€65) &nbsp;•&nbsp; Varianti Verde &amp; Arancione &nbsp;•&nbsp; Stripe Payment Links
+  </div>
+
   <main class="wrap">
+    <!-- HERO -->
     <section class="hero">
       <div class="hero-copy">
-        <h1>Custodi dell'equilibrio naturale.</h1>
-        <p>Calze (2), guanti (2), scaldacollo (1), maglia termica (2) e cura. Varianti verde e arancione con logo Atalanté.</p>
+        <span class="eyebrow">Atalanté · Custodi dell'equilibrio naturale</span>
+        <h1>Attrezzatura essenziale per freddo e campo.</h1>
+        <p>Sezione 01 Contatto con calze (2), guanti (2), scaldacollo (1) e maglie termiche (2); 02 Isolamento con pile e gilet; 03 Cura con olio canna liscia.</p>
         <div class="cta-row">
-          <a href="#kit" class="btn btn-orange">Vedi Kit</a>
-          <a href="#catalogo" class="btn btn-green">Vedi Catalogo</a>
+          <a href="#kit" class="btn btn-orange">Scopri i Kit</a>
+          <a href="#catalogo" class="btn btn-green">Vai al Catalogo</a>
         </div>
       </div>
 
@@ -178,231 +356,81 @@
         <div class="photo-box" style="background: var(--orange);">
           <svg viewBox="0 0 400 300" aria-label="Logo Atalanté">
             <rect width="400" height="300" fill="#b84a14" />
-            <circle cx="200" cy="125" r="56" fill="#183224" stroke="#ffe600" stroke-width="5" />
-            <path d="M200 84 L232 156 H213 L207 141 H193 L187 156 H168 Z" fill="#ffe600" />
-            <text x="200" y="218" text-anchor="middle" fill="#ffe600" font-size="34" font-weight="900" letter-spacing="8">ATALANTÉ</text>
-            <text x="200" y="248" text-anchor="middle" fill="#ffe600" font-size="13" font-weight="700" letter-spacing="3">LOTTO N. 01 · VERDE &amp; ARANCIONE</text>
+            <circle cx="200" cy="122" r="56" fill="#183224" stroke="#ffe600" stroke-width="5" />
+            <path d="M200 82 L232 154 H213 L207 139 H193 L187 154 H168 Z" fill="#ffe600" />
+            <text x="200" y="216" text-anchor="middle" fill="#ffe600" font-size="34" font-weight="900" letter-spacing="8">ATALANTÉ</text>
+            <text x="200" y="247" text-anchor="middle" fill="#ffe600" font-size="13" font-weight="700" letter-spacing="3">CONTATTO · ISOLAMENTO · CURA</text>
           </svg>
         </div>
       </div>
     </section>
 
-    <!-- 1. SISTEMA -->
+    <!-- 01. SISTEMA -->
     <section id="sistema">
       <div class="head">
         <h2>01 · Sistema</h2>
-        <span class="meta">Contatto · Isolamento · Cura</span>
+        <span class="meta">Architettura a 3 strati</span>
       </div>
       <div class="steps">
         <article class="step bg-green">
           <strong>01 · Contatto</strong>
-          <p>Calze (2 pesi), guanti (2 pesi) e scaldacollo (1 variante).</p>
+          <p>Calze (2), guanti (2), scaldacollo (1) e maglie termiche (2) a diretto contatto con pelle, piedi, mani e collo.</p>
         </article>
         <article class="step bg-orange">
           <strong>02 · Isolamento</strong>
-          <p>Maglia termica (2 varianti di peso) per salite e soste.</p>
+          <p>Pile (micropile) e gilet per trattenere il calore tra camminata, battuta e soste al freddo.</p>
         </article>
         <article class="step bg-green">
           <strong>03 · Cura</strong>
-          <p>Olio canna liscia e kit di rientro.</p>
+          <p>Olio canna liscia e kit di rientro per la manutenzione rapida dopo l'uscita.</p>
         </article>
       </div>
     </section>
 
-    <!-- 2. KIT -->
+    <!-- 02. KIT -->
     <section id="kit">
       <div class="head">
         <h2>02 · Kit Stagione</h2>
-        <span class="meta">Stripe Payment Links</span>
+        <span class="meta">Bundle pronti · Stripe Payment Links</span>
       </div>
-      <div class="kit-grid">
-        <article class="card bg-orange">
-          <div class="photo-box" style="background: var(--green-2);">
-            <span class="tag">Kit 1</span>
-            <svg viewBox="0 0 400 300">
-              <rect width="400" height="300" fill="#244a35" />
-              <rect x="80" y="65" width="240" height="145" rx="14" fill="#b84a14" stroke="#ffe600" stroke-width="4" />
-              <text x="200" y="132" text-anchor="middle" fill="#ffe600" font-size="28" font-weight="900">ATALANTÉ</text>
-              <text x="200" y="168" text-anchor="middle" fill="#ffe600" font-size="18" font-weight="800">KIT ALBA FREDDA</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <strong>Kit Alba Fredda</strong>
-            <span class="meta">Verde / Arancione</span>
-            <div class="foot">
-              <span class="price">€ 42</span>
-              <a class="buy" href="https://buy.stripe.com/KIT-1" target="_blank" rel="noopener">Compra</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card bg-green">
-          <div class="photo-box" style="background: var(--orange-2);">
-            <span class="tag">Kit 2</span>
-            <svg viewBox="0 0 400 300">
-              <rect width="400" height="300" fill="#dc621c" />
-              <rect x="80" y="65" width="240" height="145" rx="14" fill="#183224" stroke="#ffe600" stroke-width="4" />
-              <text x="200" y="132" text-anchor="middle" fill="#ffe600" font-size="28" font-weight="900">ATALANTÉ</text>
-              <text x="200" y="168" text-anchor="middle" fill="#ffe600" font-size="18" font-weight="800">SET INVERNO</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <strong>Set Inverno</strong>
-            <span class="meta">Verde / Arancione</span>
-            <div class="foot">
-              <span class="price">€ 89</span>
-              <a class="buy" href="https://buy.stripe.com/KIT-2" target="_blank" rel="noopener">Compra</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card bg-orange">
-          <div class="photo-box" style="background: var(--green);">
-            <span class="tag">Kit 3</span>
-            <svg viewBox="0 0 400 300">
-              <rect width="400" height="300" fill="#183224" />
-              <rect x="80" y="65" width="240" height="145" rx="14" fill="#b84a14" stroke="#ffe600" stroke-width="4" />
-              <text x="200" y="132" text-anchor="middle" fill="#ffe600" font-size="28" font-weight="900">ATALANTÉ</text>
-              <text x="200" y="168" text-anchor="middle" fill="#ffe600" font-size="18" font-weight="800">KIT RIENTRO</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <strong>Kit Rientro</strong>
-            <span class="meta">Verde / Arancione</span>
-            <div class="foot">
-              <span class="price">€ 39</span>
-              <a class="buy" href="https://buy.stripe.com/KIT-3" target="_blank" rel="noopener">Compra</a>
-            </div>
-          </div>
-        </article>
-      </div>
+      <div class="kit-grid" id="kit-grid"></div>
     </section>
 
-    <!-- 3. CATALOGO -->
+    <!-- 03. CATALOGO -->
     <section id="catalogo">
       <div class="head">
         <h2>03 · Catalogo</h2>
-        <span class="meta">Calze ×2 · Guanti ×2 · Scaldacollo ×1 · Termica ×2</span>
+        <span class="meta" id="catalog-count">10 articoli · Verde &amp; Arancione</span>
       </div>
-      <div class="prod-grid">
-        <article class="card bg-green">
-          <div class="photo-box" style="background: var(--orange);">
-            <span class="tag">Calze 1/2</span>
-            <svg viewBox="0 0 400 300">
-              <path d="M165 55 H235 V175 L295 205 L270 250 L165 215 Z" fill="#183224" stroke="#ffe600" stroke-width="5" />
-              <text x="200" y="145" text-anchor="middle" fill="#ffe600" font-size="20" font-weight="900">ATALANTÉ</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <strong>Calze Leggere</strong>
-            <span class="meta">Verde / Arancione</span>
-            <div class="foot"><span class="price">€ 19</span><a class="buy" href="https://buy.stripe.com/CALZE-1" target="_blank" rel="noopener">Compra</a></div>
-          </div>
-        </article>
 
-        <article class="card bg-orange">
-          <div class="photo-box" style="background: var(--green-2);">
-            <span class="tag">Calze 2/2</span>
-            <svg viewBox="0 0 400 300">
-              <path d="M165 55 H235 V175 L295 205 L270 250 L165 215 Z" fill="#b84a14" stroke="#ffe600" stroke-width="5" />
-              <text x="200" y="145" text-anchor="middle" fill="#ffe600" font-size="20" font-weight="900">ATALANTÉ</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <strong>Calze Pesanti</strong>
-            <span class="meta">Verde / Arancione</span>
-            <div class="foot"><span class="price">€ 22</span><a class="buy" href="https://buy.stripe.com/CALZE-2" target="_blank" rel="noopener">Compra</a></div>
-          </div>
-        </article>
+      <div class="filters" role="tablist" aria-label="Filtra per sezione">
+        <button class="filter-btn active" data-filter="all">Tutti</button>
+        <button class="filter-btn" data-filter="contatto">01 · Contatto</button>
+        <button class="filter-btn" data-filter="isolamento">02 · Isolamento</button>
+        <button class="filter-btn" data-filter="cura">03 · Cura</button>
+      </div>
 
-        <article class="card bg-green">
-          <div class="photo-box" style="background: var(--orange-2);">
-            <span class="tag">Guanti 1/2</span>
-            <svg viewBox="0 0 400 300">
-              <rect x="130" y="75" width="140" height="150" rx="28" fill="#183224" stroke="#ffe600" stroke-width="5" />
-              <text x="200" y="158" text-anchor="middle" fill="#ffe600" font-size="20" font-weight="900">ATALANTÉ</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <strong>Guanti Tattili</strong>
-            <span class="meta">Verde / Arancione</span>
-            <div class="foot"><span class="price">€ 24</span><a class="buy" href="https://buy.stripe.com/GUANTI-1" target="_blank" rel="noopener">Compra</a></div>
-          </div>
-        </article>
+      <div class="prod-grid" id="prod-grid"></div>
+    </section>
 
-        <article class="card bg-orange">
-          <div class="photo-box" style="background: var(--green);">
-            <span class="tag">Guanti 2/2</span>
-            <svg viewBox="0 0 400 300">
-              <rect x="130" y="75" width="140" height="150" rx="28" fill="#dc621c" stroke="#ffe600" stroke-width="5" />
-              <text x="200" y="158" text-anchor="middle" fill="#ffe600" font-size="20" font-weight="900">ATALANTÉ</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <strong>Guanti Termici</strong>
-            <span class="meta">Verde / Arancione</span>
-            <div class="foot"><span class="price">€ 28</span><a class="buy" href="https://buy.stripe.com/GUANTI-2" target="_blank" rel="noopener">Compra</a></div>
-          </div>
+    <!-- INFO -->
+    <section id="info">
+      <div class="head">
+        <h2>Operatività &amp; CMS</h2>
+        <span class="meta">Pronto per Pages CMS + Cloudflare Pages</span>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3>Spedizioni &amp; Resi</h3>
+          <p>€6,90 tracciata 24/48h, gratuita oltre €65. Recesso entro 14 giorni come da normativa vigente.</p>
         </article>
-
-        <article class="card bg-green">
-          <div class="photo-box" style="background: var(--orange);">
-            <span class="tag">Scaldacollo 1/1</span>
-            <svg viewBox="0 0 400 300">
-              <rect x="105" y="85" width="190" height="130" rx="18" fill="#183224" stroke="#ffe600" stroke-width="5" />
-              <text x="200" y="158" text-anchor="middle" fill="#ffe600" font-size="22" font-weight="900">ATALANTÉ</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <strong>Scaldacollo</strong>
-            <span class="meta">Verde / Arancione</span>
-            <div class="foot"><span class="price">€ 20</span><a class="buy" href="https://buy.stripe.com/SCALDACOLLO" target="_blank" rel="noopener">Compra</a></div>
-          </div>
+        <article class="info-card">
+          <h3>Varianti &amp; Taglie</h3>
+          <p>Calze, guanti e termiche su 2 pesi; scaldacollo taglia unica; pile e gilet in verde e arancione.</p>
         </article>
-
-        <article class="card bg-orange">
-          <div class="photo-box" style="background: var(--green-2);">
-            <span class="tag">Termica 1/2</span>
-            <svg viewBox="0 0 400 300">
-              <path d="M110 85 H290 L325 145 L285 170 L265 135 V235 H135 V135 L115 170 L75 145 Z" fill="#b84a14" stroke="#ffe600" stroke-width="5" />
-              <text x="200" y="185" text-anchor="middle" fill="#ffe600" font-size="18" font-weight="900">ATALANTÉ</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <strong>Termica Leggera</strong>
-            <span class="meta">Verde / Arancione</span>
-            <div class="foot"><span class="price">€ 54</span><a class="buy" href="https://buy.stripe.com/TERMICA-1" target="_blank" rel="noopener">Compra</a></div>
-          </div>
-        </article>
-
-        <article class="card bg-green">
-          <div class="photo-box" style="background: var(--orange-2);">
-            <span class="tag">Termica 2/2</span>
-            <svg viewBox="0 0 400 300">
-              <path d="M110 85 H290 L325 145 L285 170 L265 135 V235 H135 V135 L115 170 L75 145 Z" fill="#183224" stroke="#ffe600" stroke-width="5" />
-              <text x="200" y="185" text-anchor="middle" fill="#ffe600" font-size="18" font-weight="900">ATALANTÉ</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <strong>Termica Pesante</strong>
-            <span class="meta">Verde / Arancione</span>
-            <div class="foot"><span class="price">€ 64</span><a class="buy" href="https://buy.stripe.com/TERMICA-2" target="_blank" rel="noopener">Compra</a></div>
-          </div>
-        </article>
-
-        <article class="card bg-orange">
-          <div class="photo-box" style="background: var(--green);">
-            <span class="tag">Cura</span>
-            <svg viewBox="0 0 400 300">
-              <rect x="165" y="65" width="70" height="175" rx="12" fill="#dc621c" stroke="#ffe600" stroke-width="5" />
-              <text x="200" y="160" text-anchor="middle" fill="#ffe600" font-size="15" font-weight="900">ATALANTÉ</text>
-            </svg>
-          </div>
-          <div class="card-body">
-            <strong>Olio Canna Liscia</strong>
-            <span class="meta">Verde / Arancione</span>
-            <div class="foot"><span class="price">€ 17</span><a class="buy" href="https://buy.stripe.com/OLIO" target="_blank" rel="noopener">Compra</a></div>
-          </div>
+        <article class="info-card">
+          <h3>Aggiornamento Rapido</h3>
+          <p>Tutti i prodotti, i colori e i link Stripe sono centralizzati nell'array <code>CATALOG</code> per facilitarne il collegamento al CMS.</p>
         </article>
       </div>
     </section>
@@ -410,13 +438,205 @@
 
   <footer>
     <div class="wrap footer-grid">
-      <div><strong>ATALANTÉ</strong> · P.IVA [INSERISCI] · PEC [INSERISCI]</div>
       <div>
-        <a href="privacy.html">Privacy</a> ·
-        <a href="termini.html">Termini</a> ·
-        <a href="recesso.html">Recesso</a>
+        <strong>ATALANTÉ</strong> — Custodi dell'equilibrio naturale · P.IVA <em>[INSERISCI]</em> · PEC <em>[INSERISCI]</em>
+      </div>
+      <div class="footer-links">
+        <button type="button" data-legal="privacy">Privacy</button>
+        <button type="button" data-legal="termini">Termini</button>
+        <button type="button" data-legal="recesso">Recesso</button>
       </div>
     </div>
   </footer>
+
+  <dialog id="legal-dialog">
+    <div class="dialog-head">
+      <h3 id="legal-title">Note Legali</h3>
+      <button type="button" class="close-btn" id="legal-close">Chiudi</button>
+    </div>
+    <div class="dialog-body" id="legal-body"></div>
+  </dialog>
+
+  <script>
+    const KITS = [
+      {
+        id: "kit-alba",
+        badge: "Kit 1",
+        title: "Kit Alba Fredda",
+        sub: "Scaldacollo + Guanti + Calze",
+        price: "€ 42",
+        tone: "bg-orange",
+        thumbBg: "#244a35",
+        url: "https://buy.stripe.com/INCOLLA-KIT-1"
+      },
+      {
+        id: "kit-inverno",
+        badge: "Kit 2",
+        title: "Set Inverno Completo",
+        sub: "Maglia Termica + Pile + Calze",
+        price: "€ 119",
+        tone: "bg-green",
+        thumbBg: "#dc621c",
+        url: "https://buy.stripe.com/INCOLLA-KIT-2"
+      },
+      {
+        id: "kit-rientro",
+        badge: "Kit 3",
+        title: "Kit Rientro & Campo",
+        sub: "Gilet + Olio Canna Liscia",
+        price: "€ 79",
+        tone: "bg-orange",
+        thumbBg: "#183224",
+        url: "https://buy.stripe.com/INCOLLA-KIT-3"
+      }
+    ];
+
+    const CATALOG = [
+      { id: "calze-1", area: "contatto", tag: "Contatto · Calze 1/2", title: "Calze Leggere", shape: "sock", price: "€ 19", url: "https://buy.stripe.com/CALZE-1" },
+      { id: "calze-2", area: "contatto", tag: "Contatto · Calze 2/2", title: "Calze Pesanti", shape: "sock", price: "€ 22", url: "https://buy.stripe.com/CALZE-2" },
+      { id: "guanti-1", area: "contatto", tag: "Contatto · Guanti 1/2", title: "Guanti Tattili", shape: "glove", price: "€ 24", url: "https://buy.stripe.com/GUANTI-1" },
+      { id: "guanti-2", area: "contatto", tag: "Contatto · Guanti 2/2", title: "Guanti Termici", shape: "glove", price: "€ 28", url: "https://buy.stripe.com/GUANTI-2" },
+      { id: "scaldacollo-1", area: "contatto", tag: "Contatto · 1/1", title: "Scaldacollo", shape: "neck", price: "€ 20", url: "https://buy.stripe.com/SCALDACOLLO" },
+      { id: "termica-1", area: "contatto", tag: "Contatto · Termica 1/2", title: "Maglia Termica Leggera", shape: "tee", price: "€ 54", url: "https://buy.stripe.com/TERMICA-1" },
+      { id: "termica-2", area: "contatto", tag: "Contatto · Termica 2/2", title: "Maglia Termica Pesante", shape: "tee", price: "€ 64", url: "https://buy.stripe.com/TERMICA-2" },
+      { id: "pile-1", area: "isolamento", tag: "Isolamento · Pile", title: "Pile / Micropile", shape: "fleece", price: "€ 69", url: "https://buy.stripe.com/PILE-1" },
+      { id: "gilet-1", area: "isolamento", tag: "Isolamento · Gilet", title: "Gilet Tecnico", shape: "vest", price: "€ 65", url: "https://buy.stripe.com/GILET-1" },
+      { id: "olio-1", area: "cura", tag: "Cura", title: "Olio Canna Liscia", shape: "oil", price: "€ 17", url: "https://buy.stripe.com/OLIO" }
+    ];
+
+    const LEGAL = {
+      privacy: {
+        title: "Informativa Privacy",
+        body: [
+          "I dati raccolti in fase di acquisto tramite Stripe Payment Links sono utilizzati esclusivamente per evadere l'ordine, gestire la spedizione e adempiere agli obblighi fiscali.",
+          "Per richieste o cancellazione dati: [INSERISCI EMAIL / PEC]."
+        ]
+      },
+      termini: {
+        title: "Termini e Condizioni",
+        body: [
+          "Gli ordini del Lotto n. 01 sono soggetti a disponibilità di magazzino. Le spese di spedizione sono €6,90 (gratuite oltre €65).",
+          "Esercente: ATALANTÉ · P.IVA [INSERISCI] · Sede [INSERISCI]."
+        ]
+      },
+      recesso: {
+        title: "Diritto di Recesso",
+        body: [
+          "Il cliente ha diritto di recedere entro 14 giorni dal ricevimento dei prodotti non utilizzati, integri e con imballo originale.",
+          "Per motivi igienici e sanitari, i capi a contatto intimo aperti o indossati possono essere esclusi dal reso secondo normativa."
+        ]
+      }
+    };
+
+    function renderShape(shape, fill) {
+      const shapes = {
+        sock: `<path d="M168 54 H232 V174 L292 204 L268 248 L168 214 Z" fill="${fill}" stroke="#ffe600" stroke-width="5" />`,
+        glove: `<rect x="132" y="74" width="136" height="152" rx="28" fill="${fill}" stroke="#ffe600" stroke-width="5" />`,
+        neck: `<rect x="106" y="84" width="188" height="132" rx="18" fill="${fill}" stroke="#ffe600" stroke-width="5" />`,
+        tee: `<path d="M112 84 H288 L324 144 L284 168 L264 134 V236 H136 V134 L116 168 L76 144 Z" fill="${fill}" stroke="#ffe600" stroke-width="5" />`,
+        fleece: `<path d="M106 82 H294 L330 148 L286 172 L266 138 V238 H134 V138 L114 172 L70 148 Z M184 82 V146 H216 V82" fill="${fill}" stroke="#ffe600" stroke-width="5" />`,
+        vest: `<path d="M134 80 H266 L282 126 V238 H118 V126 Z" fill="${fill}" stroke="#ffe600" stroke-width="5" />`,
+        oil: `<rect x="166" y="64" width="68" height="176" rx="12" fill="${fill}" stroke="#ffe600" stroke-width="5" />`
+      };
+      return `
+        <svg viewBox="0 0 400 300" aria-hidden="true">
+          ${shapes[shape] || shapes.neck}
+          <text x="200" y="162" text-anchor="middle" fill="#ffe600" font-size="20" font-weight="900" letter-spacing="2">ATALANTÉ</text>
+        </svg>
+      `;
+    }
+
+    function renderKits() {
+      const el = document.getElementById("kit-grid");
+      el.innerHTML = KITS.map(k => `
+        <article class="card ${k.tone}">
+          <div class="photo-box" style="background: ${k.thumbBg};">
+            <span class="tag">${k.badge}</span>
+            <svg viewBox="0 0 400 300" aria-hidden="true">
+              <rect x="76" y="64" width="248" height="150" rx="14" fill="rgba(24,50,36,0.75)" stroke="#ffe600" stroke-width="4" />
+              <text x="200" y="132" text-anchor="middle" fill="#ffe600" font-size="28" font-weight="900">ATALANTÉ</text>
+              <text x="200" y="172" text-anchor="middle" fill="#ffe600" font-size="16" font-weight="800">${k.title.toUpperCase()}</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <div class="card-title">${k.title}</div>
+            <span class="meta">${k.sub}</span>
+            <div class="foot">
+              <span class="price">${k.price}</span>
+              <a class="buy" href="${k.url}" target="_blank" rel="noopener">Acquista</a>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function renderCatalog(filter = "all") {
+      const el = document.getElementById("prod-grid");
+      const items = filter === "all" ? CATALOG : CATALOG.filter(i => i.area === filter);
+      document.getElementById("catalog-count").textContent = `${items.length} articoli · Verde & Arancione`;
+
+      el.innerHTML = items.map((item, idx) => {
+        const isOrangeCard = idx % 2 === 1;
+        const cardClass = isOrangeCard ? "bg-orange" : "bg-green";
+        const boxBg = isOrangeCard ? "#244a35" : "#b84a14";
+        const shapeFill = isOrangeCard ? "#b84a14" : "#183224";
+
+        return `
+          <article class="card ${cardClass}" data-id="${item.id}">
+            <div class="photo-box" style="background: ${boxBg};">
+              <span class="tag">${item.tag}</span>
+              ${renderShape(item.shape, shapeFill)}
+            </div>
+            <div class="card-body">
+              <div class="card-title">${item.title}</div>
+              <div class="variant-row" role="group" aria-label="Variante colore">
+                <button type="button" class="swatch active" data-color="verde">Verde</button>
+                <button type="button" class="swatch" data-color="arancione">Arancione</button>
+              </div>
+              <div class="foot">
+                <span class="price">${item.price}</span>
+                <a class="buy" href="${item.url}" target="_blank" rel="noopener">Compra</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      el.querySelectorAll(".card").forEach(card => {
+        const swatches = card.querySelectorAll(".swatch");
+        const box = card.querySelector(".photo-box");
+        swatches.forEach(btn => {
+          btn.addEventListener("click", () => {
+            swatches.forEach(s => s.classList.remove("active"));
+            btn.classList.add("active");
+            box.style.background = btn.dataset.color === "arancione" ? "#dc621c" : "#183224";
+          });
+        });
+      });
+    }
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderCatalog(btn.dataset.filter);
+      });
+    });
+
+    const dialog = document.getElementById("legal-dialog");
+    document.querySelectorAll("[data-legal]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const doc = LEGAL[btn.dataset.legal];
+        document.getElementById("legal-title").textContent = doc.title;
+        document.getElementById("legal-body").innerHTML = doc.body.map(p => `<p>${p}</p>`).join("");
+        dialog.showModal();
+      });
+    });
+    document.getElementById("legal-close").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
+
+    renderKits();
+    renderCatalog("all");
+  </script>
 </body>
 </html>
