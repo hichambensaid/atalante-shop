@@ -4,38 +4,40 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Atalanté — Custodi dell'equilibrio naturale</title>
-  <meta name="description" content="Atalanté: custodi dell'equilibrio naturale. Lotto n. 01 in verde abete, arancione tramonto e nebbia chiara." />
+  <meta name="description" content="Atalanté: custodi dell'equilibrio naturale. Lotto n. 01 in palette editoriale desaturata." />
   <style>
     :root {
-      --pine-dark: #111f17;
-      --pine: #203729;
-      --pine-mid: #2c4938;
-      --sunset: #d88c6f;
-      --sunset-deep: #b86a4f;
-      --mist: #f1e4dc;
-      --mist-soft: #d9c8be;
-      --slate: #7a7670;
-      --line: rgba(241, 228, 220, 0.22);
-      --line-strong: rgba(216, 140, 111, 0.65);
+      --bg: #1b2b22;
+      --surface: #272624;
+      --surface-soft: #223229;
+      --ink: #f3ebe4;
+      --ink-soft: #d9ccc3;
+      --accent: #df9a7e;
+      --accent-soft: #c98872;
+      --muted: #8d857d;
+      --muted-dark: #6b6660;
+      --logo-ink: #1f3528;
+      --line: rgba(243, 235, 228, 0.16);
+      --line-accent: rgba(223, 154, 126, 0.45);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--pine-dark);
-      color: var(--mist);
-      line-height: 1.5;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
     }
-    a { color: var(--mist); text-decoration: none; }
+    a { color: var(--ink); text-decoration: none; }
 
     /* TOP BAR */
     .topbar {
-      background: #0b140f;
-      color: var(--mist-soft);
+      background: var(--surface);
+      color: var(--muted);
       font-size: 0.7rem;
-      font-weight: 800;
-      letter-spacing: 0.16em;
+      font-weight: 700;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
       text-align: center;
       padding: 0.45rem 1rem;
@@ -47,14 +49,14 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(17, 31, 23, 0.94);
-      backdrop-filter: blur(8px);
+      background: rgba(27, 43, 34, 0.92);
+      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--line);
     }
     .nav {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 0.8rem 1.25rem;
+      padding: 0.85rem 1.25rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -64,245 +66,243 @@
       display: inline-flex;
       align-items: center;
       gap: 0.65rem;
-      font-weight: 900;
-      letter-spacing: 0.22em;
+      font-weight: 800;
+      letter-spacing: 0.24em;
       text-transform: uppercase;
-      font-size: 0.96rem;
-      color: var(--mist);
+      font-size: 0.95rem;
+      color: var(--ink);
     }
-    .brand svg { width: 28px; height: 28px; flex: 0 0 auto; }
     .nav-links {
       display: flex;
-      gap: 1.35rem;
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      color: var(--mist-soft);
+      gap: 1.4rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
     }
-    .nav-links a:hover { color: var(--sunset); }
+    .nav-links a:hover { color: var(--accent); }
     .nav-actions { display: flex; align-items: center; gap: 0.6rem; }
     .nav-ghost {
-      font-size: 0.76rem;
-      font-weight: 800;
+      font-size: 0.74rem;
+      font-weight: 700;
       padding: 0.45rem 0.8rem;
       border: 1px solid var(--line);
-      border-radius: 4px;
-      background: var(--pine);
-      color: var(--mist);
+      border-radius: 3px;
+      background: transparent;
+      color: var(--ink-soft);
     }
     .nav-cta {
-      font-size: 0.76rem;
-      font-weight: 900;
+      font-size: 0.74rem;
+      font-weight: 800;
       padding: 0.48rem 0.95rem;
-      border-radius: 4px;
-      background: var(--sunset);
-      color: var(--pine-dark);
-      border: 1px solid var(--mist);
+      border-radius: 3px;
+      background: var(--accent);
+      color: var(--bg);
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.08em;
     }
 
     /* HERO */
     .hero {
       position: relative;
-      overflow: hidden;
       border-bottom: 1px solid var(--line);
       background:
-        radial-gradient(circle at 76% 24%, rgba(216, 140, 111, 0.36), transparent 46%),
-        radial-gradient(circle at 88% 58%, rgba(232, 196, 176, 0.14), transparent 42%),
-        linear-gradient(90deg, rgba(17, 31, 23, 0.97) 0%, rgba(32, 55, 41, 0.86) 56%, rgba(17, 31, 23, 0.55) 100%);
+        radial-gradient(circle at 74% 26%, rgba(223, 154, 126, 0.24), transparent 48%),
+        radial-gradient(circle at 86% 68%, rgba(243, 235, 228, 0.08), transparent 45%),
+        linear-gradient(180deg, rgba(27, 43, 34, 0.72) 0%, rgba(27, 43, 34, 0.98) 100%);
     }
     .hero-inner {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 3.6rem 1.25rem 2.2rem;
+      padding: 4rem 1.25rem 2.2rem;
       display: grid;
       grid-template-columns: 1.12fr 0.88fr;
-      gap: 2rem;
+      gap: 2.2rem;
       align-items: center;
     }
     .kicker {
       font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.18em;
+      font-weight: 700;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--sunset);
-      background: rgba(17, 31, 23, 0.85);
+      color: var(--accent);
       display: inline-block;
-      padding: 0.25rem 0.55rem;
-      border: 1px solid var(--line-strong);
-      border-radius: 3px;
       margin-bottom: 0.9rem;
     }
     h1 {
-      font-size: clamp(2.3rem, 4.8vw, 3.6rem);
-      line-height: 1.03;
-      font-weight: 900;
-      letter-spacing: -0.02em;
+      font-size: clamp(2.3rem, 4.8vw, 3.5rem);
+      line-height: 1.05;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink);
       margin-bottom: 1rem;
-      color: var(--mist);
     }
-    h1 span { color: var(--sunset); }
+    h1 span { color: var(--accent); }
     .hero-sub {
       max-width: 52ch;
       font-size: 0.96rem;
-      color: var(--mist-soft);
-      margin-bottom: 1.45rem;
+      color: var(--ink-soft);
+      margin-bottom: 1.5rem;
     }
-    .hero-btns { display: flex; flex-wrap: wrap; gap: 0.85rem; align-items: center; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; }
     .btn-primary {
-      background: var(--sunset);
-      color: var(--pine-dark);
-      border: 1px solid var(--mist);
+      background: var(--accent);
+      color: var(--bg);
       padding: 0.8rem 1.3rem;
-      border-radius: 4px;
-      font-size: 0.82rem;
-      font-weight: 900;
+      border-radius: 3px;
+      font-size: 0.78rem;
+      font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.1em;
     }
     .btn-secondary {
       padding: 0.8rem 1.15rem;
       border: 1px solid var(--line);
+      border-radius: 3px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+      background: rgba(39, 38, 36, 0.55);
+    }
+
+    .poster-card {
       border-radius: 4px;
-      font-size: 0.82rem;
-      font-weight: 800;
-      color: var(--mist);
-      background: rgba(17, 31, 23, 0.65);
-    }
-
-    .poster-frame {
-      border-radius: 6px;
       overflow: hidden;
-      border: 1px solid var(--line-strong);
-      background: var(--pine);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      border: 1px solid var(--line-accent);
+      background: var(--surface);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
     }
-    .poster-frame svg { width: 100%; height: auto; display: block; }
+    .poster-card svg { width: 100%; height: auto; display: block; }
 
-    /* HERO FEATURE STRIP */
+    /* HERO STRIP */
     .hero-strip {
       max-width: 1200px;
-      margin: 0 auto 2.2rem;
+      margin: 0 auto 2.4rem;
       padding: 1.1rem 1.25rem;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 1.25rem;
-      background: rgba(11, 20, 15, 0.9);
+      background: rgba(39, 38, 36, 0.72);
       border: 1px solid var(--line);
-      border-radius: 6px;
+      border-radius: 4px;
     }
     .strip-item { display: flex; gap: 0.75rem; align-items: flex-start; }
-    .strip-ico {
-      width: 34px; height: 34px; flex: 0 0 auto;
-      border-radius: 4px;
-      border: 1px solid var(--sunset);
-      display: grid; place-items: center;
-      font-weight: 900; color: var(--sunset);
-      background: var(--pine);
-      font-size: 0.82rem;
+    .strip-num {
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      padding-top: 0.1rem;
     }
-    .strip-item strong { display: block; font-size: 0.86rem; color: var(--mist); }
-    .strip-item span { font-size: 0.78rem; color: var(--mist-soft); }
+    .strip-item strong { display: block; font-size: 0.86rem; color: var(--ink); }
+    .strip-item span { font-size: 0.78rem; color: var(--muted); }
 
     /* SECTIONS */
-    section { max-width: 1200px; margin: 0 auto; padding: 3.5rem 1.25rem; }
-    .sec-center { text-align: center; margin-bottom: 2rem; }
-    .sec-center h2 { font-size: clamp(1.45rem, 3vw, 2.15rem); font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; }
-    .sec-center h2 span { color: var(--sunset); }
-    .sec-center p { font-size: 0.9rem; color: var(--mist-soft); margin-top: 0.35rem; }
+    section { max-width: 1200px; margin: 0 auto; padding: 3.6rem 1.25rem; }
+    .sec-head { text-align: center; margin-bottom: 2.1rem; }
+    .sec-head h2 {
+      font-size: clamp(1.4rem, 2.8vw, 2rem);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ink);
+    }
+    .sec-head h2 span { color: var(--accent); }
+    .sec-head p { font-size: 0.88rem; color: var(--muted); margin-top: 0.35rem; }
 
     /* COLLECTIONS */
     .collections-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; }
     .col-card {
       position: relative;
-      border-radius: 6px;
+      border-radius: 4px;
       overflow: hidden;
       border: 1px solid var(--line);
-      min-height: 280px;
+      min-height: 270px;
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      background: var(--pine);
+      background: var(--surface);
     }
     .col-card svg.bg-art { position: absolute; inset: 0; width: 100%; height: 100%; }
     .col-overlay {
       position: relative; z-index: 2;
-      padding: 1.3rem;
-      background: linear-gradient(180deg, transparent 0%, rgba(11, 20, 15, 0.95) 68%);
+      padding: 1.35rem;
+      background: linear-gradient(180deg, transparent 0%, rgba(27, 43, 34, 0.94) 70%);
     }
-    .col-overlay h3 { font-size: 1.1rem; font-weight: 900; color: var(--mist); }
-    .col-overlay p { font-size: 0.8rem; color: var(--mist-soft); margin: 0.2rem 0 0.5rem; }
-    .col-link { font-size: 0.78rem; font-weight: 800; color: var(--sunset); }
+    .col-overlay h3 { font-size: 1.02rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+    .col-overlay p { font-size: 0.8rem; color: var(--ink-soft); margin: 0.25rem 0 0.55rem; }
+    .col-link { font-size: 0.76rem; font-weight: 700; color: var(--accent); letter-spacing: 0.06em; }
 
-    /* SPLIT TECH / SYSTEM */
-    .tech-band {
-      background: var(--pine);
+    /* SPLIT SYSTEM BAND */
+    .band {
+      background: var(--surface);
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
     }
-    .tech-inner {
+    .band-inner {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 3.5rem 1.25rem;
+      padding: 3.6rem 1.25rem;
       display: grid;
       grid-template-columns: 1.05fr 0.95fr;
       gap: 1.8rem;
       align-items: center;
     }
-    .tech-hero-box {
-      border-radius: 6px;
-      overflow: hidden;
-      border: 1px solid var(--line-strong);
-      min-height: 380px;
+    .band-hero {
+      border-radius: 4px;
+      border: 1px solid var(--line-accent);
+      min-height: 370px;
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
       padding: 2rem;
       background:
-        radial-gradient(circle at 80% 20%, rgba(216, 140, 111, 0.42), transparent 52%),
-        linear-gradient(175deg, rgba(32, 55, 41, 0.55) 0%, rgba(17, 31, 23, 0.96) 80%);
+        radial-gradient(circle at 82% 22%, rgba(223, 154, 126, 0.28), transparent 52%),
+        linear-gradient(180deg, rgba(27, 43, 34, 0.35) 0%, rgba(27, 43, 34, 0.96) 85%);
     }
-    .tech-hero-box h2 { font-size: clamp(1.65rem, 3vw, 2.3rem); font-weight: 900; text-transform: uppercase; line-height: 1.06; }
-    .tech-hero-box h2 span { color: var(--sunset); }
-    .tech-hero-box p { font-size: 0.88rem; color: var(--mist-soft); margin: 0.75rem 0 1.2rem; max-width: 44ch; }
-    .tech-specs { display: flex; flex-direction: column; gap: 0.9rem; }
+    .band-hero h2 { font-size: clamp(1.6rem, 2.9vw, 2.2rem); font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; line-height: 1.1; }
+    .band-hero h2 span { color: var(--accent); }
+    .band-hero p { font-size: 0.88rem; color: var(--ink-soft); margin: 0.75rem 0 1.25rem; max-width: 44ch; }
+    .spec-list { display: flex; flex-direction: column; gap: 0.9rem; }
     .spec-row {
       display: grid;
-      grid-template-columns: 150px 1fr;
+      grid-template-columns: 140px 1fr;
       gap: 1rem;
-      background: var(--pine-dark);
+      background: var(--bg);
       border: 1px solid var(--line);
-      border-radius: 6px;
+      border-radius: 4px;
       overflow: hidden;
       align-items: center;
     }
-    .spec-thumb { height: 100%; min-height: 104px; border-right: 1px solid var(--line); }
+    .spec-thumb { height: 100%; min-height: 98px; border-right: 1px solid var(--line); }
     .spec-thumb svg { width: 100%; height: 100%; display: block; }
-    .spec-copy { padding: 0.85rem 1rem 0.85rem 0; }
-    .spec-copy h3 { font-size: 0.84rem; font-weight: 900; text-transform: uppercase; color: var(--sunset); margin-bottom: 0.25rem; }
-    .spec-copy p { font-size: 0.8rem; color: var(--mist-soft); }
+    .spec-copy { padding: 0.8rem 1rem 0.8rem 0; }
+    .spec-copy h3 { font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 0.25rem; }
+    .spec-copy p { font-size: 0.8rem; color: var(--ink-soft); }
 
     /* FILTERS & CATALOG */
     .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-bottom: 1.6rem; }
     .filter-btn {
-      background: var(--pine);
-      color: var(--mist);
+      background: var(--surface);
+      color: var(--ink-soft);
       border: 1px solid var(--line);
-      border-radius: 4px;
-      padding: 0.48rem 0.9rem;
-      font-size: 0.78rem;
-      font-weight: 800;
+      border-radius: 3px;
+      padding: 0.46rem 0.9rem;
+      font-size: 0.74rem;
+      font-weight: 700;
       text-transform: uppercase;
+      letter-spacing: 0.1em;
       cursor: pointer;
     }
-    .filter-btn.active, .filter-btn:hover { background: var(--sunset); color: var(--pine-dark); border-color: var(--mist); }
+    .filter-btn.active, .filter-btn:hover { background: var(--accent); color: var(--bg); border-color: var(--accent); }
 
     .prod-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.05rem; }
     .prod-card {
-      background: var(--pine);
+      background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 6px;
+      border-radius: 4px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
@@ -311,60 +311,59 @@
     .prod-art svg { width: 100%; height: 100%; display: block; }
     .prod-tag {
       position: absolute; top: 0.55rem; left: 0.55rem;
-      background: rgba(17, 31, 23, 0.92);
-      color: var(--mist);
+      background: rgba(27, 43, 34, 0.88);
+      color: var(--ink-soft);
       border: 1px solid var(--line);
-      border-radius: 3px;
+      border-radius: 2px;
       padding: 0.18rem 0.48rem;
-      font-size: 0.66rem; font-weight: 800; text-transform: uppercase;
+      font-size: 0.64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
     }
     .prod-body { padding: 0.95rem; display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
-    .prod-title { font-size: 0.98rem; font-weight: 900; color: var(--mist); }
+    .prod-title { font-size: 0.96rem; font-weight: 800; color: var(--ink); }
     .swatches { display: flex; gap: 0.35rem; }
     .swatch {
-      background: var(--pine-dark);
-      color: var(--mist-soft);
+      background: var(--bg);
+      color: var(--muted);
       border: 1px solid var(--line);
-      border-radius: 3px;
+      border-radius: 2px;
       padding: 0.16rem 0.46rem;
-      font-size: 0.68rem; font-weight: 800; text-transform: uppercase;
+      font-size: 0.66rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
       cursor: pointer;
     }
-    .swatch.active { background: var(--sunset); color: var(--pine-dark); border-color: var(--mist); }
+    .swatch.active { background: var(--accent-soft); color: var(--bg); border-color: var(--accent); }
     .prod-foot {
       margin-top: auto; padding-top: 0.65rem; border-top: 1px solid var(--line);
       display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;
     }
-    .price { font-weight: 900; font-size: 1.08rem; color: var(--mist); }
+    .price { font-weight: 800; font-size: 1.05rem; color: var(--ink); }
     .buy-btn {
-      background: var(--sunset);
-      color: var(--pine-dark);
-      border: 1px solid var(--mist);
-      border-radius: 4px;
+      background: var(--accent);
+      color: var(--bg);
+      border-radius: 3px;
       padding: 0.44rem 0.78rem;
-      font-size: 0.74rem; font-weight: 900; text-transform: uppercase;
+      font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
     }
 
     /* KITS */
     .kits-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; }
     .kit-card {
-      background: var(--pine);
+      background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 6px;
+      border-radius: 4px;
       padding: 1.4rem;
       display: flex; flex-direction: column; gap: 0.55rem;
     }
-    .kit-card .label { font-size: 0.7rem; font-weight: 900; text-transform: uppercase; color: var(--sunset); letter-spacing: 0.12em; }
-    .kit-card h3 { font-size: 1.15rem; font-weight: 900; }
-    .kit-card p { font-size: 0.85rem; color: var(--mist-soft); }
+    .kit-card .label { font-size: 0.7rem; font-weight: 800; text-transform: uppercase; color: var(--accent); letter-spacing: 0.16em; }
+    .kit-card h3 { font-size: 1.1rem; font-weight: 800; }
+    .kit-card p { font-size: 0.84rem; color: var(--ink-soft); }
 
     /* FOOTER */
     footer {
-      background: #0b140f;
+      background: var(--surface);
       border-top: 1px solid var(--line);
       padding: 2.2rem 1.25rem;
-      font-size: 0.82rem;
-      color: var(--mist-soft);
+      font-size: 0.8rem;
+      color: var(--muted);
     }
     .footer-inner {
       max-width: 1200px; margin: 0 auto;
@@ -372,22 +371,22 @@
     }
     .footer-links { display: flex; gap: 1.1rem; }
     .footer-links button {
-      background: none; border: none; color: var(--sunset);
-      font-size: 0.82rem; font-weight: 700; text-decoration: underline; cursor: pointer;
+      background: none; border: none; color: var(--accent);
+      font-size: 0.8rem; font-weight: 700; text-decoration: underline; cursor: pointer;
     }
 
     dialog {
       margin: auto; max-width: 660px; width: calc(100% - 2rem);
-      background: var(--pine); color: var(--mist);
-      border: 1px solid var(--sunset); border-radius: 6px; padding: 1.4rem;
+      background: var(--surface); color: var(--ink);
+      border: 1px solid var(--line-accent); border-radius: 4px; padding: 1.4rem;
     }
-    dialog::backdrop { background: rgba(0, 0, 0, 0.75); }
+    dialog::backdrop { background: rgba(16, 22, 18, 0.78); }
     .dlg-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 0.6rem; margin-bottom: 0.9rem; }
-    .dlg-close { background: var(--sunset); color: var(--pine-dark); border: 1px solid var(--mist); border-radius: 4px; padding: 0.3rem 0.65rem; font-weight: 800; cursor: pointer; }
-    .dlg-body p { font-size: 0.88rem; color: var(--mist-soft); margin-bottom: 0.6rem; }
+    .dlg-close { background: var(--accent); color: var(--bg); border: none; border-radius: 3px; padding: 0.3rem 0.65rem; font-weight: 800; cursor: pointer; }
+    .dlg-body p { font-size: 0.88rem; color: var(--ink-soft); margin-bottom: 0.6rem; }
 
     @media (max-width: 980px) {
-      .hero-inner, .hero-strip, .collections-grid, .tech-inner, .kits-grid { grid-template-columns: 1fr; }
+      .hero-inner, .hero-strip, .collections-grid, .band-inner, .kits-grid { grid-template-columns: 1fr; }
       .prod-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 600px) {
@@ -405,15 +404,14 @@
   <header>
     <div class="nav">
       <a href="#" class="brand">
-        <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
-          <rect x="2" y="2" width="36" height="36" rx="6" stroke="#d88c6f" stroke-width="2" />
-          <path d="M20 8L30 30H25.2L23.2 25.3H16.8L14.8 30H10L20 8Z" fill="#203729" stroke="#f1e4dc" stroke-width="1.6" />
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3L20 20H16.5L14.9 16.4H9.1L7.5 20H4L12 3Z" fill="#f3ebe4" />
         </svg>
         <span>Atalanté</span>
       </a>
       <nav class="nav-links">
         <a href="#collezioni">Collezioni</a>
-        <a href="#tecnologia">Tecnologia</a>
+        <a href="#sistema">Sistema</a>
         <a href="#catalogo">Catalogo</a>
         <a href="#kit">Kit</a>
       </nav>
@@ -428,55 +426,55 @@
     <div>
       <div class="hero-inner">
         <div>
-          <span class="kicker">Equilibrio · Bosco &amp; Tramonto</span>
-          <h1>Resta al caldo.<br />Muoviti in silenzio.<br /><span>Resta lucido.</span></h1>
+          <span class="kicker">Equilibrio · Alba &amp; Bosco</span>
+          <h1>Custodi<br />dell'equilibrio<br /><span>naturale.</span></h1>
           <p class="hero-sub">
             Sezione 01 Contatto con calze (2), guanti (2), scaldacollo (1) e maglie termiche (2); 02 Isolamento con pile e gilet; 03 Cura con olio canna liscia.
           </p>
           <div class="hero-btns">
             <a href="#catalogo" class="btn-primary">Esplora Catalogo &rarr;</a>
-            <a href="#tecnologia" class="btn-secondary">Scopri il Sistema</a>
+            <a href="#sistema" class="btn-secondary">Il Sistema</a>
           </div>
         </div>
 
-        <div class="poster-frame">
-          <svg viewBox="0 0 440 320" aria-label="Poster Atalanté">
+        <div class="poster-card">
+          <svg viewBox="0 0 440 330" aria-label="Atalanté — Custodi dell'equilibrio naturale">
             <defs>
-              <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#e8c4b0" />
-                <stop offset="52%" stop-color="#d88c6f" />
-                <stop offset="100%" stop-color="#203729" />
+              <linearGradient id="dawn" x1="0" y1="0" x2="0.8" y2="1">
+                <stop offset="0%" stop-color="#f3ebe4" />
+                <stop offset="48%" stop-color="#df9a7e" />
+                <stop offset="100%" stop-color="#272624" />
               </linearGradient>
             </defs>
-            <rect width="440" height="320" fill="url(#sky)" />
-            <polygon points="0,320 0,210 95,165 180,220 295,140 440,215 440,320" fill="#14241a" opacity="0.92" />
-            <circle cx="290" cy="182" r="68" fill="#5a5854" opacity="0.45" />
-            <text x="220" y="102" text-anchor="middle" fill="#182b20" font-size="44" font-weight="900" letter-spacing="10">ATALANTÉ</text>
-            <text x="220" y="132" text-anchor="middle" fill="#2c2a27" font-size="12" font-weight="800" letter-spacing="4">CUSTODI DELL'EQUILIBRIO NATURALE</text>
+            <rect width="440" height="330" fill="url(#dawn)" />
+            <polygon points="0,330 0,225 90,185 175,232 290,165 440,225 440,330" fill="#1b2b22" opacity="0.92" />
+            <circle cx="295" cy="195" r="64" fill="#8d857d" opacity="0.32" />
+            <text x="220" y="96" text-anchor="middle" fill="#1f3528" font-size="40" font-weight="800" letter-spacing="12">ATALANTÉ</text>
+            <text x="220" y="124" text-anchor="middle" fill="#272624" font-size="11" font-weight="700" letter-spacing="4">CUSTODI DELL'EQUILIBRIO NATURALE</text>
           </svg>
         </div>
       </div>
 
       <div class="hero-strip">
         <div class="strip-item">
-          <div class="strip-ico">01</div>
+          <div class="strip-num">01</div>
           <div>
-            <strong>Contatto diretto</strong>
-            <span>Calze (2), guanti (2), scaldacollo (1) e termiche (2)</span>
+            <strong>Contatto</strong>
+            <span>Calze (2), guanti (2), scaldacollo (1), termiche (2)</span>
           </div>
         </div>
         <div class="strip-item">
-          <div class="strip-ico">02</div>
+          <div class="strip-num">02</div>
           <div>
-            <strong>Isolamento mirato</strong>
+            <strong>Isolamento</strong>
             <span>Pile / micropile e gilet per salite e soste</span>
           </div>
         </div>
         <div class="strip-item">
-          <div class="strip-ico">03</div>
+          <div class="strip-num">03</div>
           <div>
-            <strong>Cura sul campo</strong>
-            <span>Olio canna liscia · Verde abete &amp; Arancione</span>
+            <strong>Cura</strong>
+            <span>Olio canna liscia e combinazioni pronte</span>
           </div>
         </div>
       </div>
@@ -485,15 +483,15 @@
 
   <!-- COLLEZIONI -->
   <section id="collezioni">
-    <div class="sec-center">
+    <div class="sec-head">
       <h2>Esplora le <span>Collezioni</span></h2>
       <p>Strati calibrati per caccia vagante, appostamento e lunghe marce.</p>
     </div>
     <div class="collections-grid">
       <a href="#catalogo" class="col-card" data-jump="contatto">
         <svg class="bg-art" viewBox="0 0 400 300" aria-hidden="true">
-          <rect width="400" height="300" fill="#203729" />
-          <circle cx="315" cy="75" r="105" fill="#d88c6f" opacity="0.34" />
+          <rect width="400" height="300" fill="#223229" />
+          <circle cx="320" cy="80" r="110" fill="#df9a7e" opacity="0.22" />
         </svg>
         <div class="col-overlay">
           <h3>01 · Contatto</h3>
@@ -504,44 +502,44 @@
 
       <a href="#catalogo" class="col-card" data-jump="isolamento">
         <svg class="bg-art" viewBox="0 0 400 300" aria-hidden="true">
-          <rect width="400" height="300" fill="#2c4938" />
-          <polygon points="0,300 400,70 400,300" fill="#b86a4f" opacity="0.45" />
+          <rect width="400" height="300" fill="#272624" />
+          <polygon points="0,300 400,85 400,300" fill="#c98872" opacity="0.26" />
         </svg>
         <div class="col-overlay">
           <h3>02 · Isolamento</h3>
-          <p>Pile / micropile e gilet nei toni del lotto</p>
+          <p>Pile / micropile e gilet in varianti morbide</p>
           <span class="col-link">Vedi sezione &rarr;</span>
         </div>
       </a>
 
       <a href="#catalogo" class="col-card" data-jump="cura">
         <svg class="bg-art" viewBox="0 0 400 300" aria-hidden="true">
-          <rect width="400" height="300" fill="#15261c" />
-          <circle cx="85" cy="95" r="95" fill="#e8c4b0" opacity="0.2" />
+          <rect width="400" height="300" fill="#1b2b22" />
+          <circle cx="85" cy="90" r="95" fill="#f3ebe4" opacity="0.1" />
         </svg>
         <div class="col-overlay">
           <h3>03 · Cura &amp; Kit</h3>
-          <p>Olio canna liscia e combinazioni pronte</p>
+          <p>Olio canna liscia e bundle del Lotto n. 01</p>
           <span class="col-link">Vedi sezione &rarr;</span>
         </div>
       </a>
     </div>
   </section>
 
-  <!-- TECNOLOGIA / SISTEMA -->
-  <div class="tech-band" id="tecnologia">
-    <div class="tech-inner">
-      <div class="tech-hero-box">
-        <span class="kicker">Sistema Atalanté</span>
-        <h2>Tecnologia per le<br />condizioni che <span>contano.</span></h2>
+  <!-- SISTEMA -->
+  <div class="band" id="sistema">
+    <div class="band-inner">
+      <div class="band-hero">
+        <span class="kicker">Architettura Atalanté</span>
+        <h2>Equilibrio tra<br />strato e <span>campo.</span></h2>
         <p>Gestione dell'umidità sul primo strato, tenuta termica con pile e gilet, manutenzione rapida al rientro.</p>
         <div><a href="#catalogo" class="btn-primary">Vai al Catalogo &rarr;</a></div>
       </div>
 
-      <div class="tech-specs">
+      <div class="spec-list">
         <div class="spec-row">
           <div class="spec-thumb">
-            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#14241a" /><rect x="24" y="24" width="132" height="72" rx="6" fill="none" stroke="#d88c6f" stroke-width="2" /><text x="90" y="65" text-anchor="middle" fill="#f1e4dc" font-size="13" font-weight="800">01 CONTATTO</text></svg>
+            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#1b2b22" /><rect x="24" y="24" width="132" height="72" rx="4" fill="none" stroke="#df9a7e" stroke-width="1.6" /><text x="90" y="65" text-anchor="middle" fill="#f3ebe4" font-size="12" font-weight="700" letter-spacing="2">01 CONTATTO</text></svg>
           </div>
           <div class="spec-copy">
             <h3>Primo strato &amp; estremità</h3>
@@ -551,17 +549,17 @@
 
         <div class="spec-row">
           <div class="spec-thumb">
-            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#3b261e" /><rect x="24" y="24" width="132" height="72" rx="6" fill="none" stroke="#e8c4b0" stroke-width="2" /><text x="90" y="65" text-anchor="middle" fill="#e8c4b0" font-size="12" font-weight="800">02 ISOLAMENTO</text></svg>
+            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#272624" /><rect x="24" y="24" width="132" height="72" rx="4" fill="none" stroke="#c98872" stroke-width="1.6" /><text x="90" y="65" text-anchor="middle" fill="#d9ccc3" font-size="11" font-weight="700" letter-spacing="2">02 ISOLAMENTO</text></svg>
           </div>
           <div class="spec-copy">
             <h3>Pile &amp; Gilet</h3>
-            <p>Micropile per il calore continuo e gilet per libertà di braccia e visibilità.</p>
+            <p>Micropile per il calore continuo e gilet per libertà di movimento.</p>
           </div>
         </div>
 
         <div class="spec-row">
           <div class="spec-thumb">
-            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#14241a" /><rect x="24" y="24" width="132" height="72" rx="6" fill="none" stroke="#d88c6f" stroke-width="2" /><text x="90" y="65" text-anchor="middle" fill="#f1e4dc" font-size="13" font-weight="800">03 CURA</text></svg>
+            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#1b2b22" /><rect x="24" y="24" width="132" height="72" rx="4" fill="none" stroke="#df9a7e" stroke-width="1.6" /><text x="90" y="65" text-anchor="middle" fill="#f3ebe4" font-size="12" font-weight="700" letter-spacing="2">03 CURA</text></svg>
           </div>
           <div class="spec-copy">
             <h3>Manutenzione canna liscia</h3>
@@ -574,9 +572,9 @@
 
   <!-- CATALOGO -->
   <section id="catalogo">
-    <div class="sec-center">
+    <div class="sec-head">
       <h2>Catalogo <span>Lotto n. 01</span></h2>
-      <p id="catalog-meta">10 articoli · Varianti Verde Abete &amp; Arancione Tramonto</p>
+      <p id="catalog-meta">10 articoli · Varianti Abete &amp; Tramonto</p>
     </div>
 
     <div class="filters">
@@ -591,7 +589,7 @@
 
   <!-- KIT -->
   <section id="kit">
-    <div class="sec-center">
+    <div class="sec-head">
       <h2>Kit <span>Stagione</span></h2>
       <p>Combinazioni pronte collegate ai Stripe Payment Links.</p>
     </div>
@@ -600,7 +598,7 @@
 
   <footer>
     <div class="footer-inner">
-      <div><strong>ATALANTÉ</strong> — Custodi dell'equilibrio naturale · P.IVA <em>[INSERISCI]</em> · PEC <em>[INSERISCI]</em></div>
+      <div><strong style="color: var(--ink);">ATALANTÉ</strong> — Custodi dell'equilibrio naturale · P.IVA <em>[INSERISCI]</em> · PEC <em>[INSERISCI]</em></div>
       <div class="footer-links">
         <button type="button" data-legal="privacy">Privacy</button>
         <button type="button" data-legal="termini">Termini</button>
@@ -645,19 +643,19 @@
 
     function shapeSvg(shape, bg, fill) {
       const paths = {
-        sock: `<path d="M168 56 H232 V172 L292 202 L268 246 L168 212 Z" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
-        glove: `<rect x="132" y="76" width="136" height="148" rx="28" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
-        neck: `<rect x="108" y="86" width="184" height="128" rx="16" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
-        tee: `<path d="M112 86 H288 L322 144 L284 168 L264 136 V234 H136 V136 L116 168 L78 144 Z" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
-        fleece: `<path d="M108 84 H292 L326 146 L284 170 L264 138 V236 H136 V138 L116 170 L74 146 Z" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
-        vest: `<path d="M136 82 H264 L280 128 V236 H120 V128 Z" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
-        oil: `<rect x="166" y="66" width="68" height="172" rx="12" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`
+        sock: `<path d="M168 56 H232 V172 L292 202 L268 246 L168 212 Z" fill="${fill}" stroke="#f3ebe4" stroke-width="2.4" />`,
+        glove: `<rect x="132" y="76" width="136" height="148" rx="28" fill="${fill}" stroke="#f3ebe4" stroke-width="2.4" />`,
+        neck: `<rect x="108" y="86" width="184" height="128" rx="16" fill="${fill}" stroke="#f3ebe4" stroke-width="2.4" />`,
+        tee: `<path d="M112 86 H288 L322 144 L284 168 L264 136 V234 H136 V136 L116 168 L78 144 Z" fill="${fill}" stroke="#f3ebe4" stroke-width="2.4" />`,
+        fleece: `<path d="M108 84 H292 L326 146 L284 170 L264 138 V236 H136 V138 L116 170 L74 146 Z" fill="${fill}" stroke="#f3ebe4" stroke-width="2.4" />`,
+        vest: `<path d="M136 82 H264 L280 128 V236 H120 V128 Z" fill="${fill}" stroke="#f3ebe4" stroke-width="2.4" />`,
+        oil: `<rect x="166" y="66" width="68" height="172" rx="12" fill="${fill}" stroke="#f3ebe4" stroke-width="2.4" />`
       };
       return `
         <svg viewBox="0 0 400 300" aria-hidden="true">
           <rect width="400" height="300" fill="${bg}" />
           ${paths[shape] || paths.neck}
-          <text x="200" y="162" text-anchor="middle" fill="#f1e4dc" font-size="18" font-weight="900" letter-spacing="3">ATALANTÉ</text>
+          <text x="200" y="162" text-anchor="middle" fill="#f3ebe4" font-size="17" font-weight="800" letter-spacing="4">ATALANTÉ</text>
         </svg>
       `;
     }
@@ -665,19 +663,19 @@
     function renderCatalog(filter = "all") {
       const grid = document.getElementById("prod-grid");
       const items = filter === "all" ? CATALOG : CATALOG.filter(i => i.area === filter);
-      document.getElementById("catalog-meta").textContent = `${items.length} articoli · Verde Abete & Arancione Tramonto`;
+      document.getElementById("catalog-meta").textContent = `${items.length} articoli · Abete & Tramonto`;
 
       grid.innerHTML = items.map(item => `
         <article class="prod-card" data-id="${item.id}">
           <div class="prod-art">
             <span class="prod-tag">${item.tag}</span>
-            ${shapeSvg(item.shape, "#14241a", "#203729")}
+            ${shapeSvg(item.shape, "#1b2b22", "#273d31")}
           </div>
           <div class="prod-body">
             <div class="prod-title">${item.title}</div>
             <div class="swatches">
-              <button type="button" class="swatch active" data-color="verde">Verde</button>
-              <button type="button" class="swatch" data-color="arancione">Arancione</button>
+              <button type="button" class="swatch active" data-color="abete">Abete</button>
+              <button type="button" class="swatch" data-color="tramonto">Tramonto</button>
             </div>
             <div class="prod-foot">
               <span class="price">${item.price}</span>
@@ -695,8 +693,8 @@
           b.addEventListener("click", () => {
             btns.forEach(s => s.classList.remove("active"));
             b.classList.add("active");
-            const isOrange = b.dataset.color === "arancione";
-            art.innerHTML = `<span class="prod-tag">${item.tag}</span>` + shapeSvg(item.shape, isOrange ? "#3b241b" : "#14241a", isOrange ? "#b86a4f" : "#203729");
+            const isSunset = b.dataset.color === "tramonto";
+            art.innerHTML = `<span class="prod-tag">${item.tag}</span>` + shapeSvg(item.shape, isSunset ? "#3b2c27" : "#1b2b22", isSunset ? "#c98872" : "#273d31");
           });
         });
       });
