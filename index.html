@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atalantè — Equipaggiamento essenziale per chi vive il bosco</title>
+  <meta name="description" content="Capi tecnici e cura dell'arma progettati in Italia in lotti numerati. Lotto n. 01 — Disponibilità limitata." />
+  <style>
+    :root {
+      --cream: #F5F2EB;
+      --cream-dark: #E8E3D9;
+      --olive: #232B24;
+      --charcoal: #1C1C1C;
+      --rust: #B85A3A;
+      --rust-dark: #9B492D;
+      --muted: #5C615D;
+      --line: #D5CFC4;
+      --white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--cream);
+      color: var(--charcoal);
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* HEADER */
+    header {
+      background: var(--olive);
+      color: var(--cream);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(245, 242, 235, 0.14);
+    }
+    .nav {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .brand {
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.4rem;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .nav-links a:hover { color: var(--rust); }
+    .batch-pill {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.3rem 0.65rem;
+      border: 1px solid rgba(245, 242, 235, 0.35);
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* HERO */
+    .hero {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      min-height: 520px;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-visual {
+      background: linear-gradient(150deg, #2d382f 0%, #1c221d 100%);
+      color: var(--cream);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 2.2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-visual::before {
+      content: "FOTO HERO (BOSCO / CAPO INDOSSATO)";
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      color: rgba(245, 242, 235, 0.35);
+      border: 1px dashed rgba(245, 242, 235, 0.2);
+      margin: 1rem;
+    }
+    .hero-tag {
+      position: relative;
+      z-index: 1;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #D8D2C5;
+    }
+    .hero-copy {
+      padding: 3.5rem 2.6rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1.2rem;
+    }
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--rust);
+    }
+    h1 {
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: var(--olive);
+    }
+    .hero-copy p {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 44ch;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 0.4rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.82rem 1.4rem;
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-radius: 4px;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-rust { background: var(--rust); color: var(--white); }
+    .btn-rust:hover { background: var(--rust-dark); }
+    .btn-outline { border: 1.5px solid var(--olive); color: var(--olive); }
+    .btn-outline:hover { background: var(--olive); color: var(--cream); }
+
+    /* TRUST BAR */
+    .trust-bar {
+      background: var(--charcoal);
+      color: var(--cream);
+      font-size: 0.82rem;
+      text-align: center;
+      padding: 0.8rem 1rem;
+      letter-spacing: 0.02em;
+    }
+
+    /* SECTIONS */
+    section {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 4rem 1.25rem;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 0.9rem;
+    }
+    h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+      color: var(--olive);
+    }
+    .section-sub { font-size: 0.9rem; color: var(--muted); }
+
+    /* 3-STEP SYSTEM */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+    }
+    .step-card {
+      background: var(--olive);
+      color: var(--cream);
+      border-radius: 6px;
+      padding: 1.6rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      min-height: 240px;
+    }
+    .step-num {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--rust);
+      line-height: 1;
+    }
+    .step-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .step-item {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #C7CFC8;
+    }
+    .step-card p { font-size: 0.9rem; color: #E8E3D9; margin-top: 0.25rem; }
+
+    /* BUNDLES */
+    .bundles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card.featured {
+      border: 2px solid var(--rust);
+    }
+    .thumb {
+      aspect-ratio: 4 / 3;
+      background: var(--cream-dark);
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      position: relative;
+      padding: 1rem;
+      text-align: center;
+    }
+    .badge {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      background: var(--olive);
+      color: var(--cream);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.25rem 0.55rem;
+      border-radius: 3px;
+    }
+    .badge.rust { background: var(--rust); }
+    .card-body {
+      padding: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      flex: 1;
+    }
+    .card-title { font-size: 1.08rem; font-weight: 800; color: var(--olive); }
+    .card-meta { font-size: 0.84rem; color: var(--muted); }
+    .card-foot {
+      margin-top: auto;
+      padding-top: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      border-top: 1px solid var(--cream-dark);
+    }
+    .price { font-size: 1.28rem; font-weight: 800; color: var(--charcoal); }
+    .price small { font-size: 0.72rem; font-weight: 500; color: var(--muted); display: block; }
+    .btn-buy {
+      background: var(--olive);
+      color: var(--cream);
+      padding: 0.62rem 1rem;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .btn-buy:hover { background: var(--rust); }
+
+    /* PRODUCTS GRID */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.1rem;
+    }
+
+    /* INFO STRIP */
+    .info-box {
+      background: var(--cream-dark);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 1.6rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+    }
+    .info-box h3 {
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--olive);
+      margin-bottom: 0.35rem;
+    }
+    .info-box p { font-size: 0.86rem; color: var(--muted); }
+
+    /* FOOTER */
+    footer {
+      background: var(--olive);
+      color: #D5CFC4;
+      padding: 2.6rem 1.25rem;
+      font-size: 0.82rem;
+    }
+    .footer-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 1.5rem;
+    }
+    .footer-inner strong { color: var(--cream); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 0.6rem; }
+    .footer-links a:hover { color: var(--white); text-decoration: underline; }
+
+    @media (max-width: 960px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-visual { min-height: 280px; }
+      .steps, .bundles, .info-box { grid-template-columns: 1fr; }
+      .products { grid-template-columns: repeat(2, 1fr); }
+      .footer-inner { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      .nav-links { display: none; }
+      .products { grid-template-columns: 1fr; }
+      .hero-copy { padding: 2.2rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="nav">
+      <a href="#" class="brand">Atalantè</a>
+      <div class="nav-links">
+        <a href="#sistema">Il Sistema</a>
+        <a href="#kit">Kit Stagione</a>
+        <a href="#catalogo">Catalogo</a>
+        <a href="#info">Spedizioni &amp; Taglie</a>
+      </div>
+      <span class="batch-pill">Lotto n. 01 · 100 pezzi</span>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-visual">
+      <span class="hero-tag">Lotto n. 01 — Progettato in Italia</span>
+    </div>
+    <div class="hero-copy">
+      <span class="eyebrow">Atalantè Outdoor</span>
+      <h1>Equipaggiamento essenziale per chi vive il bosco.</h1>
+      <p>Capi tecnici e cura dell'arma progettati in Italia in lotti numerati. Niente superfluo, solo ciò che serve sul campo.</p>
+      <div class="cta-row">
+        <a href="#kit" class="btn btn-rust">Scopri i Kit Stagione</a>
+        <a href="#catalogo" class="btn btn-outline">Vedi i singoli pezzi</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="trust-bar">
+    Spedizione tracciata 24/48h in tutta Italia (€6,90 · gratuita sopra €65) &nbsp;•&nbsp; Cambio taglia semplice &nbsp;•&nbsp; Pagamenti sicuri con Carta, Apple Pay e Klarna
+  </div>
+
+  <section id="sistema">
+    <div class="section-head">
+      <h2>Il Sistema Atalantè</h2>
+      <span class="section-sub">Tre passaggi essenziali dalla partenza al rientro.</span>
+    </div>
+    <div class="steps">
+      <article class="step-card">
+        <div class="step-num">01</div>
+        <div class="step-title">Contatto (Base &amp; Grip)</div>
+        <div class="step-item">Calze Tecniche in Lana Merino</div>
+        <p>Il comfort inizia dallo scarpone. Lana merino termoregolatrice con rinforzi su tallone e punta per lunghe camminate nel sottobosco.</p>
+      </article>
+      <article class="step-card">
+        <div class="step-num">02</div>
+        <div class="step-title">Isolamento (Warmth)</div>
+        <div class="step-item">Micropile Quarter-Zip &amp; Cappello</div>
+        <p>Calore silenzioso. Micropile ad alta densità traspirante, pensato per muoversi tra i rovi senza fruscii e senza ingombro.</p>
+      </article>
+      <article class="step-card">
+        <div class="step-num">03</div>
+        <div class="step-title">Cura &amp; Manutenzione</div>
+        <div class="step-item">Olio Canna Liscia 100–150 ml</div>
+        <p>Il rituale del rientro. Olio protettivo ad alta adesione per canne lisce e meccaniche esposte a pioggia, umidità e residui di sparo.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="kit">
+    <div class="section-head">
+      <h2>I Kit Stagione</h2>
+      <span class="section-sub">Lotto n. 01 — Disponibilità limitata (100 pezzi totali)</span>
+    </div>
+    <div class="bundles">
+      <article class="card">
+        <div class="thumb">
+          <span class="badge">Zero rischio taglia</span>
+          Foto Kit Manutenzione &amp; Campo
+        </div>
+        <div class="card-body">
+          <div class="card-title">Il Kit Manutenzione &amp; Campo</div>
+          <p class="card-meta">1× Olio Canna Liscia + 1× Paio Calze Merino (39–42 / 43–46).</p>
+          <div class="card-foot">
+            <div class="price">€ 39,00 <small>+ €6,90 sped.</small></div>
+            <a href="https://buy.stripe.com/INCOLLA-LINK-KIT-1" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card featured">
+        <div class="thumb">
+          <span class="badge rust">Più scelto · Sped. gratis</span>
+          Foto Set Apertura / Inverno
+        </div>
+        <div class="card-body">
+          <div class="card-title">Il Set Apertura / Inverno</div>
+          <p class="card-meta">1× Micropile Pullover + 1× Calze Merino + 1× Cappello/Cuffia. Risparmi ~12%.</p>
+          <div class="card-foot">
+            <div class="price">€ 89,00 <small>Spedizione inclusa</small></div>
+            <a href="https://buy.stripe.com/INCOLLA-LINK-KIT-2" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">
+          <span class="badge">Ideale in coppia</span>
+          Foto Scorta Stagione
+        </div>
+        <div class="card-body">
+          <div class="card-title">Scorta Stagione</div>
+          <p class="card-meta">2× Olio Canna Liscia + 1× Cappello/Cuffia taglia unica.</p>
+          <div class="card-foot">
+            <div class="price">€ 45,00 <small>+ €6,90 sped.</small></div>
+            <a href="https://buy.stripe.com/INCOLLA-LINK-KIT-3" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="catalogo">
+    <div class="section-head">
+      <h2>Catalogo Singolo</h2>
+      <span class="section-sub">Seleziona il singolo articolo dal Lotto n. 01.</span>
+    </div>
+    <div class="products">
+      <article class="card">
+        <div class="thumb">Foto Olio Fucile</div>
+        <div class="card-body">
+          <div class="card-title">Olio Canna Liscia</div>
+          <p class="card-meta">Flacone di precisione 100–150 ml. Protettivo anti-umidità.</p>
+          <div class="card-foot">
+            <div class="price">€ 17,00</div>
+            <a href="https://buy.stripe.com/INCOLLA-LINK-OLIO" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">Foto Calze Merino</div>
+        <div class="card-body">
+          <div class="card-title">Calze Tecniche Merino</div>
+          <p class="card-meta">Verde oliva / antracite. Fasce 39–42 e 43–46.</p>
+          <div class="card-foot">
+            <div class="price">€ 20,00</div>
+            <a href="https://buy.stripe.com/INCOLLA-LINK-CALZE" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">Foto Micropile</div>
+        <div class="card-body">
+          <div class="card-title">Micropile Pullover</div>
+          <p class="card-meta">Quarter-zip silenzioso. Taglie M, L, XL, XXL.</p>
+          <div class="card-foot">
+            <div class="price">€ 72,00 <small>Sped. gratis</small></div>
+            <a href="https://buy.stripe.com/INCOLLA-LINK-PILE" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb">Foto Cappello / Cuffia</div>
+        <div class="card-body">
+          <div class="card-title">Cuffia / Cappello</div>
+          <p class="card-meta">Taglia unica. Caldo, compatto e traspirante.</p>
+          <div class="card-foot">
+            <div class="price">€ 23,00</div>
+            <a href="https://buy.stripe.com/INCOLLA-LINK-CAPPELLO" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="info">
+    <div class="info-box">
+      <div>
+        <h3>Guida taglie Micropile</h3>
+        <p>Vestibilità leggermente comoda per mettere una camicia sotto. Esempio di riferimento: 1,82 m, 80 kg → taglia <strong>L</strong>.</p>
+      </div>
+      <div>
+        <h3>Spedizioni &amp; Ritiro</h3>
+        <p>Corriere espresso tracciato 24/48h a <strong>€6,90</strong> (gratuita da <strong>€65</strong>). Disponibile anche ritiro diretto in zona.</p>
+      </div>
+      <div>
+        <h3>Cambi &amp; Recesso</h3>
+        <p>Diritto di recesso entro 14 giorni dalla consegna. Cambio taglia con contributo reso fisso di €6 (gratuito per articoli difettosi).</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>ATALANTÈ</strong> — Equipaggiamento outdoor e cura dell'arma.<br />
+        Ragione sociale / Nome: <em>[INSERISCI]</em> · Sede: <em>[INDIRIZZO]</em><br />
+        P.IVA: <em>[INSERISCI P.IVA]</em> · PEC: <em>[INSERISCI PEC]</em> · Email: <em>[EMAIL SUPPORTO]</em>
+      </div>
+      <div>
+        <strong>Informative obbligatorie</strong>
+        <div class="footer-links">
+          <a href="#recesso">Diritto di recesso (14 gg)</a>
+          <a href="#termini">Termini e condizioni</a>
+          <a href="#privacy">Privacy &amp; Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
