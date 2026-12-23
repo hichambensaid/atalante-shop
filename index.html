@@ -4,571 +4,419 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Atalanté — Custodi dell'equilibrio naturale</title>
-  <meta name="description" content="Atalanté: custodi dell'equilibrio naturale. Capi tecnici e cura dell'arma in lotti numerati. Lotto n. 01 — 100 pezzi totali." />
   <style>
     :root {
-      --fog: #EFECE6;
-      --fog-card: #E4DFD5;
-      --pine: #1E2D24;
-      --slate: #2B3033;
-      --dawn: #C97A63;
-      --dawn-dark: #A9614C;
-      --feather: #D6CFC4;
-      --muted: #5A625D;
-      --white: #FFFFFF;
+      --green: #183224;
+      --green-2: #244a35;
+      --orange: #b84a14;
+      --orange-2: #dc621c;
+      --yellow: #ffe600;
+      --line: rgba(255, 230, 0, 0.35);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
     body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--fog);
-      color: var(--slate);
-      line-height: 1.5;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--green);
+      color: var(--yellow);
+      line-height: 1.45;
     }
-    a { color: inherit; text-decoration: none; }
+    a { color: var(--yellow); text-decoration: none; }
 
-    /* HEADER */
     header {
-      background: linear-gradient(90deg, var(--pine) 0%, #26352c 65%, #3a3534 100%);
-      color: var(--fog);
+      background: linear-gradient(90deg, var(--green), var(--orange));
+      border-bottom: 1px solid var(--line);
       position: sticky;
       top: 0;
-      z-index: 100;
-      border-bottom: 1px solid rgba(239, 236, 230, 0.16);
+      z-index: 20;
     }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 1.25rem; }
     .nav {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 0.9rem 1.25rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
+      padding: 0.85rem 0;
       gap: 1rem;
     }
-    .brand {
-      font-weight: 800;
-      letter-spacing: 0.18em;
-      font-size: 1.08rem;
-      text-transform: uppercase;
-    }
-    .nav-links {
-      display: flex;
-      gap: 1.4rem;
-      font-size: 0.84rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-    .nav-links a:hover { color: #F0B6A3; }
-    .batch-pill {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      padding: 0.3rem 0.65rem;
-      border: 1px solid rgba(239, 236, 230, 0.35);
-      border-radius: 999px;
-      white-space: nowrap;
-    }
+    .brand { font-weight: 900; letter-spacing: 0.16em; text-transform: uppercase; }
+    .nav-links { display: flex; gap: 1.2rem; font-size: 0.82rem; font-weight: 800; text-transform: uppercase; }
 
-    /* HERO */
-    .hero {
-      max-width: 1180px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      min-height: 520px;
-      border-bottom: 1px solid var(--feather);
-    }
-    .hero-visual {
-      background:
-        linear-gradient(180deg, rgba(30, 45, 36, 0.12) 0%, rgba(30, 45, 36, 0.72) 100%),
-        linear-gradient(135deg, #d89b89 0%, #7d8584 48%, #1e2d24 100%);
-      color: var(--fog);
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      padding: 2.2rem;
-      position: relative;
-      overflow: hidden;
-    }
-    .hero-visual img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      z-index: 0;
-    }
-    .hero-visual::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(30,45,36,0.08) 25%, rgba(30,45,36,0.78) 100%);
-      z-index: 1;
-    }
-    .hero-tag {
-      position: relative;
-      z-index: 2;
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--fog);
-    }
-    .hero-copy {
-      padding: 3.4rem 2.5rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: 1.15rem;
-    }
-    .eyebrow {
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--dawn-dark);
-    }
-    h1 {
-      font-size: clamp(2rem, 3.8vw, 3rem);
-      line-height: 1.07;
-      letter-spacing: -0.02em;
-      text-transform: uppercase;
-      color: var(--pine);
-    }
-    .hero-copy p {
-      font-size: 1rem;
-      color: var(--muted);
-      max-width: 44ch;
-    }
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.8rem;
-      margin-top: 0.35rem;
-    }
-    .btn {
-      display: inline-block;
-      padding: 0.82rem 1.35rem;
-      font-size: 0.85rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      border-radius: 4px;
-      transition: background 0.15s ease, color 0.15s ease;
-    }
-    .btn-dawn { background: var(--dawn); color: var(--white); }
-    .btn-dawn:hover { background: var(--dawn-dark); }
-    .btn-outline { border: 1.5px solid var(--pine); color: var(--pine); }
-    .btn-outline:hover { background: var(--pine); color: var(--fog); }
-
-    /* TRUST BAR */
-    .trust-bar {
-      background: var(--pine);
-      color: var(--fog);
-      font-size: 0.82rem;
-      text-align: center;
-      padding: 0.8rem 1rem;
-      letter-spacing: 0.02em;
-    }
-
-    /* SECTIONS */
-    section {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 3.8rem 1.25rem;
-    }
-    .section-head {
+    section { padding: 3rem 0; }
+    .head {
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-      flex-wrap: wrap;
       gap: 1rem;
-      margin-bottom: 2rem;
-      border-bottom: 1px solid var(--feather);
-      padding-bottom: 0.9rem;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--line);
     }
-    h2 {
-      font-size: clamp(1.5rem, 2.7vw, 2.05rem);
-      text-transform: uppercase;
-      letter-spacing: -0.01em;
-      color: var(--pine);
-    }
-    .section-sub { font-size: 0.9rem; color: var(--muted); }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); text-transform: uppercase; line-height: 1.05; }
+    h2 { font-size: clamp(1.35rem, 2.5vw, 1.9rem); text-transform: uppercase; }
 
-    /* 3-STEP SYSTEM */
-    .steps {
+    .hero {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.2rem;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1.5rem;
+      padding: 2.5rem 0;
+      align-items: center;
     }
-    .step-card {
-      background: var(--pine);
-      color: var(--fog);
-      border-radius: 6px;
-      padding: 1.6rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
-      min-height: 235px;
-      border-top: 3px solid var(--dawn);
-    }
-    .step-num {
-      font-size: 2.15rem;
+    .hero-copy { display: flex; flex-direction: column; gap: 1rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.2rem;
+      border: 1px solid var(--yellow);
+      border-radius: 4px;
+      font-size: 0.82rem;
       font-weight: 800;
-      color: #E8A692;
-      line-height: 1;
-    }
-    .step-title {
-      font-size: 1.04rem;
-      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
     }
-    .step-item {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--feather);
-    }
-    .step-card p { font-size: 0.9rem; color: var(--fog); margin-top: 0.2rem; }
+    .btn-orange { background: var(--orange-2); }
+    .btn-green { background: var(--green-2); }
 
-    /* BUNDLES & CATALOG */
-    .bundles {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.25rem;
-    }
-    .card {
-      background: var(--white);
-      border: 1px solid var(--feather);
+    .steps, .kit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+    .prod-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
+
+    .step, .card {
+      border: 1px solid var(--line);
       border-radius: 6px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
     }
-    .card.featured { border: 2px solid var(--dawn); }
-    .thumb {
+    .step { padding: 1.35rem; gap: 0.45rem; }
+    .bg-green { background: var(--green-2); }
+    .bg-orange { background: var(--orange); }
+
+    .photo-box {
       aspect-ratio: 4 / 3;
-      background: var(--fog-card);
+      position: relative;
       display: grid;
       place-items: center;
-      color: var(--muted);
-      font-size: 0.78rem;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      position: relative;
-      padding: 1rem;
-      text-align: center;
+      border-bottom: 1px solid var(--line);
     }
-    .badge {
+    .photo-box svg { width: 100%; height: 100%; display: block; }
+    .tag {
       position: absolute;
-      top: 0.75rem;
-      left: 0.75rem;
-      background: var(--pine);
-      color: var(--fog);
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      padding: 0.25rem 0.55rem;
+      top: 0.65rem;
+      left: 0.65rem;
+      background: rgba(24, 50, 36, 0.9);
+      border: 1px solid var(--yellow);
+      padding: 0.2rem 0.5rem;
       border-radius: 3px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
     }
-    .badge.dawn { background: var(--dawn); color: var(--white); }
-    .card-body {
-      padding: 1.2rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-      flex: 1;
-    }
-    .card-title { font-size: 1.08rem; font-weight: 800; color: var(--pine); }
-    .card-meta { font-size: 0.84rem; color: var(--muted); }
-    .card-foot {
+
+    .card-body { padding: 1rem; display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+    .meta { font-size: 0.8rem; opacity: 0.95; }
+    .foot {
       margin-top: auto;
-      padding-top: 0.9rem;
+      padding-top: 0.7rem;
+      border-top: 1px solid var(--line);
       display: flex;
-      align-items: center;
       justify-content: space-between;
-      gap: 0.6rem;
-      border-top: 1px solid var(--fog-card);
+      align-items: center;
+      gap: 0.5rem;
     }
-    .price { font-size: 1.26rem; font-weight: 800; color: var(--slate); }
-    .price small { font-size: 0.72rem; font-weight: 500; color: var(--muted); display: block; }
-    .btn-buy {
-      background: var(--pine);
-      color: var(--fog);
-      padding: 0.62rem 1rem;
+    .price { font-weight: 900; font-size: 1.1rem; }
+    .buy {
+      background: var(--green);
+      border: 1px solid var(--yellow);
+      padding: 0.48rem 0.8rem;
       border-radius: 4px;
-      font-size: 0.82rem;
-      font-weight: 700;
+      font-size: 0.76rem;
+      font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-    .btn-buy:hover { background: var(--dawn); color: var(--white); }
-
-    .products {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1.1rem;
     }
 
-    /* INFO BOX */
-    .info-box {
-      background: var(--fog-card);
-      border: 1px solid var(--feather);
-      border-radius: 6px;
-      padding: 1.6rem;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.2rem;
-    }
-    .info-box h3 {
-      font-size: 0.92rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--pine);
-      margin-bottom: 0.35rem;
-    }
-    .info-box p { font-size: 0.86rem; color: var(--muted); }
-
-    /* FOOTER */
     footer {
-      background: var(--pine);
-      color: var(--feather);
-      padding: 2.6rem 1.25rem;
+      border-top: 1px solid var(--line);
+      padding: 2rem 0;
       font-size: 0.82rem;
+      background: #12261b;
     }
-    .footer-inner {
-      max-width: 1180px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: 1.5rem;
-    }
-    .footer-inner strong { color: var(--fog); }
-    .footer-links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 0.6rem; }
-    .footer-links a:hover { color: var(--white); text-decoration: underline; }
+    .footer-grid { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
 
     @media (max-width: 960px) {
-      .hero { grid-template-columns: 1fr; }
-      .hero-visual { min-height: 290px; }
-      .steps, .bundles, .info-box { grid-template-columns: 1fr; }
-      .products { grid-template-columns: repeat(2, 1fr); }
-      .footer-inner { grid-template-columns: 1fr; }
+      .hero, .steps, .kit-grid { grid-template-columns: 1fr; }
+      .prod-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 560px) {
       .nav-links { display: none; }
-      .products { grid-template-columns: 1fr; }
-      .hero-copy { padding: 2.2rem 1.25rem; }
+      .prod-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
   <header>
-    <nav class="nav">
+    <div class="wrap nav">
       <a href="#" class="brand">Atalanté</a>
-      <div class="nav-links">
-        <a href="#sistema">Equilibrio</a>
-        <a href="#kit">Kit Stagione</a>
+      <nav class="nav-links">
+        <a href="#sistema">Sistema</a>
+        <a href="#kit">Kit</a>
         <a href="#catalogo">Catalogo</a>
-        <a href="#info">Spedizioni &amp; Taglie</a>
-      </div>
-      <span class="batch-pill">Lotto n. 01 · 100 pezzi</span>
-    </nav>
+      </nav>
+    </div>
   </header>
 
-  <div class="hero">
-    <div class="hero-visual">
-      <!-- Carica img/atalante-hero.jpg nel repo per mostrare la visual completa -->
-      <img src="img/atalante-hero.jpg" alt="Atalanté — Custodi dell'equilibrio naturale" onerror="this.style.display='none'" />
-      <span class="hero-tag">Custodi dell'equilibrio naturale · Lotto n. 01</span>
-    </div>
-    <div class="hero-copy">
-      <span class="eyebrow">Atalanté · Lotti numerati</span>
-      <h1>Custodi dell'equilibrio naturale.</h1>
-      <p>Capi tecnici e cura dell'arma progettati in Italia in piccoli lotti. Rispetto del territorio, silenzio sul campo e zero superfluo.</p>
-      <div class="cta-row">
-        <a href="#kit" class="btn btn-dawn">Scopri i Kit Stagione</a>
-        <a href="#catalogo" class="btn btn-outline">Vedi i singoli pezzi</a>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Custodi dell'equilibrio naturale.</h1>
+        <p>Calze (2), guanti (2), scaldacollo (1), maglia termica (2) e cura. Varianti verde e arancione con logo Atalanté.</p>
+        <div class="cta-row">
+          <a href="#kit" class="btn btn-orange">Vedi Kit</a>
+          <a href="#catalogo" class="btn btn-green">Vedi Catalogo</a>
+        </div>
       </div>
-    </div>
-  </div>
 
-  <div class="trust-bar">
-    Spedizione tracciata 24/48h in Italia (€6,90 · gratuita sopra €65) &nbsp;•&nbsp; Cambio taglia semplice &nbsp;•&nbsp; Carta, Apple Pay e Klarna
-  </div>
-
-  <section id="sistema">
-    <div class="section-head">
-      <h2>Il Sistema Atalanté</h2>
-      <span class="section-sub">Tre passaggi essenziali per restare in equilibrio dal primo passo al rientro.</span>
-    </div>
-    <div class="steps">
-      <article class="step-card">
-        <div class="step-num">01</div>
-        <div class="step-title">Contatto (Base &amp; Grip)</div>
-        <div class="step-item">Calze Tecniche in Lana Merino</div>
-        <p>Il comfort inizia dallo scarpone. Lana merino termoregolatrice con rinforzi su tallone e punta per lunghe camminate nel sottobosco.</p>
-      </article>
-      <article class="step-card">
-        <div class="step-num">02</div>
-        <div class="step-title">Isolamento (Warmth)</div>
-        <div class="step-item">Micropile Quarter-Zip &amp; Cappello</div>
-        <p>Calore silenzioso. Micropile ad alta densità traspirante, pensato per muoversi tra i rovi senza fruscii e senza ingombro.</p>
-      </article>
-      <article class="step-card">
-        <div class="step-num">03</div>
-        <div class="step-title">Cura &amp; Manutenzione</div>
-        <div class="step-item">Olio Canna Liscia 100–150 ml</div>
-        <p>Il rituale del rientro. Olio protettivo ad alta adesione per canne lisce e meccaniche esposte a pioggia, umidità e residui di sparo.</p>
-      </article>
-    </div>
-  </section>
-
-  <section id="kit">
-    <div class="section-head">
-      <h2>I Kit Stagione</h2>
-      <span class="section-sub">Lotto n. 01 — Disponibilità limitata (100 pezzi totali)</span>
-    </div>
-    <div class="bundles">
-      <article class="card">
-        <div class="thumb">
-          <span class="badge">Zero rischio taglia</span>
-          Foto Kit Manutenzione &amp; Campo
+      <div class="card bg-green">
+        <div class="photo-box" style="background: var(--orange);">
+          <svg viewBox="0 0 400 300" aria-label="Logo Atalanté">
+            <rect width="400" height="300" fill="#b84a14" />
+            <circle cx="200" cy="125" r="56" fill="#183224" stroke="#ffe600" stroke-width="5" />
+            <path d="M200 84 L232 156 H213 L207 141 H193 L187 156 H168 Z" fill="#ffe600" />
+            <text x="200" y="218" text-anchor="middle" fill="#ffe600" font-size="34" font-weight="900" letter-spacing="8">ATALANTÉ</text>
+            <text x="200" y="248" text-anchor="middle" fill="#ffe600" font-size="13" font-weight="700" letter-spacing="3">LOTTO N. 01 · VERDE &amp; ARANCIONE</text>
+          </svg>
         </div>
-        <div class="card-body">
-          <div class="card-title">Il Kit Manutenzione &amp; Campo</div>
-          <p class="card-meta">1× Olio Canna Liscia + 1× Paio Calze Merino (39–42 / 43–46).</p>
-          <div class="card-foot">
-            <div class="price">€ 39,00 <small>+ €6,90 sped.</small></div>
-            <a href="https://buy.stripe.com/INCOLLA-LINK-KIT-1" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card featured">
-        <div class="thumb">
-          <span class="badge dawn">Più scelto · Sped. gratis</span>
-          Foto Set Apertura / Inverno
-        </div>
-        <div class="card-body">
-          <div class="card-title">Il Set Apertura / Inverno</div>
-          <p class="card-meta">1× Micropile Pullover + 1× Calze Merino + 1× Cappello/Cuffia. Risparmi ~12%.</p>
-          <div class="card-foot">
-            <div class="price">€ 89,00 <small>Spedizione inclusa</small></div>
-            <a href="https://buy.stripe.com/INCOLLA-LINK-KIT-2" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">
-          <span class="badge">Ideale in coppia</span>
-          Foto Scorta Stagione
-        </div>
-        <div class="card-body">
-          <div class="card-title">Scorta Stagione</div>
-          <p class="card-meta">2× Olio Canna Liscia + 1× Cappello/Cuffia taglia unica.</p>
-          <div class="card-foot">
-            <div class="price">€ 45,00 <small>+ €6,90 sped.</small></div>
-            <a href="https://buy.stripe.com/INCOLLA-LINK-KIT-3" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section id="catalogo">
-    <div class="section-head">
-      <h2>Catalogo Singolo</h2>
-      <span class="section-sub">Seleziona il singolo articolo dal Lotto n. 01.</span>
-    </div>
-    <div class="products">
-      <article class="card">
-        <div class="thumb">Foto Olio Fucile</div>
-        <div class="card-body">
-          <div class="card-title">Olio Canna Liscia</div>
-          <p class="card-meta">Flacone di precisione 100–150 ml. Protettivo anti-umidità.</p>
-          <div class="card-foot">
-            <div class="price">€ 17,00</div>
-            <a href="https://buy.stripe.com/INCOLLA-LINK-OLIO" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">Foto Calze Merino</div>
-        <div class="card-body">
-          <div class="card-title">Calze Tecniche Merino</div>
-          <p class="card-meta">Verde abete / grafite. Fasce 39–42 e 43–46.</p>
-          <div class="card-foot">
-            <div class="price">€ 20,00</div>
-            <a href="https://buy.stripe.com/INCOLLA-LINK-CALZE" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">Foto Micropile</div>
-        <div class="card-body">
-          <div class="card-title">Micropile Pullover</div>
-          <p class="card-meta">Quarter-zip silenzioso. Taglie M, L, XL, XXL.</p>
-          <div class="card-foot">
-            <div class="price">€ 72,00 <small>Sped. gratis</small></div>
-            <a href="https://buy.stripe.com/INCOLLA-LINK-PILE" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="thumb">Foto Cappello / Cuffia</div>
-        <div class="card-body">
-          <div class="card-title">Cuffia / Cappello</div>
-          <p class="card-meta">Taglia unica. Caldo, compatto e traspirante.</p>
-          <div class="card-foot">
-            <div class="price">€ 23,00</div>
-            <a href="https://buy.stripe.com/INCOLLA-LINK-CAPPELLO" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
-          </div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section id="info">
-    <div class="info-box">
-      <div>
-        <h3>Guida taglie Micropile</h3>
-        <p>Vestibilità leggermente comoda per una camicia sotto. Esempio: 1,82 m, 80 kg → taglia <strong>L</strong>.</p>
       </div>
-      <div>
-        <h3>Spedizioni &amp; Ritiro</h3>
-        <p>Corriere espresso tracciato 24/48h a <strong>€6,90</strong> (gratuita da <strong>€65</strong>). Disponibile ritiro in zona.</p>
+    </section>
+
+    <!-- 1. SISTEMA -->
+    <section id="sistema">
+      <div class="head">
+        <h2>01 · Sistema</h2>
+        <span class="meta">Contatto · Isolamento · Cura</span>
       </div>
-      <div>
-        <h3>Cambi &amp; Recesso</h3>
-        <p>Recesso entro 14 giorni dalla consegna. Cambio taglia con contributo reso di €6 (gratuito per difetti).</p>
+      <div class="steps">
+        <article class="step bg-green">
+          <strong>01 · Contatto</strong>
+          <p>Calze (2 pesi), guanti (2 pesi) e scaldacollo (1 variante).</p>
+        </article>
+        <article class="step bg-orange">
+          <strong>02 · Isolamento</strong>
+          <p>Maglia termica (2 varianti di peso) per salite e soste.</p>
+        </article>
+        <article class="step bg-green">
+          <strong>03 · Cura</strong>
+          <p>Olio canna liscia e kit di rientro.</p>
+        </article>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- 2. KIT -->
+    <section id="kit">
+      <div class="head">
+        <h2>02 · Kit Stagione</h2>
+        <span class="meta">Stripe Payment Links</span>
+      </div>
+      <div class="kit-grid">
+        <article class="card bg-orange">
+          <div class="photo-box" style="background: var(--green-2);">
+            <span class="tag">Kit 1</span>
+            <svg viewBox="0 0 400 300">
+              <rect width="400" height="300" fill="#244a35" />
+              <rect x="80" y="65" width="240" height="145" rx="14" fill="#b84a14" stroke="#ffe600" stroke-width="4" />
+              <text x="200" y="132" text-anchor="middle" fill="#ffe600" font-size="28" font-weight="900">ATALANTÉ</text>
+              <text x="200" y="168" text-anchor="middle" fill="#ffe600" font-size="18" font-weight="800">KIT ALBA FREDDA</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <strong>Kit Alba Fredda</strong>
+            <span class="meta">Verde / Arancione</span>
+            <div class="foot">
+              <span class="price">€ 42</span>
+              <a class="buy" href="https://buy.stripe.com/KIT-1" target="_blank" rel="noopener">Compra</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-green">
+          <div class="photo-box" style="background: var(--orange-2);">
+            <span class="tag">Kit 2</span>
+            <svg viewBox="0 0 400 300">
+              <rect width="400" height="300" fill="#dc621c" />
+              <rect x="80" y="65" width="240" height="145" rx="14" fill="#183224" stroke="#ffe600" stroke-width="4" />
+              <text x="200" y="132" text-anchor="middle" fill="#ffe600" font-size="28" font-weight="900">ATALANTÉ</text>
+              <text x="200" y="168" text-anchor="middle" fill="#ffe600" font-size="18" font-weight="800">SET INVERNO</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <strong>Set Inverno</strong>
+            <span class="meta">Verde / Arancione</span>
+            <div class="foot">
+              <span class="price">€ 89</span>
+              <a class="buy" href="https://buy.stripe.com/KIT-2" target="_blank" rel="noopener">Compra</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card bg-orange">
+          <div class="photo-box" style="background: var(--green);">
+            <span class="tag">Kit 3</span>
+            <svg viewBox="0 0 400 300">
+              <rect width="400" height="300" fill="#183224" />
+              <rect x="80" y="65" width="240" height="145" rx="14" fill="#b84a14" stroke="#ffe600" stroke-width="4" />
+              <text x="200" y="132" text-anchor="middle" fill="#ffe600" font-size="28" font-weight="900">ATALANTÉ</text>
+              <text x="200" y="168" text-anchor="middle" fill="#ffe600" font-size="18" font-weight="800">KIT RIENTRO</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <strong>Kit Rientro</strong>
+            <span class="meta">Verde / Arancione</span>
+            <div class="foot">
+              <span class="price">€ 39</span>
+              <a class="buy" href="https://buy.stripe.com/KIT-3" target="_blank" rel="noopener">Compra</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. CATALOGO -->
+    <section id="catalogo">
+      <div class="head">
+        <h2>03 · Catalogo</h2>
+        <span class="meta">Calze ×2 · Guanti ×2 · Scaldacollo ×1 · Termica ×2</span>
+      </div>
+      <div class="prod-grid">
+        <article class="card bg-green">
+          <div class="photo-box" style="background: var(--orange);">
+            <span class="tag">Calze 1/2</span>
+            <svg viewBox="0 0 400 300">
+              <path d="M165 55 H235 V175 L295 205 L270 250 L165 215 Z" fill="#183224" stroke="#ffe600" stroke-width="5" />
+              <text x="200" y="145" text-anchor="middle" fill="#ffe600" font-size="20" font-weight="900">ATALANTÉ</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <strong>Calze Leggere</strong>
+            <span class="meta">Verde / Arancione</span>
+            <div class="foot"><span class="price">€ 19</span><a class="buy" href="https://buy.stripe.com/CALZE-1" target="_blank" rel="noopener">Compra</a></div>
+          </div>
+        </article>
+
+        <article class="card bg-orange">
+          <div class="photo-box" style="background: var(--green-2);">
+            <span class="tag">Calze 2/2</span>
+            <svg viewBox="0 0 400 300">
+              <path d="M165 55 H235 V175 L295 205 L270 250 L165 215 Z" fill="#b84a14" stroke="#ffe600" stroke-width="5" />
+              <text x="200" y="145" text-anchor="middle" fill="#ffe600" font-size="20" font-weight="900">ATALANTÉ</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <strong>Calze Pesanti</strong>
+            <span class="meta">Verde / Arancione</span>
+            <div class="foot"><span class="price">€ 22</span><a class="buy" href="https://buy.stripe.com/CALZE-2" target="_blank" rel="noopener">Compra</a></div>
+          </div>
+        </article>
+
+        <article class="card bg-green">
+          <div class="photo-box" style="background: var(--orange-2);">
+            <span class="tag">Guanti 1/2</span>
+            <svg viewBox="0 0 400 300">
+              <rect x="130" y="75" width="140" height="150" rx="28" fill="#183224" stroke="#ffe600" stroke-width="5" />
+              <text x="200" y="158" text-anchor="middle" fill="#ffe600" font-size="20" font-weight="900">ATALANTÉ</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <strong>Guanti Tattili</strong>
+            <span class="meta">Verde / Arancione</span>
+            <div class="foot"><span class="price">€ 24</span><a class="buy" href="https://buy.stripe.com/GUANTI-1" target="_blank" rel="noopener">Compra</a></div>
+          </div>
+        </article>
+
+        <article class="card bg-orange">
+          <div class="photo-box" style="background: var(--green);">
+            <span class="tag">Guanti 2/2</span>
+            <svg viewBox="0 0 400 300">
+              <rect x="130" y="75" width="140" height="150" rx="28" fill="#dc621c" stroke="#ffe600" stroke-width="5" />
+              <text x="200" y="158" text-anchor="middle" fill="#ffe600" font-size="20" font-weight="900">ATALANTÉ</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <strong>Guanti Termici</strong>
+            <span class="meta">Verde / Arancione</span>
+            <div class="foot"><span class="price">€ 28</span><a class="buy" href="https://buy.stripe.com/GUANTI-2" target="_blank" rel="noopener">Compra</a></div>
+          </div>
+        </article>
+
+        <article class="card bg-green">
+          <div class="photo-box" style="background: var(--orange);">
+            <span class="tag">Scaldacollo 1/1</span>
+            <svg viewBox="0 0 400 300">
+              <rect x="105" y="85" width="190" height="130" rx="18" fill="#183224" stroke="#ffe600" stroke-width="5" />
+              <text x="200" y="158" text-anchor="middle" fill="#ffe600" font-size="22" font-weight="900">ATALANTÉ</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <strong>Scaldacollo</strong>
+            <span class="meta">Verde / Arancione</span>
+            <div class="foot"><span class="price">€ 20</span><a class="buy" href="https://buy.stripe.com/SCALDACOLLO" target="_blank" rel="noopener">Compra</a></div>
+          </div>
+        </article>
+
+        <article class="card bg-orange">
+          <div class="photo-box" style="background: var(--green-2);">
+            <span class="tag">Termica 1/2</span>
+            <svg viewBox="0 0 400 300">
+              <path d="M110 85 H290 L325 145 L285 170 L265 135 V235 H135 V135 L115 170 L75 145 Z" fill="#b84a14" stroke="#ffe600" stroke-width="5" />
+              <text x="200" y="185" text-anchor="middle" fill="#ffe600" font-size="18" font-weight="900">ATALANTÉ</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <strong>Termica Leggera</strong>
+            <span class="meta">Verde / Arancione</span>
+            <div class="foot"><span class="price">€ 54</span><a class="buy" href="https://buy.stripe.com/TERMICA-1" target="_blank" rel="noopener">Compra</a></div>
+          </div>
+        </article>
+
+        <article class="card bg-green">
+          <div class="photo-box" style="background: var(--orange-2);">
+            <span class="tag">Termica 2/2</span>
+            <svg viewBox="0 0 400 300">
+              <path d="M110 85 H290 L325 145 L285 170 L265 135 V235 H135 V135 L115 170 L75 145 Z" fill="#183224" stroke="#ffe600" stroke-width="5" />
+              <text x="200" y="185" text-anchor="middle" fill="#ffe600" font-size="18" font-weight="900">ATALANTÉ</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <strong>Termica Pesante</strong>
+            <span class="meta">Verde / Arancione</span>
+            <div class="foot"><span class="price">€ 64</span><a class="buy" href="https://buy.stripe.com/TERMICA-2" target="_blank" rel="noopener">Compra</a></div>
+          </div>
+        </article>
+
+        <article class="card bg-orange">
+          <div class="photo-box" style="background: var(--green);">
+            <span class="tag">Cura</span>
+            <svg viewBox="0 0 400 300">
+              <rect x="165" y="65" width="70" height="175" rx="12" fill="#dc621c" stroke="#ffe600" stroke-width="5" />
+              <text x="200" y="160" text-anchor="middle" fill="#ffe600" font-size="15" font-weight="900">ATALANTÉ</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <strong>Olio Canna Liscia</strong>
+            <span class="meta">Verde / Arancione</span>
+            <div class="foot"><span class="price">€ 17</span><a class="buy" href="https://buy.stripe.com/OLIO" target="_blank" rel="noopener">Compra</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <div class="footer-inner">
+    <div class="wrap footer-grid">
+      <div><strong>ATALANTÉ</strong> · P.IVA [INSERISCI] · PEC [INSERISCI]</div>
       <div>
-        <strong>ATALANTÉ</strong> — Custodi dell'equilibrio naturale.<br />
-        Ragione sociale / Nome: <em>[INSERISCI]</em> · Sede: <em>[INDIRIZZO]</em><br />
-        P.IVA: <em>[INSERISCI P.IVA]</em> · PEC: <em>[INSERISCI PEC]</em> · Email: <em>[EMAIL SUPPORTO]</em>
-      </div>
-      <div>
-        <strong>Informative obbligatorie</strong>
-        <div class="footer-links">
-          <a href="recesso.html">Diritto di recesso (14 gg)</a>
-          <a href="termini.html">Termini e condizioni</a>
-          <a href="privacy.html">Privacy &amp; Cookie Policy</a>
-        </div>
+        <a href="privacy.html">Privacy</a> ·
+        <a href="termini.html">Termini</a> ·
+        <a href="recesso.html">Recesso</a>
       </div>
     </div>
   </footer>
-
 </body>
 </html>
