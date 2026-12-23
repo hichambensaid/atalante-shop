@@ -4,37 +4,38 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Atalanté — Custodi dell'equilibrio naturale</title>
-  <meta name="description" content="Atalanté: abbigliamento tecnico da caccia e freddo. Lotto n. 01 in verde bosco, arancione bruciato e scritta gialla." />
+  <meta name="description" content="Atalanté: custodi dell'equilibrio naturale. Lotto n. 01 in verde abete, arancione tramonto e nebbia chiara." />
   <style>
     :root {
-      --bg-dark: #101f17;
-      --bg-panel: #16291f;
-      --bg-card: #1d3528;
-      --orange: #d95b16;
-      --orange-dark: #a8420c;
-      --yellow: #ffe600;
-      --yellow-soft: #fff066;
-      --line: rgba(255, 230, 0, 0.22);
-      --line-strong: rgba(255, 230, 0, 0.55);
+      --pine-dark: #111f17;
+      --pine: #203729;
+      --pine-mid: #2c4938;
+      --sunset: #d88c6f;
+      --sunset-deep: #b86a4f;
+      --mist: #f1e4dc;
+      --mist-soft: #d9c8be;
+      --slate: #7a7670;
+      --line: rgba(241, 228, 220, 0.22);
+      --line-strong: rgba(216, 140, 111, 0.65);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg-dark);
-      color: var(--yellow);
+      background: var(--pine-dark);
+      color: var(--mist);
       line-height: 1.5;
     }
-    a { color: var(--yellow); text-decoration: none; }
+    a { color: var(--mist); text-decoration: none; }
 
-    /* TOP MICRO BAR */
+    /* TOP BAR */
     .topbar {
-      background: #0b1610;
-      color: var(--yellow-soft);
+      background: #0b140f;
+      color: var(--mist-soft);
       font-size: 0.7rem;
       font-weight: 800;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
       text-align: center;
       padding: 0.45rem 1rem;
@@ -46,7 +47,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(16, 31, 23, 0.94);
+      background: rgba(17, 31, 23, 0.94);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--line);
     }
@@ -64,35 +65,39 @@
       align-items: center;
       gap: 0.65rem;
       font-weight: 900;
-      letter-spacing: 0.18em;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
+      color: var(--mist);
     }
-    .brand svg { width: 30px; height: 30px; flex: 0 0 auto; }
+    .brand svg { width: 28px; height: 28px; flex: 0 0 auto; }
     .nav-links {
       display: flex;
       gap: 1.35rem;
       font-size: 0.8rem;
       font-weight: 700;
       letter-spacing: 0.04em;
+      color: var(--mist-soft);
     }
-    .nav-links a:hover { color: var(--yellow-soft); text-decoration: underline; }
+    .nav-links a:hover { color: var(--sunset); }
     .nav-actions { display: flex; align-items: center; gap: 0.6rem; }
     .nav-ghost {
       font-size: 0.76rem;
       font-weight: 800;
       padding: 0.45rem 0.8rem;
-      border: 1px solid var(--line-strong);
+      border: 1px solid var(--line);
       border-radius: 4px;
-      background: var(--bg-panel);
+      background: var(--pine);
+      color: var(--mist);
     }
     .nav-cta {
       font-size: 0.76rem;
       font-weight: 900;
       padding: 0.48rem 0.95rem;
       border-radius: 4px;
-      background: var(--orange);
-      border: 1px solid var(--yellow);
+      background: var(--sunset);
+      color: var(--pine-dark);
+      border: 1px solid var(--mist);
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
@@ -100,94 +105,90 @@
     /* HERO */
     .hero {
       position: relative;
-      min-height: 560px;
-      display: flex;
-      align-items: center;
       overflow: hidden;
       border-bottom: 1px solid var(--line);
       background:
-        radial-gradient(circle at 78% 35%, rgba(217, 91, 22, 0.34), transparent 48%),
-        linear-gradient(90deg, rgba(16, 31, 23, 0.96) 0%, rgba(16, 31, 23, 0.78) 54%, rgba(16, 31, 23, 0.35) 100%),
-        repeating-linear-gradient(135deg, #16291f 0 18px, #122219 18px 36px);
+        radial-gradient(circle at 76% 24%, rgba(216, 140, 111, 0.36), transparent 46%),
+        radial-gradient(circle at 88% 58%, rgba(232, 196, 176, 0.14), transparent 42%),
+        linear-gradient(90deg, rgba(17, 31, 23, 0.97) 0%, rgba(32, 55, 41, 0.86) 56%, rgba(17, 31, 23, 0.55) 100%);
     }
     .hero-inner {
-      position: relative;
-      z-index: 2;
       max-width: 1200px;
-      width: 100%;
       margin: 0 auto;
-      padding: 3.8rem 1.25rem 2.2rem;
+      padding: 3.6rem 1.25rem 2.2rem;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1.12fr 0.88fr;
       gap: 2rem;
-      align-items: end;
+      align-items: center;
     }
     .kicker {
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 800;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: var(--orange);
-      background: rgba(16, 31, 23, 0.85);
+      color: var(--sunset);
+      background: rgba(17, 31, 23, 0.85);
       display: inline-block;
       padding: 0.25rem 0.55rem;
-      border: 1px solid rgba(217, 91, 22, 0.6);
+      border: 1px solid var(--line-strong);
       border-radius: 3px;
       margin-bottom: 0.9rem;
     }
     h1 {
-      font-size: clamp(2.4rem, 5vw, 3.8rem);
-      line-height: 1.02;
+      font-size: clamp(2.3rem, 4.8vw, 3.6rem);
+      line-height: 1.03;
       font-weight: 900;
       letter-spacing: -0.02em;
       margin-bottom: 1rem;
+      color: var(--mist);
     }
-    h1 span { color: var(--orange); }
+    h1 span { color: var(--sunset); }
     .hero-sub {
       max-width: 52ch;
-      font-size: 0.98rem;
-      color: var(--yellow-soft);
-      margin-bottom: 1.5rem;
+      font-size: 0.96rem;
+      color: var(--mist-soft);
+      margin-bottom: 1.45rem;
     }
     .hero-btns { display: flex; flex-wrap: wrap; gap: 0.85rem; align-items: center; }
     .btn-primary {
-      background: var(--orange);
-      border: 1px solid var(--yellow);
-      padding: 0.82rem 1.35rem;
+      background: var(--sunset);
+      color: var(--pine-dark);
+      border: 1px solid var(--mist);
+      padding: 0.8rem 1.3rem;
       border-radius: 4px;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 900;
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
     .btn-secondary {
-      padding: 0.82rem 1.15rem;
-      border: 1px solid var(--line-strong);
+      padding: 0.8rem 1.15rem;
+      border: 1px solid var(--line);
       border-radius: 4px;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 800;
-      background: rgba(16, 31, 23, 0.72);
+      color: var(--mist);
+      background: rgba(17, 31, 23, 0.65);
     }
 
-    .hero-emblem-card {
-      background: rgba(22, 41, 31, 0.9);
-      border: 1px solid var(--line-strong);
+    .poster-frame {
       border-radius: 6px;
       overflow: hidden;
+      border: 1px solid var(--line-strong);
+      background: var(--pine);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
-    .hero-emblem-card svg { width: 100%; height: auto; display: block; }
+    .poster-frame svg { width: 100%; height: auto; display: block; }
 
     /* HERO FEATURE STRIP */
     .hero-strip {
-      position: relative;
-      z-index: 2;
       max-width: 1200px;
-      margin: 0 auto 2rem;
-      padding: 1.15rem 1.25rem;
+      margin: 0 auto 2.2rem;
+      padding: 1.1rem 1.25rem;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 1.25rem;
-      background: rgba(11, 22, 16, 0.92);
+      background: rgba(11, 20, 15, 0.9);
       border: 1px solid var(--line);
       border-radius: 6px;
     }
@@ -195,63 +196,55 @@
     .strip-ico {
       width: 34px; height: 34px; flex: 0 0 auto;
       border-radius: 4px;
-      border: 1px solid var(--orange);
+      border: 1px solid var(--sunset);
       display: grid; place-items: center;
-      font-weight: 900; color: var(--orange);
-      background: var(--bg-dark);
+      font-weight: 900; color: var(--sunset);
+      background: var(--pine);
+      font-size: 0.82rem;
     }
-    .strip-item strong { display: block; font-size: 0.86rem; }
-    .strip-item span { font-size: 0.78rem; color: var(--yellow-soft); }
+    .strip-item strong { display: block; font-size: 0.86rem; color: var(--mist); }
+    .strip-item span { font-size: 0.78rem; color: var(--mist-soft); }
 
     /* SECTIONS */
-    section { max-width: 1200px; margin: 0 auto; padding: 3.6rem 1.25rem; }
-    .sec-center { text-align: center; margin-bottom: 2.1rem; }
-    .sec-center h2 { font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 900; text-transform: uppercase; letter-spacing: 0.04em; }
-    .sec-center h2 span { color: var(--orange); }
-    .sec-center p { font-size: 0.92rem; color: var(--yellow-soft); margin-top: 0.35rem; }
+    section { max-width: 1200px; margin: 0 auto; padding: 3.5rem 1.25rem; }
+    .sec-center { text-align: center; margin-bottom: 2rem; }
+    .sec-center h2 { font-size: clamp(1.45rem, 3vw, 2.15rem); font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; }
+    .sec-center h2 span { color: var(--sunset); }
+    .sec-center p { font-size: 0.9rem; color: var(--mist-soft); margin-top: 0.35rem; }
 
-    /* 3 COLLECTION CARDS */
+    /* COLLECTIONS */
     .collections-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; }
     .col-card {
       position: relative;
       border-radius: 6px;
       overflow: hidden;
       border: 1px solid var(--line);
-      min-height: 290px;
+      min-height: 280px;
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      background: var(--bg-card);
+      background: var(--pine);
     }
-    .col-card svg.bg-art {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: 0.55;
-    }
+    .col-card svg.bg-art { position: absolute; inset: 0; width: 100%; height: 100%; }
     .col-overlay {
-      position: relative;
-      z-index: 2;
-      padding: 1.35rem;
-      background: linear-gradient(180deg, transparent 0%, rgba(11, 22, 16, 0.95) 65%);
+      position: relative; z-index: 2;
+      padding: 1.3rem;
+      background: linear-gradient(180deg, transparent 0%, rgba(11, 20, 15, 0.95) 68%);
     }
-    .col-overlay h3 { font-size: 1.12rem; font-weight: 900; }
-    .col-overlay p { font-size: 0.8rem; color: var(--yellow-soft); margin: 0.2rem 0 0.55rem; }
-    .col-link { font-size: 0.78rem; font-weight: 800; color: var(--orange); }
+    .col-overlay h3 { font-size: 1.1rem; font-weight: 900; color: var(--mist); }
+    .col-overlay p { font-size: 0.8rem; color: var(--mist-soft); margin: 0.2rem 0 0.5rem; }
+    .col-link { font-size: 0.78rem; font-weight: 800; color: var(--sunset); }
 
-    /* SPLIT TECH / SYSTEM BLOCK */
-    .tech-section {
-      background: var(--bg-panel);
+    /* SPLIT TECH / SYSTEM */
+    .tech-band {
+      background: var(--pine);
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
-      max-width: none;
     }
     .tech-inner {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 3.6rem 1.25rem;
+      padding: 3.5rem 1.25rem;
       display: grid;
       grid-template-columns: 1.05fr 0.95fr;
       gap: 1.8rem;
@@ -260,40 +253,41 @@
     .tech-hero-box {
       border-radius: 6px;
       overflow: hidden;
-      border: 1px solid var(--line);
-      min-height: 390px;
-      position: relative;
+      border: 1px solid var(--line-strong);
+      min-height: 380px;
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      background: linear-gradient(160deg, #234231 0%, #101f17 65%, #5c270b 100%);
       padding: 2rem;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(216, 140, 111, 0.42), transparent 52%),
+        linear-gradient(175deg, rgba(32, 55, 41, 0.55) 0%, rgba(17, 31, 23, 0.96) 80%);
     }
-    .tech-hero-box h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); font-weight: 900; text-transform: uppercase; line-height: 1.06; }
-    .tech-hero-box h2 span { color: var(--orange); }
-    .tech-hero-box p { font-size: 0.9rem; color: var(--yellow-soft); margin: 0.75rem 0 1.2rem; max-width: 44ch; }
+    .tech-hero-box h2 { font-size: clamp(1.65rem, 3vw, 2.3rem); font-weight: 900; text-transform: uppercase; line-height: 1.06; }
+    .tech-hero-box h2 span { color: var(--sunset); }
+    .tech-hero-box p { font-size: 0.88rem; color: var(--mist-soft); margin: 0.75rem 0 1.2rem; max-width: 44ch; }
     .tech-specs { display: flex; flex-direction: column; gap: 0.9rem; }
     .spec-row {
       display: grid;
       grid-template-columns: 150px 1fr;
       gap: 1rem;
-      background: var(--bg-card);
+      background: var(--pine-dark);
       border: 1px solid var(--line);
       border-radius: 6px;
       overflow: hidden;
       align-items: center;
     }
-    .spec-thumb { height: 100%; min-height: 104px; display: grid; place-items: center; background: #101f17; border-right: 1px solid var(--line); }
-    .spec-thumb svg { width: 100%; height: 100%; }
+    .spec-thumb { height: 100%; min-height: 104px; border-right: 1px solid var(--line); }
+    .spec-thumb svg { width: 100%; height: 100%; display: block; }
     .spec-copy { padding: 0.85rem 1rem 0.85rem 0; }
-    .spec-copy h3 { font-size: 0.84rem; font-weight: 900; text-transform: uppercase; color: var(--orange); margin-bottom: 0.25rem; }
-    .spec-copy p { font-size: 0.8rem; color: var(--yellow-soft); }
+    .spec-copy h3 { font-size: 0.84rem; font-weight: 900; text-transform: uppercase; color: var(--sunset); margin-bottom: 0.25rem; }
+    .spec-copy p { font-size: 0.8rem; color: var(--mist-soft); }
 
-    /* CATALOG + FILTERS */
+    /* FILTERS & CATALOG */
     .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-bottom: 1.6rem; }
     .filter-btn {
-      background: var(--bg-panel);
-      color: var(--yellow);
+      background: var(--pine);
+      color: var(--mist);
       border: 1px solid var(--line);
       border-radius: 4px;
       padding: 0.48rem 0.9rem;
@@ -302,11 +296,11 @@
       text-transform: uppercase;
       cursor: pointer;
     }
-    .filter-btn.active, .filter-btn:hover { background: var(--orange); border-color: var(--yellow); }
+    .filter-btn.active, .filter-btn:hover { background: var(--sunset); color: var(--pine-dark); border-color: var(--mist); }
 
     .prod-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.05rem; }
     .prod-card {
-      background: var(--bg-panel);
+      background: var(--pine);
       border: 1px solid var(--line);
       border-radius: 6px;
       overflow: hidden;
@@ -317,33 +311,35 @@
     .prod-art svg { width: 100%; height: 100%; display: block; }
     .prod-tag {
       position: absolute; top: 0.55rem; left: 0.55rem;
-      background: rgba(16, 31, 23, 0.92);
-      border: 1px solid var(--line-strong);
+      background: rgba(17, 31, 23, 0.92);
+      color: var(--mist);
+      border: 1px solid var(--line);
       border-radius: 3px;
       padding: 0.18rem 0.48rem;
       font-size: 0.66rem; font-weight: 800; text-transform: uppercase;
     }
     .prod-body { padding: 0.95rem; display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
-    .prod-title { font-size: 0.98rem; font-weight: 900; }
+    .prod-title { font-size: 0.98rem; font-weight: 900; color: var(--mist); }
     .swatches { display: flex; gap: 0.35rem; }
     .swatch {
-      background: var(--bg-dark);
-      color: var(--yellow);
+      background: var(--pine-dark);
+      color: var(--mist-soft);
       border: 1px solid var(--line);
       border-radius: 3px;
-      padding: 0.16rem 0.45rem;
+      padding: 0.16rem 0.46rem;
       font-size: 0.68rem; font-weight: 800; text-transform: uppercase;
       cursor: pointer;
     }
-    .swatch.active { background: var(--orange); border-color: var(--yellow); }
+    .swatch.active { background: var(--sunset); color: var(--pine-dark); border-color: var(--mist); }
     .prod-foot {
       margin-top: auto; padding-top: 0.65rem; border-top: 1px solid var(--line);
       display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;
     }
-    .price { font-weight: 900; font-size: 1.08rem; }
+    .price { font-weight: 900; font-size: 1.08rem; color: var(--mist); }
     .buy-btn {
-      background: var(--orange);
-      border: 1px solid var(--yellow);
+      background: var(--sunset);
+      color: var(--pine-dark);
+      border: 1px solid var(--mist);
       border-radius: 4px;
       padding: 0.44rem 0.78rem;
       font-size: 0.74rem; font-weight: 900; text-transform: uppercase;
@@ -352,22 +348,23 @@
     /* KITS */
     .kits-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; }
     .kit-card {
-      background: var(--bg-card);
+      background: var(--pine);
       border: 1px solid var(--line);
       border-radius: 6px;
       padding: 1.4rem;
       display: flex; flex-direction: column; gap: 0.55rem;
     }
-    .kit-card .label { font-size: 0.7rem; font-weight: 900; text-transform: uppercase; color: var(--orange); letter-spacing: 0.1em; }
+    .kit-card .label { font-size: 0.7rem; font-weight: 900; text-transform: uppercase; color: var(--sunset); letter-spacing: 0.12em; }
     .kit-card h3 { font-size: 1.15rem; font-weight: 900; }
-    .kit-card p { font-size: 0.85rem; color: var(--yellow-soft); }
+    .kit-card p { font-size: 0.85rem; color: var(--mist-soft); }
 
     /* FOOTER */
     footer {
-      background: #0b1610;
+      background: #0b140f;
       border-top: 1px solid var(--line);
       padding: 2.2rem 1.25rem;
       font-size: 0.82rem;
+      color: var(--mist-soft);
     }
     .footer-inner {
       max-width: 1200px; margin: 0 auto;
@@ -375,19 +372,19 @@
     }
     .footer-links { display: flex; gap: 1.1rem; }
     .footer-links button {
-      background: none; border: none; color: var(--yellow);
+      background: none; border: none; color: var(--sunset);
       font-size: 0.82rem; font-weight: 700; text-decoration: underline; cursor: pointer;
     }
 
     dialog {
       margin: auto; max-width: 660px; width: calc(100% - 2rem);
-      background: var(--bg-panel); color: var(--yellow);
-      border: 1px solid var(--yellow); border-radius: 6px; padding: 1.4rem;
+      background: var(--pine); color: var(--mist);
+      border: 1px solid var(--sunset); border-radius: 6px; padding: 1.4rem;
     }
     dialog::backdrop { background: rgba(0, 0, 0, 0.75); }
     .dlg-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 0.6rem; margin-bottom: 0.9rem; }
-    .dlg-close { background: var(--orange); color: var(--yellow); border: 1px solid var(--yellow); border-radius: 4px; padding: 0.3rem 0.65rem; font-weight: 800; cursor: pointer; }
-    .dlg-body p { font-size: 0.88rem; color: var(--yellow-soft); margin-bottom: 0.6rem; }
+    .dlg-close { background: var(--sunset); color: var(--pine-dark); border: 1px solid var(--mist); border-radius: 4px; padding: 0.3rem 0.65rem; font-weight: 800; cursor: pointer; }
+    .dlg-body p { font-size: 0.88rem; color: var(--mist-soft); margin-bottom: 0.6rem; }
 
     @media (max-width: 980px) {
       .hero-inner, .hero-strip, .collections-grid, .tech-inner, .kits-grid { grid-template-columns: 1fr; }
@@ -403,14 +400,14 @@
 </head>
 <body>
 
-  <div class="topbar">Abbigliamento tecnico da caccia &amp; freddo · Lotto n. 01 · Verde bosco, arancione &amp; giallo</div>
+  <div class="topbar">Atalanté · Custodi dell'equilibrio naturale · Lotto n. 01</div>
 
   <header>
     <div class="nav">
       <a href="#" class="brand">
         <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
-          <rect x="2" y="2" width="36" height="36" rx="6" stroke="#ffe600" stroke-width="2.4" />
-          <path d="M20 8L30 30H25.2L23.2 25.3H16.8L14.8 30H10L20 8ZM18.4 21.4H21.6L20 16.8L18.4 21.4Z" fill="#ffe600" />
+          <rect x="2" y="2" width="36" height="36" rx="6" stroke="#d88c6f" stroke-width="2" />
+          <path d="M20 8L30 30H25.2L23.2 25.3H16.8L14.8 30H10L20 8Z" fill="#203729" stroke="#f1e4dc" stroke-width="1.6" />
         </svg>
         <span>Atalanté</span>
       </a>
@@ -431,10 +428,10 @@
     <div>
       <div class="hero-inner">
         <div>
-          <span class="kicker">Technical Hunting Apparel</span>
+          <span class="kicker">Equilibrio · Bosco &amp; Tramonto</span>
           <h1>Resta al caldo.<br />Muoviti in silenzio.<br /><span>Resta lucido.</span></h1>
           <p class="hero-sub">
-            Custodi dell'equilibrio naturale. Sezione 01 Contatto con calze (2), guanti (2), scaldacollo (1) e maglie termiche (2); 02 Isolamento con pile e gilet; 03 Cura con olio canna liscia.
+            Sezione 01 Contatto con calze (2), guanti (2), scaldacollo (1) e maglie termiche (2); 02 Isolamento con pile e gilet; 03 Cura con olio canna liscia.
           </p>
           <div class="hero-btns">
             <a href="#catalogo" class="btn-primary">Esplora Catalogo &rarr;</a>
@@ -442,13 +439,20 @@
           </div>
         </div>
 
-        <div class="hero-emblem-card">
-          <svg viewBox="0 0 420 260" aria-label="Logo Atalanté">
-            <rect width="420" height="260" fill="#13251b" />
-            <circle cx="210" cy="108" r="54" fill="#1d3528" stroke="#d95b16" stroke-width="5" />
-            <path d="M210 68L240 138H222L216.5 124H203.5L198 138H180L210 68Z" fill="#ffe600" />
-            <text x="210" y="198" text-anchor="middle" fill="#ffe600" font-size="32" font-weight="900" letter-spacing="8">ATALANTÉ</text>
-            <text x="210" y="228" text-anchor="middle" fill="#d95b16" font-size="12" font-weight="800" letter-spacing="3">CUSTODI DELL'EQUILIBRIO NATURALE</text>
+        <div class="poster-frame">
+          <svg viewBox="0 0 440 320" aria-label="Poster Atalanté">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#e8c4b0" />
+                <stop offset="52%" stop-color="#d88c6f" />
+                <stop offset="100%" stop-color="#203729" />
+              </linearGradient>
+            </defs>
+            <rect width="440" height="320" fill="url(#sky)" />
+            <polygon points="0,320 0,210 95,165 180,220 295,140 440,215 440,320" fill="#14241a" opacity="0.92" />
+            <circle cx="290" cy="182" r="68" fill="#5a5854" opacity="0.45" />
+            <text x="220" y="102" text-anchor="middle" fill="#182b20" font-size="44" font-weight="900" letter-spacing="10">ATALANTÉ</text>
+            <text x="220" y="132" text-anchor="middle" fill="#2c2a27" font-size="12" font-weight="800" letter-spacing="4">CUSTODI DELL'EQUILIBRIO NATURALE</text>
           </svg>
         </div>
       </div>
@@ -472,7 +476,7 @@
           <div class="strip-ico">03</div>
           <div>
             <strong>Cura sul campo</strong>
-            <span>Olio canna liscia e varianti verde / arancione</span>
+            <span>Olio canna liscia · Verde abete &amp; Arancione</span>
           </div>
         </div>
       </div>
@@ -483,13 +487,13 @@
   <section id="collezioni">
     <div class="sec-center">
       <h2>Esplora le <span>Collezioni</span></h2>
-      <p>Strati pensati per vagante, appostamento e lunghe marce all'alba.</p>
+      <p>Strati calibrati per caccia vagante, appostamento e lunghe marce.</p>
     </div>
     <div class="collections-grid">
       <a href="#catalogo" class="col-card" data-jump="contatto">
         <svg class="bg-art" viewBox="0 0 400 300" aria-hidden="true">
-          <rect width="400" height="300" fill="#183224" />
-          <circle cx="310" cy="85" r="95" fill="#d95b16" opacity="0.28" />
+          <rect width="400" height="300" fill="#203729" />
+          <circle cx="315" cy="75" r="105" fill="#d88c6f" opacity="0.34" />
         </svg>
         <div class="col-overlay">
           <h3>01 · Contatto</h3>
@@ -500,20 +504,20 @@
 
       <a href="#catalogo" class="col-card" data-jump="isolamento">
         <svg class="bg-art" viewBox="0 0 400 300" aria-hidden="true">
-          <rect width="400" height="300" fill="#234332" />
-          <polygon points="0,300 400,60 400,300" fill="#a8420c" opacity="0.35" />
+          <rect width="400" height="300" fill="#2c4938" />
+          <polygon points="0,300 400,70 400,300" fill="#b86a4f" opacity="0.45" />
         </svg>
         <div class="col-overlay">
           <h3>02 · Isolamento</h3>
-          <p>Pile / micropile e gilet in verde e arancione</p>
+          <p>Pile / micropile e gilet nei toni del lotto</p>
           <span class="col-link">Vedi sezione &rarr;</span>
         </div>
       </a>
 
       <a href="#catalogo" class="col-card" data-jump="cura">
         <svg class="bg-art" viewBox="0 0 400 300" aria-hidden="true">
-          <rect width="400" height="300" fill="#14271d" />
-          <circle cx="95" cy="95" r="85" fill="#d95b16" opacity="0.25" />
+          <rect width="400" height="300" fill="#15261c" />
+          <circle cx="85" cy="95" r="95" fill="#e8c4b0" opacity="0.2" />
         </svg>
         <div class="col-overlay">
           <h3>03 · Cura &amp; Kit</h3>
@@ -524,8 +528,8 @@
     </div>
   </section>
 
-  <!-- TECNOLOGIA / STRATI -->
-  <div class="tech-section" id="tecnologia">
+  <!-- TECNOLOGIA / SISTEMA -->
+  <div class="tech-band" id="tecnologia">
     <div class="tech-inner">
       <div class="tech-hero-box">
         <span class="kicker">Sistema Atalanté</span>
@@ -537,31 +541,31 @@
       <div class="tech-specs">
         <div class="spec-row">
           <div class="spec-thumb">
-            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#183224" /><rect x="28" y="24" width="124" height="72" rx="6" fill="none" stroke="#ffe600" stroke-width="2.5" /><text x="90" y="66" text-anchor="middle" fill="#ffe600" font-size="14" font-weight="900">01 CONTATTO</text></svg>
+            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#14241a" /><rect x="24" y="24" width="132" height="72" rx="6" fill="none" stroke="#d88c6f" stroke-width="2" /><text x="90" y="65" text-anchor="middle" fill="#f1e4dc" font-size="13" font-weight="800">01 CONTATTO</text></svg>
           </div>
           <div class="spec-copy">
             <h3>Primo strato &amp; estremità</h3>
-            <p>Calze su 2 pesi, guanti tattili e termici, scaldacollo a taglia unica e 2 maglie termiche.</p>
+            <p>Calze su 2 pesi, guanti tattili e termici, scaldacollo taglia unica e 2 maglie termiche.</p>
           </div>
         </div>
 
         <div class="spec-row">
           <div class="spec-thumb">
-            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#3a1d0d" /><rect x="28" y="24" width="124" height="72" rx="6" fill="none" stroke="#d95b16" stroke-width="2.5" /><text x="90" y="66" text-anchor="middle" fill="#ffe600" font-size="13" font-weight="900">02 ISOLAMENTO</text></svg>
+            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#3b261e" /><rect x="24" y="24" width="132" height="72" rx="6" fill="none" stroke="#e8c4b0" stroke-width="2" /><text x="90" y="65" text-anchor="middle" fill="#e8c4b0" font-size="12" font-weight="800">02 ISOLAMENTO</text></svg>
           </div>
           <div class="spec-copy">
             <h3>Pile &amp; Gilet</h3>
-            <p>Micropile per il calore continuo e gilet per libertà di braccia e visibilità in battuta.</p>
+            <p>Micropile per il calore continuo e gilet per libertà di braccia e visibilità.</p>
           </div>
         </div>
 
         <div class="spec-row">
           <div class="spec-thumb">
-            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#183224" /><rect x="28" y="24" width="124" height="72" rx="6" fill="none" stroke="#ffe600" stroke-width="2.5" /><text x="90" y="66" text-anchor="middle" fill="#ffe600" font-size="14" font-weight="900">03 CURA</text></svg>
+            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#14241a" /><rect x="24" y="24" width="132" height="72" rx="6" fill="none" stroke="#d88c6f" stroke-width="2" /><text x="90" y="65" text-anchor="middle" fill="#f1e4dc" font-size="13" font-weight="800">03 CURA</text></svg>
           </div>
           <div class="spec-copy">
             <h3>Manutenzione canna liscia</h3>
-            <p>Protezione rapida contro umidità e residui dopo l'uscita nel bosco.</p>
+            <p>Protezione contro umidità e residui dopo l'uscita nel bosco.</p>
           </div>
         </div>
       </div>
@@ -572,7 +576,7 @@
   <section id="catalogo">
     <div class="sec-center">
       <h2>Catalogo <span>Lotto n. 01</span></h2>
-      <p id="catalog-meta">10 articoli · Selettore varianti Verde &amp; Arancione</p>
+      <p id="catalog-meta">10 articoli · Varianti Verde Abete &amp; Arancione Tramonto</p>
     </div>
 
     <div class="filters">
@@ -641,19 +645,19 @@
 
     function shapeSvg(shape, bg, fill) {
       const paths = {
-        sock: `<path d="M168 56 H232 V172 L292 202 L268 246 L168 212 Z" fill="${fill}" stroke="#ffe600" stroke-width="4" />`,
-        glove: `<rect x="132" y="76" width="136" height="148" rx="28" fill="${fill}" stroke="#ffe600" stroke-width="4" />`,
-        neck: `<rect x="108" y="86" width="184" height="128" rx="16" fill="${fill}" stroke="#ffe600" stroke-width="4" />`,
-        tee: `<path d="M112 86 H288 L322 144 L284 168 L264 136 V234 H136 V136 L116 168 L78 144 Z" fill="${fill}" stroke="#ffe600" stroke-width="4" />`,
-        fleece: `<path d="M108 84 H292 L326 146 L284 170 L264 138 V236 H136 V138 L116 170 L74 146 Z" fill="${fill}" stroke="#ffe600" stroke-width="4" />`,
-        vest: `<path d="M136 82 H264 L280 128 V236 H120 V128 Z" fill="${fill}" stroke="#ffe600" stroke-width="4" />`,
-        oil: `<rect x="166" y="66" width="68" height="172" rx="12" fill="${fill}" stroke="#ffe600" stroke-width="4" />`
+        sock: `<path d="M168 56 H232 V172 L292 202 L268 246 L168 212 Z" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
+        glove: `<rect x="132" y="76" width="136" height="148" rx="28" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
+        neck: `<rect x="108" y="86" width="184" height="128" rx="16" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
+        tee: `<path d="M112 86 H288 L322 144 L284 168 L264 136 V234 H136 V136 L116 168 L78 144 Z" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
+        fleece: `<path d="M108 84 H292 L326 146 L284 170 L264 138 V236 H136 V138 L116 170 L74 146 Z" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
+        vest: `<path d="M136 82 H264 L280 128 V236 H120 V128 Z" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`,
+        oil: `<rect x="166" y="66" width="68" height="172" rx="12" fill="${fill}" stroke="#f1e4dc" stroke-width="3.2" />`
       };
       return `
         <svg viewBox="0 0 400 300" aria-hidden="true">
           <rect width="400" height="300" fill="${bg}" />
           ${paths[shape] || paths.neck}
-          <text x="200" y="162" text-anchor="middle" fill="#ffe600" font-size="19" font-weight="900" letter-spacing="2">ATALANTÉ</text>
+          <text x="200" y="162" text-anchor="middle" fill="#f1e4dc" font-size="18" font-weight="900" letter-spacing="3">ATALANTÉ</text>
         </svg>
       `;
     }
@@ -661,13 +665,13 @@
     function renderCatalog(filter = "all") {
       const grid = document.getElementById("prod-grid");
       const items = filter === "all" ? CATALOG : CATALOG.filter(i => i.area === filter);
-      document.getElementById("catalog-meta").textContent = `${items.length} articoli · Verde & Arancione`;
+      document.getElementById("catalog-meta").textContent = `${items.length} articoli · Verde Abete & Arancione Tramonto`;
 
       grid.innerHTML = items.map(item => `
         <article class="prod-card" data-id="${item.id}">
           <div class="prod-art">
             <span class="prod-tag">${item.tag}</span>
-            ${shapeSvg(item.shape, "#183224", "#244a35")}
+            ${shapeSvg(item.shape, "#14241a", "#203729")}
           </div>
           <div class="prod-body">
             <div class="prod-title">${item.title}</div>
@@ -692,7 +696,7 @@
             btns.forEach(s => s.classList.remove("active"));
             b.classList.add("active");
             const isOrange = b.dataset.color === "arancione";
-            art.innerHTML = `<span class="prod-tag">${item.tag}</span>` + shapeSvg(item.shape, isOrange ? "#5c270b" : "#183224", isOrange ? "#d95b16" : "#244a35");
+            art.innerHTML = `<span class="prod-tag">${item.tag}</span>` + shapeSvg(item.shape, isOrange ? "#3b241b" : "#14241a", isOrange ? "#b86a4f" : "#203729");
           });
         });
       });
