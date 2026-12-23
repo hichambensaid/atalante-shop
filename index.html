@@ -8,44 +8,49 @@
   <style>
     :root {
       --paper: #efe5d8;
-      --paper-2: #e3d4c1;
+      --paper-tint: #f5ede2;
       --ink: #1f3528;
-      --ink-2: #3b352f;
-      --muted: #6f665d;
+      --ink-soft: #4a443d;
+      --muted: #7a7167;
       --copper: #c96f3b;
       --copper-dark: #9f5227;
-      --pine: #192b21;
-      --line: rgba(31, 53, 40, 0.16);
-      --line-soft: rgba(31, 53, 40, 0.1);
+      --pine: #16261d;
+      --line: rgba(31, 53, 40, 0.14);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--paper);
+      background: #1b2820;
       color: var(--ink);
-      line-height: 1.45;
+      line-height: 1.4;
     }
     a { color: inherit; text-decoration: none; }
 
-    /* HERO CON CREsta */
+    .site-frame {
+      max-width: 980px;
+      margin: 0 auto;
+      background: var(--paper);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+    }
+
+    /* 1. HERO CON CREsta */
     .hero {
       position: relative;
-      min-height: 430px;
+      min-height: 360px;
       overflow: hidden;
       background:
-        linear-gradient(180deg, rgba(25, 43, 33, 0.65) 0%, rgba(25, 43, 33, 0.35) 55%, rgba(25, 43, 33, 0.85) 100%),
-        radial-gradient(circle at 72% 28%, rgba(201, 111, 59, 0.42), transparent 52%),
-        linear-gradient(135deg, #2d3e31 0%, #5c5346 45%, #233329 100%);
+        linear-gradient(180deg, rgba(22, 38, 29, 0.62) 0%, rgba(22, 38, 29, 0.25) 55%, rgba(22, 38, 29, 0.72) 100%),
+        radial-gradient(circle at 65% 32%, rgba(201, 111, 59, 0.42), transparent 52%),
+        linear-gradient(135deg, #273b2f 0%, #665947 52%, #1d2d24 100%);
       color: var(--paper);
     }
     .topbar {
       position: relative;
       z-index: 3;
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 1rem 1.25rem;
+      padding: 0.9rem 1.75rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -54,87 +59,65 @@
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 0.55rem;
+      gap: 0.5rem;
+      font-size: 0.78rem;
       font-weight: 900;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      font-size: 0.92rem;
     }
     .nav {
       display: flex;
-      gap: 1.35rem;
-      font-size: 0.72rem;
+      gap: 1.4rem;
+      font-size: 0.66rem;
       font-weight: 800;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-    .nav a:hover { color: #f3b58e; }
-
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 3.4rem 1.25rem 5.4rem;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 0.85rem;
-    }
-    .hero-kicker {
-      font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--paper-2);
-    }
-    h1 {
-      font-size: clamp(2.3rem, 5.2vw, 3.8rem);
-      font-weight: 900;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      line-height: 0.98;
-      text-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
-    }
-    .hero-sub {
-      max-width: 48ch;
-      font-size: 0.92rem;
-      color: var(--paper-2);
-    }
-    .cta-hero {
-      margin-top: 0.35rem;
-      background: var(--copper);
-      color: var(--paper);
-      padding: 0.65rem 1.35rem;
-      font-size: 0.74rem;
-      font-weight: 900;
       letter-spacing: 0.16em;
       text-transform: uppercase;
-      border: 1px solid rgba(239, 229, 216, 0.45);
+      opacity: 0.95;
+    }
+    .nav a:hover { color: #f4be9a; }
+
+    .hero-copy {
+      position: relative;
+      z-index: 2;
+      padding: 3.1rem 1.75rem 5rem 3.8rem;
+      max-width: 520px;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.15rem);
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      line-height: 0.98;
+      margin-bottom: 0.95rem;
+      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    }
+    .cta-copper {
+      display: inline-block;
+      background: var(--copper);
+      color: var(--paper);
+      font-size: 0.66rem;
+      font-weight: 900;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 0.52rem 1.05rem;
+      border-radius: 2px;
+      border: 1px solid rgba(239, 229, 216, 0.35);
     }
     .ridge-cut {
       position: absolute;
       left: 0; right: 0; bottom: -1px;
-      width: 100%; height: 68px;
+      width: 100%; height: 64px;
       z-index: 3;
       display: block;
     }
 
-    /* CARTA EDITORIALE */
-    .paper-sheet {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 0 1.25rem 2.5rem;
-    }
-
-    /* ICONE CATEGORIA */
+    /* 2. STRISCIA 5 ICONE */
     .cat-strip {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
-      gap: 0.6rem;
-      padding: 0.75rem 0 1.6rem;
+      padding: 0.65rem 1.75rem 1.15rem;
       border-bottom: 1px solid var(--line);
+      gap: 0.5rem;
     }
     .cat-btn {
       background: none;
@@ -145,236 +128,235 @@
       flex-direction: column;
       align-items: center;
       gap: 0.35rem;
-      padding: 0.45rem;
-      font-size: 0.68rem;
+      padding: 0.35rem 0.25rem;
+      font-size: 0.62rem;
       font-weight: 800;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
     }
-    .cat-btn svg { width: 28px; height: 28px; stroke: currentColor; fill: none; stroke-width: 1.7; }
+    .cat-btn svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 1.65; }
     .cat-btn.active, .cat-btn:hover { color: var(--ink); }
-    .cat-btn.active { border-bottom: 2px solid var(--copper); }
+    .cat-btn.active svg { stroke: var(--copper-dark); }
 
-    /* GRIGLIA PRODOTTI */
-    .grid-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      margin: 1.6rem 0 1.1rem;
+    /* 3. GRIGLIA 4x2 + TILE "KEEP BROWSING" */
+    .catalog-wrap {
+      padding: 1.8rem 1.75rem 1.2rem;
     }
-    .grid-head h2 {
-      font-size: 1rem;
-      font-weight: 900;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-    }
-    .grid-meta { font-size: 0.74rem; color: var(--muted); font-weight: 700; }
-
     .prod-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 1.25rem 1rem;
+      gap: 1.7rem 1.2rem;
+      align-items: start;
     }
     .prod-item {
-      background: rgba(255, 250, 243, 0.45);
-      border: 1px solid var(--line-soft);
-      padding: 0.85rem;
       display: flex;
       flex-direction: column;
-      gap: 0.45rem;
+      align-items: center;
       text-align: center;
+      gap: 0.25rem;
     }
     .prod-thumb {
-      aspect-ratio: 4 / 3;
+      width: 100%;
+      height: 112px;
       display: grid;
       place-items: center;
-      background: var(--paper-2);
-      border: 1px solid var(--line-soft);
-      margin-bottom: 0.25rem;
+      cursor: pointer;
     }
-    .prod-thumb svg { width: 78%; height: 78%; }
-    .prod-cat { font-size: 0.62rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--copper-dark); }
-    .prod-name { font-size: 0.82rem; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; }
-    .swatches { display: flex; justify-content: center; gap: 0.3rem; }
+    .prod-thumb svg { width: 88px; height: 88px; }
+    .prod-brand {
+      font-size: 0.58rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .prod-name {
+      font-size: 0.68rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .prod-price {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--copper-dark);
+    }
+    .prod-swatches {
+      display: flex;
+      gap: 0.28rem;
+      margin-top: 0.1rem;
+    }
     .swatch {
       background: none;
       border: 1px solid var(--line);
       color: var(--muted);
-      font-size: 0.62rem;
+      font-size: 0.56rem;
       font-weight: 800;
       text-transform: uppercase;
-      padding: 0.14rem 0.45rem;
+      padding: 0.08rem 0.36rem;
       cursor: pointer;
     }
     .swatch.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-    .prod-price { font-size: 0.88rem; font-weight: 900; color: var(--ink-2); }
-    .prod-buy {
-      margin-top: auto;
-      display: inline-block;
-      background: var(--copper);
-      color: var(--paper);
-      font-size: 0.68rem;
+    .prod-link {
+      font-size: 0.6rem;
       font-weight: 800;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      padding: 0.42rem 0.7rem;
+      color: var(--copper-dark);
+      text-decoration: underline;
+      margin-top: 0.12rem;
     }
 
-    /* BLOCCO EDITORIALE + PRODOTTO IN EVIDENZA */
-    .split-feature {
-      margin-top: 2.4rem;
+    .keep-browsing {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      text-align: left;
+      padding: 1.2rem 0.6rem 0.6rem 1.4rem;
+      gap: 0.45rem;
+    }
+    .keep-browsing h3 {
+      font-size: 0.88rem;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .keep-browsing p {
+      font-size: 0.72rem;
+      color: var(--ink-soft);
+      max-width: 20ch;
+    }
+
+    /* 4. BLOCCO BASSO A 2 COLONNE (AVVENTURA + SCHEDA IN EVIDENZA) */
+    .bottom-split {
+      padding: 1.4rem 1.75rem 2.2rem;
       display: grid;
-      grid-template-columns: 1fr 1.1fr;
-      gap: 1.1rem;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 1rem;
       align-items: stretch;
     }
-    .adventure-card {
+    .adventure-tile {
       position: relative;
-      min-height: 260px;
+      min-height: 215px;
       overflow: hidden;
       border: 1px solid var(--line);
       background:
-        linear-gradient(180deg, rgba(25, 43, 33, 0.3) 0%, rgba(25, 43, 33, 0.86) 100%),
-        radial-gradient(circle at 75% 25%, rgba(201, 111, 59, 0.55), transparent 55%),
-        #2b3d31;
+        linear-gradient(180deg, rgba(22, 38, 29, 0.28) 0%, rgba(22, 38, 29, 0.82) 100%),
+        radial-gradient(circle at 75% 28%, rgba(201, 111, 59, 0.55), transparent 55%),
+        #2b3e31;
       color: var(--paper);
-      padding: 1.6rem;
+      padding: 1.35rem;
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      gap: 0.55rem;
+      gap: 0.45rem;
     }
-    .adventure-card h3 { font-size: 1.35rem; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.05; }
-    .adventure-card p { font-size: 0.82rem; color: var(--paper-2); max-width: 34ch; }
-    .adventure-card .btn-sm {
-      align-self: flex-start;
-      background: var(--copper);
-      color: var(--paper);
-      padding: 0.48rem 0.95rem;
-      font-size: 0.7rem;
-      font-weight: 800;
-      letter-spacing: 0.14em;
+    .adventure-tile h3 {
+      font-size: 1.12rem;
+      font-weight: 900;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
+      line-height: 1.08;
     }
+    .adventure-tile p { font-size: 0.72rem; color: var(--paper); opacity: 0.9; max-width: 28ch; }
 
-    .featured-box {
-      border: 1px solid var(--line);
-      background: rgba(255, 250, 243, 0.65);
-      padding: 1.4rem;
+    .featured-panel {
+      border: 1px solid rgba(201, 111, 59, 0.45);
+      background: var(--paper-tint);
+      padding: 1.25rem 1.35rem;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 1rem;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 0.9rem;
       align-items: center;
     }
-    .featured-box .eyebrow { font-size: 0.66rem; font-weight: 900; letter-spacing: 0.16em; text-transform: uppercase; color: var(--copper-dark); }
-    .featured-box h3 { font-size: 1.05rem; font-weight: 900; text-transform: uppercase; margin: 0.25rem 0 0.4rem; }
-    .featured-box p { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.6rem; }
-    .featured-price { font-size: 1.15rem; font-weight: 900; margin-bottom: 0.65rem; }
-    .featured-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
-    .btn-dark {
+    .featured-kicker {
+      font-size: 0.58rem;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--copper-dark);
+    }
+    .featured-panel h3 {
+      font-size: 0.96rem;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin: 0.2rem 0 0.35rem;
+    }
+    .featured-panel p { font-size: 0.72rem; color: var(--ink-soft); margin-bottom: 0.55rem; }
+    .featured-price { font-size: 0.95rem; font-weight: 900; margin-bottom: 0.55rem; }
+    .featured-btns { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+    .btn-view {
       background: var(--ink);
       color: var(--paper);
-      padding: 0.48rem 0.85rem;
-      font-size: 0.68rem;
+      font-size: 0.62rem;
       font-weight: 800;
       letter-spacing: 0.12em;
       text-transform: uppercase;
+      padding: 0.45rem 0.75rem;
+      border-radius: 2px;
     }
     .featured-art {
-      aspect-ratio: 4 / 3;
-      background: var(--paper-2);
-      border: 1px solid var(--line-soft);
+      height: 155px;
       display: grid;
       place-items: center;
     }
-    .featured-art svg { width: 82%; height: 82%; }
+    .featured-art svg { width: 128px; height: 128px; }
 
-    /* KIT STRIP */
-    .kits-row {
-      margin-top: 2rem;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1rem;
-    }
-    .kit-box {
-      border: 1px solid var(--line);
-      background: rgba(255, 250, 243, 0.5);
-      padding: 1.15rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.35rem;
-    }
-    .kit-box span { font-size: 0.64rem; font-weight: 900; letter-spacing: 0.16em; text-transform: uppercase; color: var(--copper-dark); }
-    .kit-box strong { font-size: 0.96rem; text-transform: uppercase; }
-    .kit-box p { font-size: 0.78rem; color: var(--muted); }
-    .kit-foot {
-      margin-top: auto;
-      padding-top: 0.6rem;
-      border-top: 1px solid var(--line-soft);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    /* FORESTA IN FONDO + FOOTER */
-    .forest-band {
+    /* 5. FASCIA FORESTA + FOOTER */
+    .forest-footer {
       position: relative;
-      min-height: 190px;
       background:
-        linear-gradient(180deg, var(--paper) 0%, rgba(239, 229, 216, 0.25) 38%, rgba(25, 43, 33, 0.92) 100%),
-        repeating-linear-gradient(90deg, #1f3528 0 14px, #2b4435 14px 28px);
-      display: flex;
-      align-items: flex-end;
+        linear-gradient(180deg, var(--paper) 0%, rgba(239, 229, 216, 0.15) 34%, var(--pine) 78%),
+        repeating-linear-gradient(90deg, #1b2f24 0 12px, #274031 12px 24px);
+      padding-top: 4.5rem;
+      color: var(--paper);
     }
-    footer {
-      width: 100%;
+    .footer-bar {
       background: var(--pine);
-      color: var(--paper-2);
-      border-top: 1px solid rgba(239, 229, 216, 0.18);
-      padding: 1.4rem 1.25rem;
-      font-size: 0.78rem;
-    }
-    .footer-inner {
-      max-width: 1080px;
-      margin: 0 auto;
+      border-top: 1px solid rgba(239, 229, 216, 0.16);
+      padding: 1.05rem 1.75rem;
       display: flex;
       justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 1rem;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      font-size: 0.72rem;
     }
     .footer-links button {
       background: none;
       border: none;
-      color: #f3b58e;
-      font-size: 0.78rem;
+      color: #f4be9a;
+      font-size: 0.72rem;
       font-weight: 700;
       text-decoration: underline;
       cursor: pointer;
-      margin-left: 0.8rem;
+      margin-left: 0.85rem;
     }
 
     dialog {
       margin: auto;
-      max-width: 620px;
+      max-width: 600px;
       width: calc(100% - 2rem);
       background: var(--paper);
       color: var(--ink);
       border: 1px solid var(--ink);
-      padding: 1.4rem;
+      padding: 1.35rem;
     }
-    dialog::backdrop { background: rgba(25, 43, 33, 0.72); }
-    .dlg-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 0.55rem; margin-bottom: 0.85rem; }
-    .dlg-close { background: var(--ink); color: var(--paper); border: none; padding: 0.3rem 0.65rem; font-weight: 800; cursor: pointer; }
-    .dlg-body p { font-size: 0.86rem; color: var(--ink-2); margin-bottom: 0.55rem; }
+    dialog::backdrop { background: rgba(22, 38, 29, 0.72); }
+    .dlg-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 0.5rem; margin-bottom: 0.8rem; }
+    .dlg-close { background: var(--ink); color: var(--paper); border: none; padding: 0.28rem 0.6rem; font-weight: 800; cursor: pointer; }
+    .dlg-body p { font-size: 0.84rem; color: var(--ink-soft); margin-bottom: 0.55rem; }
 
-    @media (max-width: 920px) {
+    @media (max-width: 820px) {
       .prod-grid { grid-template-columns: repeat(2, 1fr); }
-      .split-feature, .featured-box, .kits-row { grid-template-columns: 1fr; }
+      .bottom-split, .featured-panel { grid-template-columns: 1fr; }
+      .hero-copy { padding: 2.4rem 1.25rem 4.6rem; }
     }
-    @media (max-width: 600px) {
+    @media (max-width: 540px) {
       .nav { display: none; }
       .cat-strip { grid-template-columns: repeat(3, 1fr); }
       .prod-grid { grid-template-columns: 1fr; }
@@ -383,39 +365,38 @@
 </head>
 <body>
 
-  <section class="hero">
-    <div class="topbar">
-      <a href="#" class="brand">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M12 3L20 20H16.5L14.9 16.4H9.1L7.5 20H4L12 3Z" fill="#efe5d8" />
-        </svg>
-        <span>Atalanté</span>
-      </a>
-      <nav class="nav">
-        <a href="#catalogo">Catalogo</a>
-        <a href="#kit">Kit</a>
-        <a href="#evidenza">In evidenza</a>
-        <a href="#footer">Note legali</a>
-      </nav>
-    </div>
+  <div class="site-frame">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="topbar">
+        <a href="#" class="brand">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3L20 20H16.5L14.9 16.4H9.1L7.5 20H4L12 3Z" fill="#efe5d8" />
+          </svg>
+          <span>Atalanté</span>
+        </a>
+        <nav class="nav">
+          <a href="#catalogo">Catalogo</a>
+          <a href="#evidenza">Kit</a>
+          <a href="#footer">Info</a>
+          <a href="#footer">Legali</a>
+        </nav>
+      </div>
 
-    <div class="hero-content">
-      <span class="hero-kicker">Custodi dell'equilibrio naturale · Lotto n. 01</span>
-      <h1>Atalanté<br />Campo &amp; Quota</h1>
-      <p class="hero-sub">Contatto con calze (2), guanti (2), scaldacollo (1) e termiche (2); isolamento con pile e gilet; cura con olio canna liscia.</p>
-      <a href="#catalogo" class="cta-hero">Vedi Catalogo</a>
-    </div>
+      <div class="hero-copy">
+        <h1>Campo &amp;<br />Quota</h1>
+        <a href="#catalogo" class="cta-copper">Scopri ora</a>
+      </div>
 
-    <svg class="ridge-cut" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
-      <polygon points="0,70 0,36 120,18 240,42 390,12 560,44 740,14 910,38 1070,16 1200,34 1200,70" fill="#efe5d8" />
-    </svg>
-  </section>
+      <svg class="ridge-cut" viewBox="0 0 1000 66" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="0,66 0,34 105,18 220,40 365,12 520,42 690,14 845,36 1000,20 1000,66" fill="#efe5d8" />
+      </svg>
+    </section>
 
-  <main class="paper-sheet" id="catalogo">
-    <!-- STRISCIA CATEGORIE CON ICONE -->
+    <!-- 5 ICONE -->
     <div class="cat-strip" role="tablist" aria-label="Categorie">
       <button class="cat-btn active" data-filter="all">
-        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /></svg>
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 10h18" /></svg>
         <span>Tutti</span>
       </button>
       <button class="cat-btn" data-filter="contatto">
@@ -436,54 +417,45 @@
       </button>
     </div>
 
-    <div class="grid-head">
-      <h2>Catalogo Lotto n. 01</h2>
-      <span class="grid-meta" id="catalog-meta">10 articoli · Abete &amp; Rame</span>
-    </div>
-    <div class="prod-grid" id="prod-grid"></div>
+    <!-- GRIGLIA 4x2 (7 PRODOTTI + KEEP BROWSING) -->
+    <main class="catalog-wrap" id="catalogo">
+      <div class="prod-grid" id="prod-grid"></div>
+    </main>
 
-    <!-- BLOCCO EDITORIALE + PRODOTTO IN EVIDENZA -->
-    <div class="split-feature" id="evidenza">
-      <div class="adventure-card">
+    <!-- BLOCCO BASSO: AVVENTURA + SCHEDA IN EVIDENZA -->
+    <section class="bottom-split" id="evidenza">
+      <div class="adventure-tile">
         <h3>Strati per<br />quota e bosco</h3>
-        <p>Dal primo strato a contatto con la pelle fino alla manutenzione al rientro.</p>
-        <a href="#kit" class="btn-sm">Scopri i Kit</a>
+        <p>Contatto, isolamento e cura in un unico lotto.</p>
+        <a href="https://buy.stripe.com/KIT-2" target="_blank" rel="noopener" class="cta-copper">Set Inverno · € 119</a>
       </div>
 
-      <div class="featured-box">
+      <div class="featured-panel">
         <div>
-          <span class="eyebrow">In evidenza · Isolamento</span>
-          <h3>Pile / Micropile</h3>
-          <p>Calore costante tra salite, creste e soste senza ingombro in zaino.</p>
-          <div class="featured-price">€ 69</div>
-          <div class="featured-actions">
-            <a href="https://buy.stripe.com/PILE-1" target="_blank" rel="noopener" class="cta-hero" style="margin:0;padding:0.48rem 0.85rem;font-size:0.68rem;">Acquista</a>
-            <a href="#catalogo" class="btn-dark">Dettagli</a>
+          <span class="featured-kicker">Lotto n. 01 · In evidenza</span>
+          <h3 id="feat-title">Pile / Micropile</h3>
+          <p id="feat-desc">Calore continuo tra salite, creste e soste.</p>
+          <div class="featured-price" id="feat-price">€ 69</div>
+          <div class="featured-btns">
+            <a id="feat-buy" href="https://buy.stripe.com/PILE-1" target="_blank" rel="noopener" class="cta-copper">Acquista</a>
+            <a href="#catalogo" class="btn-view">Catalogo</a>
           </div>
         </div>
-        <div class="featured-art" id="featured-art"></div>
+        <div class="featured-art" id="feat-art"></div>
       </div>
-    </div>
+    </section>
 
-    <!-- KIT -->
-    <div id="kit" class="grid-head" style="margin-top:2.4rem;">
-      <h2>Kit Stagione</h2>
-      <span class="grid-meta">Stripe Payment Links</span>
-    </div>
-    <div class="kits-row" id="kits-row"></div>
-  </main>
-
-  <div class="forest-band" id="footer">
-    <footer>
-      <div class="footer-inner">
-        <div><strong>ATALANTÉ</strong> — Custodi dell'equilibrio naturale · P.IVA <em>[INSERISCI]</em> · PEC <em>[INSERISCI]</em></div>
+    <!-- FORESTA + FOOTER -->
+    <div class="forest-footer" id="footer">
+      <footer class="footer-bar">
+        <div><strong>ATALANTÉ</strong> · Custodi dell'equilibrio naturale · P.IVA <em>[INSERISCI]</em> · PEC <em>[INSERISCI]</em></div>
         <div class="footer-links">
           <button type="button" data-legal="privacy">Privacy</button>
           <button type="button" data-legal="termini">Termini</button>
           <button type="button" data-legal="recesso">Recesso</button>
         </div>
-      </div>
-    </footer>
+      </footer>
+    </div>
   </div>
 
   <dialog id="legal-dlg">
@@ -496,22 +468,19 @@
 
   <script>
     const CATALOG = [
-      { id: "calze-1", area: "contatto", tag: "Contatto · 1/2", title: "Calze Leggere", shape: "sock", price: "€ 19", url: "https://buy.stripe.com/CALZE-1" },
-      { id: "calze-2", area: "contatto", tag: "Contatto · 2/2", title: "Calze Pesanti", shape: "sock", price: "€ 22", url: "https://buy.stripe.com/CALZE-2" },
-      { id: "guanti-1", area: "contatto", tag: "Contatto · 1/2", title: "Guanti Tattili", shape: "glove", price: "€ 24", url: "https://buy.stripe.com/GUANTI-1" },
-      { id: "guanti-2", area: "contatto", tag: "Contatto · 2/2", title: "Guanti Termici", shape: "glove", price: "€ 28", url: "https://buy.stripe.com/GUANTI-2" },
-      { id: "scaldacollo", area: "contatto", tag: "Contatto · 1/1", title: "Scaldacollo", shape: "neck", price: "€ 20", url: "https://buy.stripe.com/SCALDACOLLO" },
-      { id: "termica-1", area: "contatto", tag: "Contatto · 1/2", title: "Maglia Termica Leggera", shape: "tee", price: "€ 54", url: "https://buy.stripe.com/TERMICA-1" },
-      { id: "termica-2", area: "contatto", tag: "Contatto · 2/2", title: "Maglia Termica Pesante", shape: "tee", price: "€ 64", url: "https://buy.stripe.com/TERMICA-2" },
-      { id: "pile", area: "isolamento", tag: "Isolamento · Pile", title: "Pile / Micropile", shape: "fleece", price: "€ 69", url: "https://buy.stripe.com/PILE-1" },
-      { id: "gilet", area: "isolamento", tag: "Isolamento · Gilet", title: "Gilet Tecnico", shape: "vest", price: "€ 65", url: "https://buy.stripe.com/GILET-1" },
-      { id: "olio", area: "cura", tag: "Cura", title: "Olio Canna Liscia", shape: "oil", price: "€ 17", url: "https://buy.stripe.com/OLIO" }
+      { id: "calze-1", area: "contatto", sub: "Contatto · 1/2", title: "Calze Leggere", desc: "Primo strato traspirante per camminate e avvicinamento.", shape: "sock", price: "€ 19", url: "https://buy.stripe.com/CALZE-1" },
+      { id: "calze-2", area: "contatto", sub: "Contatto · 2/2", title: "Calze Pesanti", desc: "Massima tenuta termica per appostamento e neve.", shape: "sock", price: "€ 22", url: "https://buy.stripe.com/CALZE-2" },
+      { id: "guanti-1", area: "contatto", sub: "Contatto · 1/2", title: "Guanti Tattili", desc: "Sensibilità e presa in bosco senza perdere calore.", shape: "glove", price: "€ 24", url: "https://buy.stripe.com/GUANTI-1" },
+      { id: "guanti-2", area: "contatto", sub: "Contatto · 2/2", title: "Guanti Termici", desc: "Isolamento rinforzato per le ore più fredde.", shape: "glove", price: "€ 28", url: "https://buy.stripe.com/GUANTI-2" },
+      { id: "scaldacollo", area: "contatto", sub: "Contatto · 1/1", title: "Scaldacollo", desc: "Protezione compatta per collo e nuca.", shape: "neck", price: "€ 20", url: "https://buy.stripe.com/SCALDACOLLO" },
+      { id: "termica-1", area: "contatto", sub: "Contatto · 1/2", title: "Termica Leggera", desc: "Maglia a contatto per salite e ritmo sostenuto.", shape: "tee", price: "€ 54", url: "https://buy.stripe.com/TERMICA-1" },
+      { id: "pile", area: "isolamento", sub: "Isolamento · Pile", title: "Pile / Micropile", desc: "Calore continuo tra salite, creste e soste.", shape: "fleece", price: "€ 69", url: "https://buy.stripe.com/PILE-1" }
     ];
 
-    const KITS = [
-      { label: "Kit 01 · Alba", title: "Kit Alba Fredda", desc: "Scaldacollo + Guanti + Calze", price: "€ 42", url: "https://buy.stripe.com/KIT-1" },
-      { label: "Kit 02 · Inverno", title: "Set Inverno Completo", desc: "Maglia Termica + Pile + Calze", price: "€ 119", url: "https://buy.stripe.com/KIT-2" },
-      { label: "Kit 03 · Campo", title: "Kit Rientro & Cura", desc: "Gilet + Olio Canna Liscia", price: "€ 79", url: "https://buy.stripe.com/KIT-3" }
+    const EXTRA_ITEMS = [
+      { id: "termica-2", area: "contatto", sub: "Contatto · 2/2", title: "Termica Pesante", desc: "Maglia termica invernale ad alta tenuta.", shape: "tee", price: "€ 64", url: "https://buy.stripe.com/TERMICA-2" },
+      { id: "gilet", area: "isolamento", sub: "Isolamento · Gilet", title: "Gilet Tecnico", desc: "Libertà di braccia e protezione del busto.", shape: "vest", price: "€ 65", url: "https://buy.stripe.com/GILET-1" },
+      { id: "olio", area: "cura", sub: "Cura", title: "Olio Canna Liscia", desc: "Manutenzione rapida al rientro dal campo.", shape: "oil", price: "€ 17", url: "https://buy.stripe.com/OLIO" }
     ];
 
     const LEGAL = {
@@ -538,29 +507,52 @@
       `;
     }
 
-    function renderCatalog(filter = "all") {
-      const grid = document.getElementById("prod-grid");
-      const items = filter === "all" ? CATALOG : CATALOG.filter(i => i.area === filter);
-      document.getElementById("catalog-meta").textContent = `${items.length} articoli · Abete & Rame`;
+    function setFeatured(item) {
+      document.getElementById("feat-title").textContent = item.title;
+      document.getElementById("feat-desc").textContent = item.desc;
+      document.getElementById("feat-price").textContent = item.price;
+      document.getElementById("feat-buy").href = item.url;
+      document.getElementById("feat-art").innerHTML = shapeSvg(item.shape, "#1f3528");
+    }
 
-      grid.innerHTML = items.map(item => `
+    let showingAll = false;
+
+    function renderGrid(filter = "all") {
+      const grid = document.getElementById("prod-grid");
+      const allItems = [...CATALOG, ...EXTRA_ITEMS];
+      let items = filter === "all"
+        ? (showingAll ? allItems : CATALOG)
+        : allItems.filter(i => i.area === filter);
+
+      const cardsHtml = items.map(item => `
         <article class="prod-item" data-id="${item.id}">
           <div class="prod-thumb">${shapeSvg(item.shape, "#1f3528")}</div>
-          <span class="prod-cat">${item.tag}</span>
+          <span class="prod-brand">${item.sub}</span>
           <div class="prod-name">${item.title}</div>
-          <div class="swatches">
+          <div class="prod-price">${item.price}</div>
+          <div class="prod-swatches">
             <button type="button" class="swatch active" data-color="abete">Abete</button>
             <button type="button" class="swatch" data-color="rame">Rame</button>
           </div>
-          <div class="prod-price">${item.price}</div>
-          <a class="prod-buy" href="${item.url}" target="_blank" rel="noopener">Acquista</a>
+          <a class="prod-link" href="${item.url}" target="_blank" rel="noopener">Acquista</a>
         </article>
       `).join("");
+
+      const keepTile = `
+        <div class="keep-browsing">
+          <h3>${showingAll ? "Lotto completo" : "Continua a sfogliare"}</h3>
+          <p>${showingAll ? "Termiche, gilet e olio cura inclusi." : "Vedi anche termica pesante, gilet e olio cura."}</p>
+          <button type="button" class="cta-copper" id="toggle-more">${showingAll ? "Mostra 7" : "Vedi tutti"}</button>
+        </div>
+      `;
+
+      grid.innerHTML = cardsHtml + (filter === "all" ? keepTile : "");
 
       grid.querySelectorAll(".prod-item").forEach((card, idx) => {
         const item = items[idx];
         const thumb = card.querySelector(".prod-thumb");
         const btns = card.querySelectorAll(".swatch");
+        thumb.addEventListener("click", () => setFeatured(item));
         btns.forEach(b => {
           b.addEventListener("click", () => {
             btns.forEach(s => s.classList.remove("active"));
@@ -569,31 +561,25 @@
           });
         });
       });
-    }
 
-    function renderKits() {
-      document.getElementById("kits-row").innerHTML = KITS.map(k => `
-        <article class="kit-box">
-          <span>${k.label}</span>
-          <strong>${k.title}</strong>
-          <p>${k.desc}</p>
-          <div class="kit-foot">
-            <strong style="font-size:1rem;">${k.price}</strong>
-            <a class="prod-buy" style="margin:0;" href="${k.url}" target="_blank" rel="noopener">Acquista</a>
-          </div>
-        </article>
-      `).join("");
+      const toggleBtn = document.getElementById("toggle-more");
+      if (toggleBtn) {
+        toggleBtn.addEventListener("click", () => {
+          showingAll = !showingAll;
+          renderGrid("all");
+        });
+      }
     }
 
     document.querySelectorAll(".cat-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         const f = btn.dataset.filter;
         if (f === "kit-jump") {
-          document.getElementById("kit").scrollIntoView({ behavior: "smooth" });
+          document.getElementById("evidenza").scrollIntoView({ behavior: "smooth" });
           return;
         }
         document.querySelectorAll(".cat-btn").forEach(b => b.classList.toggle("active", b === btn));
-        renderCatalog(f);
+        renderGrid(f);
       });
     });
 
@@ -609,9 +595,8 @@
     document.getElementById("dlg-close").addEventListener("click", () => dlg.close());
     dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 
-    document.getElementById("featured-art").innerHTML = shapeSvg("fleece", "#1f3528");
-    renderCatalog("all");
-    renderKits();
+    setFeatured(CATALOG[6]);
+    renderGrid("all");
   </script>
 </body>
 </html>
