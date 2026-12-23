@@ -4,58 +4,48 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Atalanté — Custodi dell'equilibrio naturale</title>
-  <meta name="description" content="Atalanté: montagna, caccia e tracking. Lotto n. 01 in roccia calda, muschio secco e rame di cresta." />
+  <meta name="description" content="Atalanté: attrezzatura da montagna, caccia e tracking. Lotto n. 01." />
   <style>
     :root {
-      --bg: #1c1b18;
-      --surface: #26231f;
-      --surface-moss: #232a23;
-      --ink: #efe7dc;
-      --ink-soft: #d1c4b4;
-      --accent: #b86a3c;
-      --accent-deep: #7e4728;
-      --moss: #485846;
-      --muted: #8c8175;
-      --line: rgba(239, 231, 220, 0.16);
-      --line-accent: rgba(184, 106, 60, 0.52);
+      --paper: #efe5d8;
+      --paper-2: #e3d4c1;
+      --ink: #1f3528;
+      --ink-2: #3b352f;
+      --muted: #6f665d;
+      --copper: #c96f3b;
+      --copper-dark: #9f5227;
+      --pine: #192b21;
+      --line: rgba(31, 53, 40, 0.16);
+      --line-soft: rgba(31, 53, 40, 0.1);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
+      background: var(--paper);
       color: var(--ink);
-      line-height: 1.55;
+      line-height: 1.45;
     }
-    a { color: var(--ink); text-decoration: none; }
+    a { color: inherit; text-decoration: none; }
 
-    /* TOP BAR */
+    /* HERO CON CREsta */
+    .hero {
+      position: relative;
+      min-height: 430px;
+      overflow: hidden;
+      background:
+        linear-gradient(180deg, rgba(25, 43, 33, 0.65) 0%, rgba(25, 43, 33, 0.35) 55%, rgba(25, 43, 33, 0.85) 100%),
+        radial-gradient(circle at 72% 28%, rgba(201, 111, 59, 0.42), transparent 52%),
+        linear-gradient(135deg, #2d3e31 0%, #5c5346 45%, #233329 100%);
+      color: var(--paper);
+    }
     .topbar {
-      background: #141311;
-      color: var(--muted);
-      font-size: 0.69rem;
-      font-weight: 700;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      text-align: center;
-      padding: 0.45rem 1rem;
-      border-bottom: 1px solid var(--line);
-    }
-
-    /* HEADER */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(28, 27, 24, 0.94);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav {
-      max-width: 1200px;
+      position: relative;
+      z-index: 3;
+      max-width: 1080px;
       margin: 0 auto;
-      padding: 0.85rem 1.25rem;
+      padding: 1rem 1.25rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -64,547 +54,437 @@
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 0.65rem;
-      font-weight: 800;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      font-size: 0.95rem;
-    }
-    .nav-links {
-      display: flex;
-      gap: 1.4rem;
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-    }
-    .nav-links a:hover { color: var(--accent); }
-    .nav-actions { display: flex; align-items: center; gap: 0.6rem; }
-    .nav-ghost {
-      font-size: 0.74rem;
-      font-weight: 700;
-      padding: 0.45rem 0.8rem;
-      border: 1px solid var(--line);
-      border-radius: 3px;
-      color: var(--ink-soft);
-    }
-    .nav-cta {
-      font-size: 0.74rem;
-      font-weight: 800;
-      padding: 0.48rem 0.95rem;
-      border-radius: 3px;
-      background: var(--accent);
-      color: var(--ink);
-      border: 1px solid var(--line);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    /* HERO */
-    .hero {
-      position: relative;
-      border-bottom: 1px solid var(--line);
-      background:
-        radial-gradient(circle at 75% 24%, rgba(184, 106, 60, 0.24), transparent 50%),
-        radial-gradient(circle at 20% 80%, rgba(72, 88, 70, 0.22), transparent 46%),
-        linear-gradient(180deg, rgba(28, 27, 24, 0.78) 0%, rgba(28, 27, 24, 0.99) 100%);
-    }
-    .hero-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 3.9rem 1.25rem 2.2rem;
-      display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 2.2rem;
-      align-items: center;
-    }
-    .kicker {
-      font-size: 0.72rem;
-      font-weight: 700;
+      gap: 0.55rem;
+      font-weight: 900;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--accent);
-      display: inline-block;
-      margin-bottom: 0.85rem;
+      font-size: 0.92rem;
+    }
+    .nav {
+      display: flex;
+      gap: 1.35rem;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .nav a:hover { color: #f3b58e; }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 3.4rem 1.25rem 5.4rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 0.85rem;
+    }
+    .hero-kicker {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--paper-2);
     }
     h1 {
-      font-size: clamp(2.25rem, 4.7vw, 3.45rem);
-      line-height: 1.05;
-      font-weight: 800;
-      letter-spacing: 0.04em;
+      font-size: clamp(2.3rem, 5.2vw, 3.8rem);
+      font-weight: 900;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 1rem;
+      line-height: 0.98;
+      text-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
     }
-    h1 span { color: var(--accent); }
     .hero-sub {
-      max-width: 52ch;
-      font-size: 0.96rem;
-      color: var(--ink-soft);
-      margin-bottom: 1.5rem;
+      max-width: 48ch;
+      font-size: 0.92rem;
+      color: var(--paper-2);
     }
-    .hero-btns { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: center; }
-    .btn-primary {
-      background: var(--accent);
-      color: var(--ink);
-      border: 1px solid var(--line);
-      padding: 0.8rem 1.3rem;
-      border-radius: 3px;
-      font-size: 0.78rem;
-      font-weight: 800;
+    .cta-hero {
+      margin-top: 0.35rem;
+      background: var(--copper);
+      color: var(--paper);
+      padding: 0.65rem 1.35rem;
+      font-size: 0.74rem;
+      font-weight: 900;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
+      border: 1px solid rgba(239, 229, 216, 0.45);
     }
-    .btn-secondary {
-      padding: 0.8rem 1.15rem;
-      border: 1px solid var(--line);
-      border-radius: 3px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--ink-soft);
-      background: rgba(38, 35, 31, 0.7);
+    .ridge-cut {
+      position: absolute;
+      left: 0; right: 0; bottom: -1px;
+      width: 100%; height: 68px;
+      z-index: 3;
+      display: block;
     }
 
-    .poster-card {
-      border-radius: 4px;
-      overflow: hidden;
-      border: 1px solid var(--line-accent);
-      background: var(--surface);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38);
+    /* CARTA EDITORIALE */
+    .paper-sheet {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.25rem 2.5rem;
     }
-    .poster-card svg { width: 100%; height: auto; display: block; }
 
-    /* HERO STRIP */
-    .hero-strip {
-      max-width: 1200px;
-      margin: 0 auto 2.4rem;
-      padding: 1.1rem 1.25rem;
+    /* ICONE CATEGORIA */
+    .cat-strip {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.25rem;
-      background: rgba(38, 35, 31, 0.82);
-      border: 1px solid var(--line);
-      border-radius: 4px;
-    }
-    .strip-item { display: flex; gap: 0.75rem; align-items: flex-start; }
-    .strip-num {
-      font-size: 0.76rem;
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      color: var(--accent);
-      padding-top: 0.1rem;
-    }
-    .strip-item strong { display: block; font-size: 0.86rem; }
-    .strip-item span { font-size: 0.78rem; color: var(--muted); }
-
-    /* SECTIONS */
-    section { max-width: 1200px; margin: 0 auto; padding: 3.5rem 1.25rem; }
-    .sec-head { text-align: center; margin-bottom: 2rem; }
-    .sec-head h2 {
-      font-size: clamp(1.4rem, 2.8vw, 2rem);
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-    }
-    .sec-head h2 span { color: var(--accent); }
-    .sec-head p { font-size: 0.88rem; color: var(--muted); margin-top: 0.35rem; }
-
-    /* COLLECTIONS */
-    .collections-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; }
-    .col-card {
-      position: relative;
-      border-radius: 4px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      min-height: 270px;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      background: var(--surface);
-    }
-    .col-card svg.bg-art { position: absolute; inset: 0; width: 100%; height: 100%; }
-    .col-overlay {
-      position: relative; z-index: 2;
-      padding: 1.35rem;
-      background: linear-gradient(180deg, transparent 0%, rgba(20, 19, 17, 0.95) 72%);
-    }
-    .col-overlay h3 { font-size: 1.02rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
-    .col-overlay p { font-size: 0.8rem; color: var(--ink-soft); margin: 0.25rem 0 0.55rem; }
-    .col-link { font-size: 0.76rem; font-weight: 700; color: var(--accent); }
-
-    /* SPLIT BAND */
-    .band {
-      background: var(--surface);
-      border-top: 1px solid var(--line);
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0.6rem;
+      padding: 0.75rem 0 1.6rem;
       border-bottom: 1px solid var(--line);
     }
-    .band-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 3.5rem 1.25rem;
-      display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 1.8rem;
+    .cat-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
       align-items: center;
+      gap: 0.35rem;
+      padding: 0.45rem;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
     }
-    .band-hero {
-      border-radius: 4px;
-      border: 1px solid var(--line-accent);
-      min-height: 365px;
+    .cat-btn svg { width: 28px; height: 28px; stroke: currentColor; fill: none; stroke-width: 1.7; }
+    .cat-btn.active, .cat-btn:hover { color: var(--ink); }
+    .cat-btn.active { border-bottom: 2px solid var(--copper); }
+
+    /* GRIGLIA PRODOTTI */
+    .grid-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 1.6rem 0 1.1rem;
+    }
+    .grid-head h2 {
+      font-size: 1rem;
+      font-weight: 900;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+    .grid-meta { font-size: 0.74rem; color: var(--muted); font-weight: 700; }
+
+    .prod-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.25rem 1rem;
+    }
+    .prod-item {
+      background: rgba(255, 250, 243, 0.45);
+      border: 1px solid var(--line-soft);
+      padding: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      text-align: center;
+    }
+    .prod-thumb {
+      aspect-ratio: 4 / 3;
+      display: grid;
+      place-items: center;
+      background: var(--paper-2);
+      border: 1px solid var(--line-soft);
+      margin-bottom: 0.25rem;
+    }
+    .prod-thumb svg { width: 78%; height: 78%; }
+    .prod-cat { font-size: 0.62rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--copper-dark); }
+    .prod-name { font-size: 0.82rem; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; }
+    .swatches { display: flex; justify-content: center; gap: 0.3rem; }
+    .swatch {
+      background: none;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.62rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 0.14rem 0.45rem;
+      cursor: pointer;
+    }
+    .swatch.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+    .prod-price { font-size: 0.88rem; font-weight: 900; color: var(--ink-2); }
+    .prod-buy {
+      margin-top: auto;
+      display: inline-block;
+      background: var(--copper);
+      color: var(--paper);
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.42rem 0.7rem;
+    }
+
+    /* BLOCCO EDITORIALE + PRODOTTO IN EVIDENZA */
+    .split-feature {
+      margin-top: 2.4rem;
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 1.1rem;
+      align-items: stretch;
+    }
+    .adventure-card {
+      position: relative;
+      min-height: 260px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background:
+        linear-gradient(180deg, rgba(25, 43, 33, 0.3) 0%, rgba(25, 43, 33, 0.86) 100%),
+        radial-gradient(circle at 75% 25%, rgba(201, 111, 59, 0.55), transparent 55%),
+        #2b3d31;
+      color: var(--paper);
+      padding: 1.6rem;
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      padding: 2rem;
-      background:
-        radial-gradient(circle at 82% 20%, rgba(184, 106, 60, 0.26), transparent 52%),
-        linear-gradient(180deg, rgba(35, 42, 35, 0.45) 0%, rgba(20, 19, 17, 0.97) 88%);
+      gap: 0.55rem;
     }
-    .band-hero h2 { font-size: clamp(1.6rem, 2.9vw, 2.2rem); font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; line-height: 1.1; }
-    .band-hero h2 span { color: var(--accent); }
-    .band-hero p { font-size: 0.88rem; color: var(--ink-soft); margin: 0.75rem 0 1.25rem; max-width: 44ch; }
-    .spec-list { display: flex; flex-direction: column; gap: 0.9rem; }
-    .spec-row {
-      display: grid;
-      grid-template-columns: 140px 1fr;
-      gap: 1rem;
-      background: var(--bg);
+    .adventure-card h3 { font-size: 1.35rem; font-weight: 900; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.05; }
+    .adventure-card p { font-size: 0.82rem; color: var(--paper-2); max-width: 34ch; }
+    .adventure-card .btn-sm {
+      align-self: flex-start;
+      background: var(--copper);
+      color: var(--paper);
+      padding: 0.48rem 0.95rem;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .featured-box {
       border: 1px solid var(--line);
-      border-radius: 4px;
-      overflow: hidden;
+      background: rgba(255, 250, 243, 0.65);
+      padding: 1.4rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1rem;
       align-items: center;
     }
-    .spec-thumb { height: 100%; min-height: 96px; border-right: 1px solid var(--line); }
-    .spec-thumb svg { width: 100%; height: 100%; display: block; }
-    .spec-copy { padding: 0.8rem 1rem 0.8rem 0; }
-    .spec-copy h3 { font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 0.25rem; }
-    .spec-copy p { font-size: 0.8rem; color: var(--ink-soft); }
-
-    /* FILTERS & CATALOG */
-    .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-bottom: 1.6rem; }
-    .filter-btn {
-      background: var(--surface);
-      color: var(--ink-soft);
-      border: 1px solid var(--line);
-      border-radius: 3px;
-      padding: 0.46rem 0.9rem;
-      font-size: 0.74rem;
-      font-weight: 700;
+    .featured-box .eyebrow { font-size: 0.66rem; font-weight: 900; letter-spacing: 0.16em; text-transform: uppercase; color: var(--copper-dark); }
+    .featured-box h3 { font-size: 1.05rem; font-weight: 900; text-transform: uppercase; margin: 0.25rem 0 0.4rem; }
+    .featured-box p { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.6rem; }
+    .featured-price { font-size: 1.15rem; font-weight: 900; margin-bottom: 0.65rem; }
+    .featured-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .btn-dark {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 0.48rem 0.85rem;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
-      cursor: pointer;
     }
-    .filter-btn.active, .filter-btn:hover { background: var(--accent); color: var(--ink); border-color: var(--line); }
+    .featured-art {
+      aspect-ratio: 4 / 3;
+      background: var(--paper-2);
+      border: 1px solid var(--line-soft);
+      display: grid;
+      place-items: center;
+    }
+    .featured-art svg { width: 82%; height: 82%; }
 
-    .prod-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.05rem; }
-    .prod-card {
-      background: var(--surface);
+    /* KIT STRIP */
+    .kits-row {
+      margin-top: 2rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+    .kit-box {
       border: 1px solid var(--line);
-      border-radius: 4px;
-      overflow: hidden;
+      background: rgba(255, 250, 243, 0.5);
+      padding: 1.15rem;
       display: flex;
       flex-direction: column;
+      gap: 0.35rem;
     }
-    .prod-art { aspect-ratio: 4 / 3; position: relative; border-bottom: 1px solid var(--line); }
-    .prod-art svg { width: 100%; height: 100%; display: block; }
-    .prod-tag {
-      position: absolute; top: 0.55rem; left: 0.55rem;
-      background: rgba(20, 19, 17, 0.9);
-      color: var(--ink-soft);
-      border: 1px solid var(--line);
-      border-radius: 2px;
-      padding: 0.18rem 0.48rem;
-      font-size: 0.64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
-    }
-    .prod-body { padding: 0.95rem; display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
-    .prod-title { font-size: 0.96rem; font-weight: 800; }
-    .swatches { display: flex; gap: 0.35rem; }
-    .swatch {
-      background: var(--bg);
-      color: var(--muted);
-      border: 1px solid var(--line);
-      border-radius: 2px;
-      padding: 0.16rem 0.46rem;
-      font-size: 0.66rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
-      cursor: pointer;
-    }
-    .swatch.active { background: var(--accent-deep); color: var(--ink); border-color: var(--accent); }
-    .prod-foot {
-      margin-top: auto; padding-top: 0.65rem; border-top: 1px solid var(--line);
-      display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;
-    }
-    .price { font-weight: 800; font-size: 1.05rem; }
-    .buy-btn {
-      background: var(--accent);
-      color: var(--ink);
-      border: 1px solid var(--line);
-      border-radius: 3px;
-      padding: 0.44rem 0.78rem;
-      font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+    .kit-box span { font-size: 0.64rem; font-weight: 900; letter-spacing: 0.16em; text-transform: uppercase; color: var(--copper-dark); }
+    .kit-box strong { font-size: 0.96rem; text-transform: uppercase; }
+    .kit-box p { font-size: 0.78rem; color: var(--muted); }
+    .kit-foot {
+      margin-top: auto;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--line-soft);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
     }
 
-    /* KITS */
-    .kits-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; }
-    .kit-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 4px;
-      padding: 1.4rem;
-      display: flex; flex-direction: column; gap: 0.55rem;
+    /* FORESTA IN FONDO + FOOTER */
+    .forest-band {
+      position: relative;
+      min-height: 190px;
+      background:
+        linear-gradient(180deg, var(--paper) 0%, rgba(239, 229, 216, 0.25) 38%, rgba(25, 43, 33, 0.92) 100%),
+        repeating-linear-gradient(90deg, #1f3528 0 14px, #2b4435 14px 28px);
+      display: flex;
+      align-items: flex-end;
     }
-    .kit-card .label { font-size: 0.7rem; font-weight: 800; text-transform: uppercase; color: var(--accent); letter-spacing: 0.16em; }
-    .kit-card h3 { font-size: 1.1rem; font-weight: 800; }
-    .kit-card p { font-size: 0.84rem; color: var(--ink-soft); }
-
-    /* FOOTER */
     footer {
-      background: #141311;
-      border-top: 1px solid var(--line);
-      padding: 2.2rem 1.25rem;
-      font-size: 0.8rem;
-      color: var(--muted);
+      width: 100%;
+      background: var(--pine);
+      color: var(--paper-2);
+      border-top: 1px solid rgba(239, 229, 216, 0.18);
+      padding: 1.4rem 1.25rem;
+      font-size: 0.78rem;
     }
     .footer-inner {
-      max-width: 1200px; margin: 0 auto;
-      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; align-items: center;
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
     }
-    .footer-links { display: flex; gap: 1.1rem; }
     .footer-links button {
-      background: none; border: none; color: var(--accent);
-      font-size: 0.8rem; font-weight: 700; text-decoration: underline; cursor: pointer;
+      background: none;
+      border: none;
+      color: #f3b58e;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: underline;
+      cursor: pointer;
+      margin-left: 0.8rem;
     }
 
     dialog {
-      margin: auto; max-width: 660px; width: calc(100% - 2rem);
-      background: var(--surface); color: var(--ink);
-      border: 1px solid var(--line-accent); border-radius: 4px; padding: 1.4rem;
+      margin: auto;
+      max-width: 620px;
+      width: calc(100% - 2rem);
+      background: var(--paper);
+      color: var(--ink);
+      border: 1px solid var(--ink);
+      padding: 1.4rem;
     }
-    dialog::backdrop { background: rgba(12, 11, 10, 0.82); }
-    .dlg-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 0.6rem; margin-bottom: 0.9rem; }
-    .dlg-close { background: var(--accent); color: var(--ink); border: none; border-radius: 3px; padding: 0.3rem 0.65rem; font-weight: 800; cursor: pointer; }
-    .dlg-body p { font-size: 0.88rem; color: var(--ink-soft); margin-bottom: 0.6rem; }
+    dialog::backdrop { background: rgba(25, 43, 33, 0.72); }
+    .dlg-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 0.55rem; margin-bottom: 0.85rem; }
+    .dlg-close { background: var(--ink); color: var(--paper); border: none; padding: 0.3rem 0.65rem; font-weight: 800; cursor: pointer; }
+    .dlg-body p { font-size: 0.86rem; color: var(--ink-2); margin-bottom: 0.55rem; }
 
-    @media (max-width: 980px) {
-      .hero-inner, .hero-strip, .collections-grid, .band-inner, .kits-grid { grid-template-columns: 1fr; }
+    @media (max-width: 920px) {
       .prod-grid { grid-template-columns: repeat(2, 1fr); }
+      .split-feature, .featured-box, .kits-row { grid-template-columns: 1fr; }
     }
     @media (max-width: 600px) {
-      .nav-links, .nav-ghost { display: none; }
+      .nav { display: none; }
+      .cat-strip { grid-template-columns: repeat(3, 1fr); }
       .prod-grid { grid-template-columns: 1fr; }
-      .spec-row { grid-template-columns: 1fr; }
-      .spec-thumb { border-right: none; border-bottom: 1px solid var(--line); }
     }
   </style>
 </head>
 <body>
 
-  <div class="topbar">Atalanté · Montagna, caccia &amp; tracking · Lotto n. 01</div>
-
-  <header>
-    <div class="nav">
+  <section class="hero">
+    <div class="topbar">
       <a href="#" class="brand">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M12 3L20 20H16.5L14.9 16.4H9.1L7.5 20H4L12 3Z" fill="#efe7dc" />
+          <path d="M12 3L20 20H16.5L14.9 16.4H9.1L7.5 20H4L12 3Z" fill="#efe5d8" />
         </svg>
         <span>Atalanté</span>
       </a>
-      <nav class="nav-links">
-        <a href="#collezioni">Collezioni</a>
-        <a href="#tracking">Tracking</a>
+      <nav class="nav">
         <a href="#catalogo">Catalogo</a>
         <a href="#kit">Kit</a>
+        <a href="#evidenza">In evidenza</a>
+        <a href="#footer">Note legali</a>
       </nav>
-      <div class="nav-actions">
-        <a href="#catalogo" class="nav-ghost">Lotto 01</a>
-        <a href="#kit" class="nav-cta">Acquista Kit</a>
-      </div>
     </div>
-  </header>
 
-  <section class="hero">
-    <div>
-      <div class="hero-inner">
-        <div>
-          <span class="kicker">Quota · Traccia · Equilibrio</span>
-          <h1>Calore in quota.<br />Passo saldo.<br /><span>Zero rumore.</span></h1>
-          <p class="hero-sub">
-            Sezione 01 Contatto con calze (2), guanti (2), scaldacollo (1) e maglie termiche (2); 02 Isolamento con pile e gilet; 03 Cura con olio canna liscia.
-          </p>
-          <div class="hero-btns">
-            <a href="#catalogo" class="btn-primary">Esplora Catalogo &rarr;</a>
-            <a href="#tracking" class="btn-secondary">Profilo di Traccia</a>
-          </div>
-        </div>
-
-        <div class="poster-card">
-          <svg viewBox="0 0 440 330" aria-label="Atalanté — Profilo alpino e traccia">
-            <defs>
-              <linearGradient id="ridge" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#d1c4b4" />
-                <stop offset="50%" stop-color="#b86a3c" />
-                <stop offset="100%" stop-color="#232a23" />
-              </linearGradient>
-            </defs>
-            <rect width="440" height="330" fill="url(#ridge)" />
-            <path d="M0 245 Q110 215 220 240 T440 220" fill="none" stroke="#efe7dc" stroke-width="1.4" stroke-dasharray="5 5" opacity="0.7" />
-            <path d="M0 270 Q135 245 255 268 T440 250" fill="none" stroke="#efe7dc" stroke-width="1" opacity="0.45" />
-            <polygon points="0,330 0,235 88,180 175,235 295,155 440,228 440,330" fill="#1c1b18" opacity="0.93" />
-            <text x="220" y="96" text-anchor="middle" fill="#1c1b18" font-size="38" font-weight="800" letter-spacing="12">ATALANTÉ</text>
-            <text x="220" y="124" text-anchor="middle" fill="#26231f" font-size="11" font-weight="700" letter-spacing="4">CUSTODI DELL'EQUILIBRIO NATURALE</text>
-          </svg>
-        </div>
-      </div>
-
-      <div class="hero-strip">
-        <div class="strip-item">
-          <div class="strip-num">01</div>
-          <div>
-            <strong>Contatto</strong>
-            <span>Calze (2), guanti (2), scaldacollo (1), termiche (2)</span>
-          </div>
-        </div>
-        <div class="strip-item">
-          <div class="strip-num">02</div>
-          <div>
-            <strong>Isolamento</strong>
-            <span>Pile / micropile e gilet per salite e soste</span>
-          </div>
-        </div>
-        <div class="strip-item">
-          <div class="strip-num">03</div>
-          <div>
-            <strong>Cura</strong>
-            <span>Olio canna liscia e combinazioni pronte</span>
-          </div>
-        </div>
-      </div>
+    <div class="hero-content">
+      <span class="hero-kicker">Custodi dell'equilibrio naturale · Lotto n. 01</span>
+      <h1>Atalanté<br />Campo &amp; Quota</h1>
+      <p class="hero-sub">Contatto con calze (2), guanti (2), scaldacollo (1) e termiche (2); isolamento con pile e gilet; cura con olio canna liscia.</p>
+      <a href="#catalogo" class="cta-hero">Vedi Catalogo</a>
     </div>
+
+    <svg class="ridge-cut" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+      <polygon points="0,70 0,36 120,18 240,42 390,12 560,44 740,14 910,38 1070,16 1200,34 1200,70" fill="#efe5d8" />
+    </svg>
   </section>
 
-  <!-- COLLEZIONI -->
-  <section id="collezioni">
-    <div class="sec-head">
-      <h2>Esplora le <span>Collezioni</span></h2>
-      <p>Strati calibrati per creste, bosco ceduo e rientri al tramonto.</p>
-    </div>
-    <div class="collections-grid">
-      <a href="#catalogo" class="col-card" data-jump="contatto">
-        <svg class="bg-art" viewBox="0 0 400 300" aria-hidden="true">
-          <rect width="400" height="300" fill="#232a23" />
-          <path d="M0 220 Q180 185 400 230" fill="none" stroke="#b86a3c" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.6" />
-        </svg>
-        <div class="col-overlay">
-          <h3>01 · Contatto</h3>
-          <p>Calze (2), guanti (2), scaldacollo (1), termiche (2)</p>
-          <span class="col-link">Vedi sezione &rarr;</span>
-        </div>
-      </a>
-
-      <a href="#catalogo" class="col-card" data-jump="isolamento">
-        <svg class="bg-art" viewBox="0 0 400 300" aria-hidden="true">
-          <rect width="400" height="300" fill="#26231f" />
-          <polygon points="0,300 400,90 400,300" fill="#7e4728" opacity="0.34" />
-        </svg>
-        <div class="col-overlay">
-          <h3>02 · Isolamento</h3>
-          <p>Pile / micropile e gilet in varianti calde</p>
-          <span class="col-link">Vedi sezione &rarr;</span>
-        </div>
-      </a>
-
-      <a href="#catalogo" class="col-card" data-jump="cura">
-        <svg class="bg-art" viewBox="0 0 400 300" aria-hidden="true">
-          <rect width="400" height="300" fill="#1c1b18" />
-          <circle cx="85" cy="95" r="95" fill="#485846" opacity="0.28" />
-        </svg>
-        <div class="col-overlay">
-          <h3>03 · Cura &amp; Kit</h3>
-          <p>Olio canna liscia e bundle del Lotto n. 01</p>
-          <span class="col-link">Vedi sezione &rarr;</span>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <!-- TRACKING / SISTEMA -->
-  <div class="band" id="tracking">
-    <div class="band-inner">
-      <div class="band-hero">
-        <span class="kicker">Tracking &amp; Quota</span>
-        <h2>Dalla traccia<br />alla <span>sosta.</span></h2>
-        <p>Gestione dell'umidità sul primo strato, tenuta termica con pile e gilet, manutenzione rapida al rientro.</p>
-        <div><a href="#catalogo" class="btn-primary">Vai al Catalogo &rarr;</a></div>
-      </div>
-
-      <div class="spec-list">
-        <div class="spec-row">
-          <div class="spec-thumb">
-            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#232a23" /><path d="M12 88 Q68 62 115 76 T172 52" fill="none" stroke="#b86a3c" stroke-width="2" stroke-dasharray="4 4" /><text x="90" y="42" text-anchor="middle" fill="#efe7dc" font-size="11" font-weight="700" letter-spacing="2">01 CONTATTO</text></svg>
-          </div>
-          <div class="spec-copy">
-            <h3>Primo strato &amp; estremità</h3>
-            <p>Calze su 2 pesi, guanti tattili e termici, scaldacollo taglia unica e 2 maglie termiche.</p>
-          </div>
-        </div>
-
-        <div class="spec-row">
-          <div class="spec-thumb">
-            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#26231f" /><path d="M12 78 Q72 48 122 66 T172 44" fill="none" stroke="#efe7dc" stroke-width="1.6" opacity="0.7" /><text x="90" y="42" text-anchor="middle" fill="#d1c4b4" font-size="10" font-weight="700" letter-spacing="2">02 ISOLAMENTO</text></svg>
-          </div>
-          <div class="spec-copy">
-            <h3>Pile &amp; Gilet</h3>
-            <p>Micropile per il calore continuo e gilet per libertà di movimento.</p>
-          </div>
-        </div>
-
-        <div class="spec-row">
-          <div class="spec-thumb">
-            <svg viewBox="0 0 180 120"><rect width="180" height="120" fill="#1c1b18" /><path d="M12 92 Q80 75 168 82" fill="none" stroke="#7e4728" stroke-width="2" /><text x="90" y="42" text-anchor="middle" fill="#efe7dc" font-size="11" font-weight="700" letter-spacing="2">03 CURA</text></svg>
-          </div>
-          <div class="spec-copy">
-            <h3>Manutenzione canna liscia</h3>
-            <p>Protezione contro umidità e residui dopo l'uscita in quota.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- CATALOGO -->
-  <section id="catalogo">
-    <div class="sec-head">
-      <h2>Catalogo <span>Lotto n. 01</span></h2>
-      <p id="catalog-meta">10 articoli · Varianti Muschio &amp; Rame</p>
+  <main class="paper-sheet" id="catalogo">
+    <!-- STRISCIA CATEGORIE CON ICONE -->
+    <div class="cat-strip" role="tablist" aria-label="Categorie">
+      <button class="cat-btn active" data-filter="all">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /></svg>
+        <span>Tutti</span>
+      </button>
+      <button class="cat-btn" data-filter="contatto">
+        <svg viewBox="0 0 24 24"><path d="M9 3h6v9l4 2-2 4-8-3V3z" /></svg>
+        <span>Contatto</span>
+      </button>
+      <button class="cat-btn" data-filter="isolamento">
+        <svg viewBox="0 0 24 24"><path d="M6 5h12l2 4-2 2v9H6v-9L4 9l2-4z" /></svg>
+        <span>Isolamento</span>
+      </button>
+      <button class="cat-btn" data-filter="cura">
+        <svg viewBox="0 0 24 24"><rect x="9" y="4" width="6" height="16" rx="2" /><path d="M12 2v2" /></svg>
+        <span>Cura</span>
+      </button>
+      <button class="cat-btn" data-filter="kit-jump">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16v12H4z" /><path d="M8 7V5h8v2" /></svg>
+        <span>Kit</span>
+      </button>
     </div>
 
-    <div class="filters">
-      <button class="filter-btn active" data-filter="all">Tutti</button>
-      <button class="filter-btn" data-filter="contatto">01 · Contatto</button>
-      <button class="filter-btn" data-filter="isolamento">02 · Isolamento</button>
-      <button class="filter-btn" data-filter="cura">03 · Cura</button>
+    <div class="grid-head">
+      <h2>Catalogo Lotto n. 01</h2>
+      <span class="grid-meta" id="catalog-meta">10 articoli · Abete &amp; Rame</span>
     </div>
-
     <div class="prod-grid" id="prod-grid"></div>
-  </section>
 
-  <!-- KIT -->
-  <section id="kit">
-    <div class="sec-head">
-      <h2>Kit <span>Stagione</span></h2>
-      <p>Combinazioni pronte collegate ai Stripe Payment Links.</p>
-    </div>
-    <div class="kits-grid" id="kits-grid"></div>
-  </section>
+    <!-- BLOCCO EDITORIALE + PRODOTTO IN EVIDENZA -->
+    <div class="split-feature" id="evidenza">
+      <div class="adventure-card">
+        <h3>Strati per<br />quota e bosco</h3>
+        <p>Dal primo strato a contatto con la pelle fino alla manutenzione al rientro.</p>
+        <a href="#kit" class="btn-sm">Scopri i Kit</a>
+      </div>
 
-  <footer>
-    <div class="footer-inner">
-      <div><strong style="color: var(--ink);">ATALANTÉ</strong> — Custodi dell'equilibrio naturale · P.IVA <em>[INSERISCI]</em> · PEC <em>[INSERISCI]</em></div>
-      <div class="footer-links">
-        <button type="button" data-legal="privacy">Privacy</button>
-        <button type="button" data-legal="termini">Termini</button>
-        <button type="button" data-legal="recesso">Recesso</button>
+      <div class="featured-box">
+        <div>
+          <span class="eyebrow">In evidenza · Isolamento</span>
+          <h3>Pile / Micropile</h3>
+          <p>Calore costante tra salite, creste e soste senza ingombro in zaino.</p>
+          <div class="featured-price">€ 69</div>
+          <div class="featured-actions">
+            <a href="https://buy.stripe.com/PILE-1" target="_blank" rel="noopener" class="cta-hero" style="margin:0;padding:0.48rem 0.85rem;font-size:0.68rem;">Acquista</a>
+            <a href="#catalogo" class="btn-dark">Dettagli</a>
+          </div>
+        </div>
+        <div class="featured-art" id="featured-art"></div>
       </div>
     </div>
-  </footer>
+
+    <!-- KIT -->
+    <div id="kit" class="grid-head" style="margin-top:2.4rem;">
+      <h2>Kit Stagione</h2>
+      <span class="grid-meta">Stripe Payment Links</span>
+    </div>
+    <div class="kits-row" id="kits-row"></div>
+  </main>
+
+  <div class="forest-band" id="footer">
+    <footer>
+      <div class="footer-inner">
+        <div><strong>ATALANTÉ</strong> — Custodi dell'equilibrio naturale · P.IVA <em>[INSERISCI]</em> · PEC <em>[INSERISCI]</em></div>
+        <div class="footer-links">
+          <button type="button" data-legal="privacy">Privacy</button>
+          <button type="button" data-legal="termini">Termini</button>
+          <button type="button" data-legal="recesso">Recesso</button>
+        </div>
+      </div>
+    </footer>
+  </div>
 
   <dialog id="legal-dlg">
     <div class="dlg-head">
@@ -640,22 +520,20 @@
       recesso: ["Diritto di recesso entro 14 giorni su prodotti integri e non utilizzati. Eccezioni igieniche per capi intimi aperti."]
     };
 
-    function shapeSvg(shape, bg, fill) {
+    function shapeSvg(shape, fill) {
       const paths = {
-        sock: `<path d="M168 56 H232 V172 L292 202 L268 246 L168 212 Z" fill="${fill}" stroke="#efe7dc" stroke-width="2.2" />`,
-        glove: `<rect x="132" y="76" width="136" height="148" rx="28" fill="${fill}" stroke="#efe7dc" stroke-width="2.2" />`,
-        neck: `<rect x="108" y="86" width="184" height="128" rx="16" fill="${fill}" stroke="#efe7dc" stroke-width="2.2" />`,
-        tee: `<path d="M112 86 H288 L322 144 L284 168 L264 136 V234 H136 V136 L116 168 L78 144 Z" fill="${fill}" stroke="#efe7dc" stroke-width="2.2" />`,
-        fleece: `<path d="M108 84 H292 L326 146 L284 170 L264 138 V236 H136 V138 L116 170 L74 146 Z" fill="${fill}" stroke="#efe7dc" stroke-width="2.2" />`,
-        vest: `<path d="M136 82 H264 L280 128 V236 H120 V128 Z" fill="${fill}" stroke="#efe7dc" stroke-width="2.2" />`,
-        oil: `<rect x="166" y="66" width="68" height="172" rx="12" fill="${fill}" stroke="#efe7dc" stroke-width="2.2" />`
+        sock: `<path d="M168 56 H232 V172 L292 202 L268 246 L168 212 Z" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
+        glove: `<rect x="132" y="76" width="136" height="148" rx="28" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
+        neck: `<rect x="108" y="86" width="184" height="128" rx="16" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
+        tee: `<path d="M112 86 H288 L322 144 L284 168 L264 136 V234 H136 V136 L116 168 L78 144 Z" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
+        fleece: `<path d="M108 84 H292 L326 146 L284 170 L264 138 V236 H136 V138 L116 170 L74 146 Z" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
+        vest: `<path d="M136 82 H264 L280 128 V236 H120 V128 Z" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
+        oil: `<rect x="166" y="66" width="68" height="172" rx="12" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`
       };
       return `
         <svg viewBox="0 0 400 300" aria-hidden="true">
-          <rect width="400" height="300" fill="${bg}" />
-          <path d="M0 250 Q190 218 400 258" fill="none" stroke="#efe7dc" stroke-width="1" stroke-dasharray="4 5" opacity="0.35" />
           ${paths[shape] || paths.neck}
-          <text x="200" y="162" text-anchor="middle" fill="#efe7dc" font-size="17" font-weight="800" letter-spacing="4">ATALANTÉ</text>
+          <text x="200" y="164" text-anchor="middle" fill="#efe5d8" font-size="18" font-weight="900" letter-spacing="3">ATALANTÉ</text>
         </svg>
       `;
     }
@@ -663,64 +541,61 @@
     function renderCatalog(filter = "all") {
       const grid = document.getElementById("prod-grid");
       const items = filter === "all" ? CATALOG : CATALOG.filter(i => i.area === filter);
-      document.getElementById("catalog-meta").textContent = `${items.length} articoli · Muschio & Rame`;
+      document.getElementById("catalog-meta").textContent = `${items.length} articoli · Abete & Rame`;
 
       grid.innerHTML = items.map(item => `
-        <article class="prod-card" data-id="${item.id}">
-          <div class="prod-art">
-            <span class="prod-tag">${item.tag}</span>
-            ${shapeSvg(item.shape, "#232a23", "#364235")}
+        <article class="prod-item" data-id="${item.id}">
+          <div class="prod-thumb">${shapeSvg(item.shape, "#1f3528")}</div>
+          <span class="prod-cat">${item.tag}</span>
+          <div class="prod-name">${item.title}</div>
+          <div class="swatches">
+            <button type="button" class="swatch active" data-color="abete">Abete</button>
+            <button type="button" class="swatch" data-color="rame">Rame</button>
           </div>
-          <div class="prod-body">
-            <div class="prod-title">${item.title}</div>
-            <div class="swatches">
-              <button type="button" class="swatch active" data-color="muschio">Muschio</button>
-              <button type="button" class="swatch" data-color="rame">Rame</button>
-            </div>
-            <div class="prod-foot">
-              <span class="price">${item.price}</span>
-              <a class="buy-btn" href="${item.url}" target="_blank" rel="noopener">Acquista</a>
-            </div>
-          </div>
+          <div class="prod-price">${item.price}</div>
+          <a class="prod-buy" href="${item.url}" target="_blank" rel="noopener">Acquista</a>
         </article>
       `).join("");
 
-      grid.querySelectorAll(".prod-card").forEach((card, idx) => {
+      grid.querySelectorAll(".prod-item").forEach((card, idx) => {
         const item = items[idx];
-        const art = card.querySelector(".prod-art");
+        const thumb = card.querySelector(".prod-thumb");
         const btns = card.querySelectorAll(".swatch");
         btns.forEach(b => {
           b.addEventListener("click", () => {
             btns.forEach(s => s.classList.remove("active"));
             b.classList.add("active");
-            const isCopper = b.dataset.color === "rame";
-            art.innerHTML = `<span class="prod-tag">${item.tag}</span>` + shapeSvg(item.shape, isCopper ? "#2e211b" : "#232a23", isCopper ? "#7e4728" : "#364235");
+            thumb.innerHTML = shapeSvg(item.shape, b.dataset.color === "rame" ? "#c96f3b" : "#1f3528");
           });
         });
       });
     }
 
     function renderKits() {
-      document.getElementById("kits-grid").innerHTML = KITS.map(k => `
-        <article class="kit-card">
-          <span class="label">${k.label}</span>
-          <h3>${k.title}</h3>
+      document.getElementById("kits-row").innerHTML = KITS.map(k => `
+        <article class="kit-box">
+          <span>${k.label}</span>
+          <strong>${k.title}</strong>
           <p>${k.desc}</p>
-          <div class="prod-foot">
-            <span class="price">${k.price}</span>
-            <a class="buy-btn" href="${k.url}" target="_blank" rel="noopener">Acquista</a>
+          <div class="kit-foot">
+            <strong style="font-size:1rem;">${k.price}</strong>
+            <a class="prod-buy" style="margin:0;" href="${k.url}" target="_blank" rel="noopener">Acquista</a>
           </div>
         </article>
       `).join("");
     }
 
-    function applyFilter(filter) {
-      document.querySelectorAll(".filter-btn").forEach(b => b.classList.toggle("active", b.dataset.filter === filter));
-      renderCatalog(filter);
-    }
-
-    document.querySelectorAll(".filter-btn").forEach(b => b.addEventListener("click", () => applyFilter(b.dataset.filter)));
-    document.querySelectorAll("[data-jump]").forEach(a => a.addEventListener("click", () => applyFilter(a.dataset.jump)));
+    document.querySelectorAll(".cat-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const f = btn.dataset.filter;
+        if (f === "kit-jump") {
+          document.getElementById("kit").scrollIntoView({ behavior: "smooth" });
+          return;
+        }
+        document.querySelectorAll(".cat-btn").forEach(b => b.classList.toggle("active", b === btn));
+        renderCatalog(f);
+      });
+    });
 
     const dlg = document.getElementById("legal-dlg");
     document.querySelectorAll("[data-legal]").forEach(b => {
@@ -734,6 +609,7 @@
     document.getElementById("dlg-close").addEventListener("click", () => dlg.close());
     dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
 
+    document.getElementById("featured-art").innerHTML = shapeSvg("fleece", "#1f3528");
     renderCatalog("all");
     renderKits();
   </script>
