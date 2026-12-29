@@ -4,6 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Atalanté — Custodi dell'equilibrio naturale | Lotto n. 01</title>
+  <meta name="description" content="Capi tecnici essenziali a contatto e isolamento termico per montagna, bosco e appostamento. Scopri il Lotto n. 01 di Atalanté.">
+
+  <!-- Meta Tag OpenGraph & Social Preview (WhatsApp / Instagram / Telegram) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Atalanté">
+  <meta property="og:title" content="Atalanté — Campo & Quota (Lotto n. 01)">
+  <meta property="og:description" content="Custodi dell'equilibrio naturale. Strati base e isolamento termico essenziale progettati per il bosco, il dislivello e le ore ferme in appostamento.">
+  <meta property="og:url" content="https://atalanteoutdoor.it">
+  <meta property="og:image" content="https://atalanteoutdoor.it">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1f3528">
+
   <style>
     :root {
       --bg-paper: #efe5d8;
@@ -13,7 +25,7 @@
       --copper: #c96f3b;
       --copper-dark: #9f5227;
       --text-muted: #526158;
-      --border-subtle: rgba(31, 53, 40, 0.14);
+      --border-subtle: rgba(31, 53, 40, 0.15);
       --radius: 6px;
     }
 
@@ -75,20 +87,44 @@
       color: rgba(239, 229, 216, 0.75);
     }
 
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-guide-header {
+      background: rgba(239, 229, 216, 0.1);
+      border: 1px solid rgba(239, 229, 216, 0.35);
+      color: var(--bg-paper);
+      font-size: 0.74rem;
+      padding: 5px 10px;
+      border-radius: 3px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .btn-guide-header:hover {
+      background: rgba(239, 229, 216, 0.2);
+    }
+
     .lot-badge {
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      border: 1px solid rgba(239, 229, 216, 0.35);
-      padding: 4px 10px;
+      border: 1px solid var(--copper);
+      color: var(--copper);
+      padding: 5px 10px;
       border-radius: 3px;
+      font-weight: 600;
     }
 
     /* Hero + Cresta */
     .hero {
       background-color: var(--green-dark);
       color: var(--bg-paper);
-      padding: 36px 28px 64px;
+      padding: 34px 28px 64px;
       position: relative;
     }
 
@@ -111,7 +147,7 @@
 
     .hero p {
       max-width: 580px;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       color: rgba(239, 229, 216, 0.88);
     }
 
@@ -126,9 +162,11 @@
 
     /* Barra Filtri */
     .filter-bar {
-      padding: 20px 28px 12px;
+      padding: 18px 28px 12px;
       display: flex;
-      gap: 8px;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
       overflow-x: auto;
       scrollbar-width: none;
       border-bottom: 1px solid var(--border-subtle);
@@ -138,13 +176,18 @@
       display: none;
     }
 
+    .filter-group {
+      display: flex;
+      gap: 8px;
+    }
+
     .filter-btn {
       background: transparent;
       border: 1px solid var(--border-subtle);
       color: var(--green-dark);
-      padding: 8px 14px;
+      padding: 7px 13px;
       border-radius: 4px;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 600;
       cursor: pointer;
       display: inline-flex;
@@ -165,8 +208,8 @@
     }
 
     .filter-btn svg {
-      width: 15px;
-      height: 15px;
+      width: 14px;
+      height: 14px;
       stroke: currentColor;
       fill: none;
       stroke-width: 2;
@@ -191,17 +234,16 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.15s ease, border-color 0.15s ease;
+      transition: border-color 0.15s ease;
     }
 
     .product-card:hover {
-      border-color: rgba(31, 53, 40, 0.4);
+      border-color: rgba(31, 53, 40, 0.45);
     }
 
     .product-visual {
-      height: 120px;
+      height: 126px;
       border-radius: 4px;
-      background-color: #e6dac8;
       margin-bottom: 12px;
       display: flex;
       flex-direction: column;
@@ -209,44 +251,54 @@
       justify-content: center;
       position: relative;
       padding: 10px;
-      text-align: center;
-      transition: background-color 0.25s ease;
+      transition: background-color 0.25s ease, color 0.25s ease;
     }
 
     .product-visual[data-tone="abete"] {
-      background-color: rgba(31, 53, 40, 0.11);
+      background-color: rgba(31, 53, 40, 0.1);
       color: var(--green-dark);
     }
 
     .product-visual[data-tone="rame"] {
-      background-color: rgba(201, 111, 59, 0.16);
+      background-color: rgba(201, 111, 59, 0.15);
       color: var(--copper-dark);
+    }
+
+    .product-visual svg.garment-icon {
+      width: 56px;
+      height: 56px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
     .tag-weight {
       position: absolute;
       top: 8px;
       left: 8px;
-      font-size: 0.65rem;
+      font-size: 0.64rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       background: var(--bg-paper);
       color: var(--green-dark);
       padding: 2px 6px;
       border-radius: 2px;
+      border: 1px solid var(--border-subtle);
     }
 
     .product-title {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.02rem;
+      font-size: 1rem;
       font-weight: normal;
       margin-bottom: 4px;
       color: var(--green-deep);
     }
 
     .product-desc {
-      font-size: 0.8rem;
+      font-size: 0.79rem;
       color: var(--text-muted);
       margin-bottom: 12px;
       line-height: 1.4;
@@ -256,24 +308,26 @@
       margin-top: auto;
     }
 
-    .color-row {
+    .variant-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 6px;
       margin-bottom: 10px;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
     }
 
     .swatches {
       display: flex;
+      align-items: center;
       gap: 6px;
     }
 
     .swatch {
-      width: 18px;
-      height: 18px;
+      width: 17px;
+      height: 17px;
       border-radius: 50%;
-      border: 2px solid transparent;
+      border: none;
       cursor: pointer;
       padding: 0;
     }
@@ -284,6 +338,25 @@
     .swatch.selected {
       outline: 2px solid var(--green-dark);
       outline-offset: 2px;
+    }
+
+    .size-select {
+      background-color: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      color: var(--green-dark);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 6px;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+
+    .single-size-tag {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      background: rgba(31, 53, 40, 0.06);
+      padding: 2px 6px;
+      border-radius: 3px;
     }
 
     .buy-row {
@@ -297,16 +370,16 @@
 
     .price {
       font-weight: 700;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
     }
 
     .btn-buy {
       background-color: var(--copper);
       color: #fff;
       text-decoration: none;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 700;
-      padding: 7px 12px;
+      padding: 7px 11px;
       border-radius: 4px;
       text-transform: uppercase;
       letter-spacing: 0.04em;
@@ -319,9 +392,9 @@
 
     /* Blocco Inferiore 2 Colonne */
     .bottom-split {
-      padding: 8px 28px 32px;
+      padding: 6px 28px 24px;
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: 1.15fr 0.85fr;
       gap: 18px;
     }
 
@@ -346,15 +419,15 @@
 
     .kit-box h2 {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.5rem;
+      font-size: 1.45rem;
       font-weight: normal;
       margin-bottom: 10px;
     }
 
     .kit-list {
       list-style: none;
-      font-size: 0.85rem;
-      color: rgba(239, 229, 216, 0.85);
+      font-size: 0.84rem;
+      color: rgba(239, 229, 216, 0.88);
       margin-bottom: 18px;
     }
 
@@ -402,6 +475,65 @@
       cursor: pointer;
     }
 
+    /* Manifesto & Cura del Lotto */
+    .manifesto-strip {
+      margin: 0 28px 28px;
+      padding: 22px 24px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--green-dark);
+      border-radius: var(--radius);
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .manifesto-strip h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.15rem;
+      font-weight: normal;
+      margin-bottom: 6px;
+      color: var(--green-deep);
+    }
+
+    .manifesto-strip p {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .care-rules {
+      font-size: 0.8rem;
+      color: var(--green-dark);
+      border-left: 1px solid var(--border-subtle);
+      padding-left: 20px;
+    }
+
+    .care-rules strong {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--copper-dark);
+      margin-bottom: 6px;
+    }
+
+    .care-rules ul {
+      list-style: none;
+    }
+
+    .care-rules li {
+      padding: 2px 0;
+      color: var(--text-muted);
+    }
+
+    .care-rules li::before {
+      content: "• ";
+      color: var(--green-dark);
+      font-weight: bold;
+    }
+
     /* Footer */
     footer {
       background-color: var(--green-deep);
@@ -419,6 +551,7 @@
     .legal-links {
       display: flex;
       gap: 16px;
+      flex-wrap: wrap;
     }
 
     .legal-links button {
@@ -430,43 +563,80 @@
       cursor: pointer;
     }
 
-    /* Modali Legali */
+    /* Modali */
     dialog {
-      max-width: 520px;
-      width: 90%;
+      max-width: 620px;
+      width: 92%;
       margin: auto;
       background-color: var(--bg-paper);
       color: var(--green-dark);
       border: 1px solid var(--green-dark);
       border-radius: var(--radius);
       padding: 24px;
+      box-shadow: 0 20px 48px rgba(0,0,0,0.3);
     }
 
     dialog::backdrop {
-      background: rgba(22, 38, 29, 0.65);
+      background: rgba(22, 38, 29, 0.68);
     }
 
     dialog h3 {
       font-family: Georgia, "Times New Roman", serif;
-      margin-bottom: 10px;
+      font-size: 1.35rem;
+      font-weight: normal;
+      margin-bottom: 12px;
+    }
+
+    dialog h4 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--copper-dark);
+      margin: 16px 0 8px;
     }
 
     dialog p {
       font-size: 0.86rem;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
     }
 
-    /* Mobile-first & Responsive */
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.8rem;
+      margin-bottom: 14px;
+      background: var(--bg-card);
+    }
+
+    .guide-table th, .guide-table td {
+      border: 1px solid var(--border-subtle);
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    .guide-table th {
+      background-color: var(--green-dark);
+      color: var(--bg-paper);
+      font-weight: 600;
+    }
+
+    /* Responsive & Mobile-First */
     @media (max-width: 860px) {
       .catalog-grid {
         grid-template-columns: repeat(2, 1fr);
       }
-      .bottom-split {
+      .bottom-split, .manifesto-strip {
         grid-template-columns: 1fr;
+      }
+      .care-rules {
+        border-left: none;
+        border-top: 1px solid var(--border-subtle);
+        padding-left: 0;
+        padding-top: 14px;
       }
     }
 
-    @media (max-width: 480px) {
+    @media (max-width: 500px) {
       body {
         padding: 0;
       }
@@ -475,8 +645,12 @@
         border: none;
       }
       header, .hero, .filter-bar, .catalog-section, .bottom-split, footer {
-        padding-left: 18px;
-        padding-right: 18px;
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+      .manifesto-strip {
+        margin: 0 16px 24px;
+        padding: 18px;
       }
       .catalog-grid {
         grid-template-columns: 1fr;
@@ -488,14 +662,14 @@
         gap: 12px;
       }
       .product-visual {
-        width: 96px;
+        width: 92px;
         height: auto;
-        min-height: 110px;
+        min-height: 112px;
         margin-bottom: 0;
       }
       .product-info {
         flex: 1;
-        min-width: 170px;
+        min-width: 175px;
       }
       .product-controls {
         width: 100%;
@@ -511,7 +685,10 @@
       <span class="brand-name">Atalanté</span>
       <span class="brand-claim">Custodi dell'equilibrio naturale</span>
     </div>
-    <span class="lot-badge">Lotto n. 01 — Edizione Essenziale</span>
+    <div class="header-actions">
+      <button class="btn-guide-header" onclick="openGuideModal()">Guida Taglie &amp; Strati</button>
+      <span class="lot-badge">Lotto n. 01</span>
+    </div>
   </header>
 
   <section class="hero">
@@ -525,26 +702,28 @@
 
   <!-- Barra Filtri -->
   <nav class="filter-bar" aria-label="Filtra categorie">
-    <button class="filter-btn active" data-filter="all">
-      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-      Tutti (8)
-    </button>
-    <button class="filter-btn" data-filter="contatto">
-      <svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg>
-      Contatto
-    </button>
-    <button class="filter-btn" data-filter="isolamento">
-      <svg viewBox="0 0 24 24"><path d="M12 3l9 18H3L12 3z"/></svg>
-      Isolamento
-    </button>
-    <button class="filter-btn" data-filter="accessori">
-      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/></svg>
-      Accessori
-    </button>
-    <button class="filter-btn" data-filter="kit">
-      <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
-      Kit
-    </button>
+    <div class="filter-group">
+      <button class="filter-btn active" data-filter="all">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        Tutti (8)
+      </button>
+      <button class="filter-btn" data-filter="contatto">
+        <svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg>
+        Contatto
+      </button>
+      <button class="filter-btn" data-filter="isolamento">
+        <svg viewBox="0 0 24 24"><path d="M12 3l9 18H3L12 3z"/></svg>
+        Isolamento
+      </button>
+      <button class="filter-btn" data-filter="accessori">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/></svg>
+        Accessori
+      </button>
+      <button class="filter-btn" data-filter="kit">
+        <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        Kit
+      </button>
+    </div>
   </nav>
 
   <!-- Griglia Catalogo -->
@@ -558,7 +737,7 @@
       <div>
         <div class="kit-label">Configurazione Completa</div>
         <h2>Set Inverno — Appostamento &amp; Quota</h2>
-        <p style="font-size: 0.88rem; margin-bottom: 12px; color: rgba(239,229,216,0.9);">
+        <p style="font-size: 0.86rem; margin-bottom: 12px; color: rgba(239,229,216,0.9);">
           Il sistema a tre livelli pensato per chi affronta gelo mattutino e sbalzi di quota senza appesantirsi.
         </p>
         <ul class="kit-list">
@@ -577,7 +756,25 @@
     </div>
 
     <div class="featured-box" id="featuredBox">
-      <!-- Popolato dinamicamente via JS -->
+      <!-- Popolato via JS -->
+    </div>
+  </section>
+
+  <!-- Manifesto del Marchio & Manutenzione -->
+  <section class="manifesto-strip" aria-label="Filosofia e cura dei capi">
+    <div>
+      <h3>Perché Lotto n. 01</h3>
+      <p>
+        In montagna e nel bosco il comfort termico non dipende dal numero di capi nello zaino, ma dalla qualità dei primi strati a contatto con la pelle. Produciamo in lotti numerati e compatti per evitare sovrapproduzioni e concentrare ogni risorsa su grammature calibrate, cuciture resistenti e tessuti che non frusciano tra i rami.
+      </p>
+    </div>
+    <div class="care-rules">
+      <strong>Cura sul campo e lavaggio</strong>
+      <ul>
+        <li>Lavare a max 30°C con ciclo delicato</li>
+        <li>Evitare ammorbidenti per preservare la traspirazione</li>
+        <li>Asciugare all'aria lontano da fonti di calore diretto</li>
+      </ul>
     </div>
   </section>
 
@@ -587,12 +784,62 @@
       P.IVA 01234567890 · PEC: atalante@pec.it · Spedizioni tracciate in tutta Italia
     </div>
     <div class="legal-links">
+      <button onclick="openGuideModal()">Guida Taglie</button>
       <button onclick="openModal('privacy')">Privacy</button>
       <button onclick="openModal('termini')">Termini</button>
       <button onclick="openModal('recesso')">Recesso 14gg</button>
     </div>
   </footer>
 </div>
+
+<!-- Modale Guida Taglie e Stratificazione -->
+<dialog id="guideModal">
+  <h3>Guida alle Taglie &amp; Stratificazione</h3>
+  <p>I capi Atalanté hanno una vestibilità tecnica asciutta per favorire lo scambio termico. In caso di dubbio tra due taglie o se preferisci uno strato intermedio più comodo, scegli la taglia superiore.</p>
+
+  <h4>Misure Corporee (Maglie &amp; Pile)</h4>
+  <table class="guide-table">
+    <thead>
+      <tr>
+        <th>Taglia</th>
+        <th>Torace (cm)</th>
+        <th>Vita (cm)</th>
+        <th>Altezza indicativa</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>S</strong></td><td>90 – 95</td><td>78 – 83</td><td>168 – 175 cm</td></tr>
+      <tr><td><strong>M</strong></td><td>96 – 101</td><td>84 – 89</td><td>174 – 180 cm</td></tr>
+      <tr><td><strong>L</strong></td><td>102 – 107</td><td>90 – 95</td><td>179 – 185 cm</td></tr>
+      <tr><td><strong>XL</strong></td><td>108 – 114</td><td>96 – 102</td><td>184 – 190 cm</td></tr>
+    </tbody>
+  </table>
+
+  <h4>Come abbinare gli strati in campo</h4>
+  <table class="guide-table">
+    <thead>
+      <tr>
+        <th>Condizione</th>
+        <th>Contatto (Strato 1)</th>
+        <th>Isolamento (Strato 2)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Marcia attiva / Dislivello</strong><br>(0°C / +10°C)</td>
+        <td>Maglia Termica Leggera (150g)<br>+ Calze Leggere</td>
+        <td>Micropile Tecnico (190g)</td>
+      </tr>
+      <tr>
+        <td><strong>Appostamento / Cresta fredda</strong><br>(-10°C / 0°C)</td>
+        <td>Maglia Termica Pesante (240g)<br>+ Calze Pesanti</td>
+        <td>Pile Termico Silenzioso (310g)<br>+ Cuffia e Scaldacollo</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <button class="filter-btn active" onclick="document.getElementById('guideModal').close()">Chiudi guida</button>
+</dialog>
 
 <!-- Modale Legale -->
 <dialog id="legalModal">
@@ -602,107 +849,109 @@
 </dialog>
 
 <script>
+  const icons = {
+    sock: `<svg class="garment-icon" viewBox="0 0 64 64"><path d="M24 10h16v22c0 5-2 9-6 12l-8 6c-4 3-10 2-12-2s-1-9 3-12l7-5V10z"/><path d="M24 16h16M15 44c3 2 6 5 7 8"/></svg>`,
+    shirt: `<svg class="garment-icon" viewBox="0 0 64 64"><path d="M22 12l-12 8 5 11 7-4v25h20V27l7 4 5-11-12-8c-3 4-7 6-10 6s-7-2-10-6z"/><path d="M22 20v32M42 20v32"/></svg>`,
+    fleece: `<svg class="garment-icon" viewBox="0 0 64 64"><path d="M24 10h16l14 10-5 11-7-4v25H22V27l-7 4-5-11 14-10z"/><path d="M32 10v22"/><path d="M26 10v5h12v-5"/></svg>`,
+    beanie: `<svg class="garment-icon" viewBox="0 0 64 64"><path d="M16 38c0-11 7-20 16-20s16 9 16 20v8H16v-8z"/><path d="M16 38h32M22 38v8M28 38v8M36 38v8M42 38v8"/></svg>`,
+    neckwarmer: `<svg class="garment-icon" viewBox="0 0 64 64"><path d="M20 16c8 3 16 3 24 0l3 30c-10 4-20 4-30 0l3-30z"/><path d="M19 25c9 3 17 3 26 0M18 35c10 3 18 3 28 0"/></svg>`
+  };
+
   const products = [
     {
       id: "calze-leggere",
       category: "contatto",
+      icon: "sock",
       weight: "160 g/m²",
       title: "Calze Termiche Leggere",
       desc: "Asciugatura rapida e compressione calibrata per marce lunghe e dislivelli sostenuti.",
       price: "22,00 €",
-      links: {
-        abete: "https://stripe.com",
-        rame: "https://stripe.com"
-      }
+      sizes: ["39-42", "43-46"],
+      links: { abete: "https://stripe.com", rame: "https://stripe.com" }
     },
     {
       id: "calze-pesanti",
       category: "contatto",
+      icon: "sock",
       weight: "280 g/m²",
       title: "Calze Termiche Pesanti",
       desc: "Spugna interna rinforzata su tallone e punta per stazionamento prolungato sotto zero.",
       price: "28,00 €",
-      links: {
-        abete: "https://stripe.com",
-        rame: "https://stripe.com"
-      }
+      sizes: ["39-42", "43-46"],
+      links: { abete: "https://stripe.com", rame: "https://stripe.com" }
     },
     {
       id: "maglia-leggera",
       category: "contatto",
+      icon: "shirt",
       weight: "150 g/m²",
       title: "Maglia Termica Leggera",
       desc: "Prima pelle traspirante con cuciture piatte antisfregamento sotto gli spallacci.",
       price: "48,00 €",
-      links: {
-        abete: "https://stripe.com",
-        rame: "https://stripe.com"
-      }
+      sizes: ["S", "M", "L", "XL"],
+      links: { abete: "https://stripe.com", rame: "https://stripe.com" }
     },
     {
       id: "maglia-pesante",
       category: "contatto",
+      icon: "shirt",
       weight: "240 g/m²",
       title: "Maglia Termica Pesante",
       desc: "Trama interna garzata per trattenere il calore corporeo durante l'appostamento statico.",
       price: "62,00 €",
-      links: {
-        abete: "https://stripe.com",
-        rame: "https://stripe.com"
-      }
+      sizes: ["S", "M", "L", "XL"],
+      links: { abete: "https://stripe.com", rame: "https://stripe.com" }
     },
     {
       id: "micropile",
       category: "isolamento",
+      icon: "fleece",
       weight: "190 g/m²",
       title: "Micropile Tecnico",
       desc: "Strato intermedio leggero e comprimibile con mezza zip per regolare la ventilazione in salita.",
       price: "68,00 €",
-      links: {
-        abete: "https://stripe.com",
-        rame: "https://stripe.com"
-      }
+      sizes: ["S", "M", "L", "XL"],
+      links: { abete: "https://stripe.com", rame: "https://stripe.com" }
     },
     {
       id: "pile-termico",
       category: "isolamento",
+      icon: "fleece",
       weight: "310 g/m²",
       title: "Pile Termico Silenzioso",
       desc: "Finitura esterna antifruscio ad alta tenuta termica per bosco fitto e vento di cresta.",
       price: "84,00 €",
-      links: {
-        abete: "https://stripe.com",
-        rame: "https://stripe.com"
-      }
+      sizes: ["S", "M", "L", "XL"],
+      links: { abete: "https://stripe.com", rame: "https://stripe.com" }
     },
     {
       id: "cuffia-cappello",
       category: "accessori",
+      icon: "beanie",
       weight: "Doppio strato",
       title: "Cuffia & Cappello Quota",
       desc: "Profilo basso aderente, utilizzabile anche sotto cappuccio o cuffie protettive senza ingombro.",
       price: "26,00 €",
-      links: {
-        abete: "https://stripe.com",
-        rame: "https://stripe.com"
-      }
+      sizes: ["Unica"],
+      links: { abete: "https://stripe.com", rame: "https://stripe.com" }
     },
     {
       id: "scaldacollo",
       category: "accessori",
+      icon: "neckwarmer",
       weight: "220 g/m²",
       title: "Scaldacollo Tubolare",
       desc: "Protezione cervicale sagomata contro spifferi e aria gelida; alzabile sul viso all'occorrenza.",
       price: "24,00 €",
-      links: {
-        abete: "https://stripe.com",
-        rame: "https://stripe.com"
-      }
+      sizes: ["Unica"],
+      links: { abete: "https://stripe.com", rame: "https://stripe.com" }
     }
   ];
 
-  const selectedColors = {};
-  products.forEach(p => selectedColors[p.id] = "abete");
+  const selectedState = {};
+  products.forEach(p => {
+    selectedState[p.id] = { tone: "abete", size: p.sizes[0] };
+  });
 
   const grid = document.getElementById("catalogGrid");
 
@@ -715,31 +964,36 @@
     });
 
     filtered.forEach(p => {
-      const currentTone = selectedColors[p.id];
+      const state = selectedState[p.id];
+      const sizeControl = p.sizes.length > 1
+        ? `<select class="size-select" aria-label="Seleziona taglia" onchange="setSize('${p.id}', this.value)">
+            ${p.sizes.map(s => `<option value="${s}" ${state.size === s ? "selected" : ""}>Taglia ${s}</option>`).join("")}
+           </select>`
+        : `<span class="single-size-tag">Taglia Unica</span>`;
+
       const card = document.createElement("article");
       card.className = "product-card";
       card.innerHTML = `
-        <div class="product-visual" data-tone="${currentTone}" id="vis-${p.id}">
+        <div class="product-visual" data-tone="${state.tone}" id="vis-${p.id}">
           <span class="tag-weight">${p.weight}</span>
-          <strong style="font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase;">
-            ${currentTone === "abete" ? "Verde Abete" : "Rame Bosco"}
-          </strong>
+          ${icons[p.icon]}
         </div>
         <div class="product-info">
           <h3 class="product-title">${p.title}</h3>
           <p class="product-desc">${p.desc}</p>
         </div>
         <div class="product-controls">
-          <div class="color-row">
-            <span id="label-${p.id}">Tinta: <strong>${currentTone === "abete" ? "Abete" : "Rame"}</strong></span>
+          <div class="variant-row">
             <div class="swatches">
-              <button class="swatch abete ${currentTone === "abete" ? "selected" : ""}" aria-label="Verde Abete" onclick="setColor('${p.id}', 'abete')"></button>
-              <button class="swatch rame ${currentTone === "rame" ? "selected" : ""}" aria-label="Rame" onclick="setColor('${p.id}', 'rame')"></button>
+              <button class="swatch abete ${state.tone === "abete" ? "selected" : ""}" title="Verde Abete" aria-label="Verde Abete" onclick="setColor('${p.id}', 'abete')"></button>
+              <button class="swatch rame ${state.tone === "rame" ? "selected" : ""}" title="Rame Bosco" aria-label="Rame Bosco" onclick="setColor('${p.id}', 'rame')"></button>
+              <span id="label-${p.id}" style="font-weight:600;">${state.tone === "abete" ? "Abete" : "Rame"}</span>
             </div>
+            ${sizeControl}
           </div>
           <div class="buy-row">
             <span class="price">${p.price}</span>
-            <a href="${p.links[currentTone]}" id="link-${p.id}" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
+            <a href="${p.links[state.tone]}" id="link-${p.id}" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
           </div>
         </div>
       `;
@@ -748,22 +1002,15 @@
   }
 
   window.setColor = function(id, tone) {
-    selectedColors[id] = tone;
+    selectedState[id].tone = tone;
     const product = products.find(p => p.id === id);
     const vis = document.getElementById(`vis-${id}`);
     const label = document.getElementById(`label-${id}`);
     const link = document.getElementById(`link-${id}`);
 
-    if (vis) {
-      vis.setAttribute("data-tone", tone);
-      vis.querySelector("strong").textContent = tone === "abete" ? "Verde Abete" : "Rame Bosco";
-    }
-    if (label) {
-      label.innerHTML = `Tinta: <strong>${tone === "abete" ? "Abete" : "Rame"}</strong>`;
-    }
-    if (link) {
-      link.href = product.links[tone];
-    }
+    if (vis) vis.setAttribute("data-tone", tone);
+    if (label) label.textContent = tone === "abete" ? "Abete" : "Rame";
+    if (link) link.href = product.links[tone];
 
     const card = vis.closest(".product-card");
     card.querySelectorAll(".swatch").forEach(btn => {
@@ -771,17 +1018,19 @@
     });
   };
 
-  // Gestione Filtri
-  document.querySelectorAll(".filter-btn").forEach(btn => {
+  window.setSize = function(id, size) {
+    selectedState[id].size = size;
+  };
+
+  document.querySelectorAll(".filter-btn[data-filter]").forEach(btn => {
     btn.addEventListener("click", () => {
-      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".filter-btn[data-filter]").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
       renderCatalog(btn.dataset.filter);
     });
   });
 
-  // Scheda In Evidenza Dinamica
-  const featuredIndices = [5, 3, 6]; // Pile, Maglia Pesante, Cuffia
+  const featuredIndices = [5, 3, 6];
   let currentFeatured = 0;
 
   function renderFeatured() {
@@ -794,8 +1043,11 @@
           <button class="btn-cycle" onclick="nextFeatured()">Cambia capo →</button>
         </div>
         <h3 style="font-family: Georgia, serif; font-size: 1.3rem; font-weight: normal; margin-bottom: 6px;">${p.title}</h3>
-        <p style="font-size: 0.86rem; color: var(--text-muted); margin-bottom: 14px;">${p.desc}</p>
-        <span style="font-size: 0.75rem; background: #e6dac8; padding: 3px 8px; border-radius: 3px;">Grammatura: ${p.weight}</span>
+        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 14px;">${p.desc}</p>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <span style="font-size: 0.74rem; background: #e6dac8; padding: 3px 8px; border-radius: 3px;">Grammatura: ${p.weight}</span>
+          <button onclick="openGuideModal()" style="font-size: 0.74rem; background: transparent; border: 1px solid var(--border-subtle); padding: 3px 8px; border-radius: 3px; cursor:pointer;">Verifica taglia</button>
+        </div>
       </div>
       <div class="buy-row" style="margin-top: 18px;">
         <span class="price">${p.price}</span>
@@ -809,7 +1061,10 @@
     renderFeatured();
   };
 
-  // Modali Legali
+  window.openGuideModal = function() {
+    document.getElementById("guideModal").showModal();
+  };
+
   const legalContent = {
     privacy: {
       title: "Informativa Privacy (GDPR)",
