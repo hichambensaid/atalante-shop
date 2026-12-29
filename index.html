@@ -1,602 +1,839 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Atalanté — Custodi dell'equilibrio naturale</title>
-  <meta name="description" content="Atalanté: attrezzatura da montagna, caccia e tracking. Lotto n. 01." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atalanté — Custodi dell'equilibrio naturale | Lotto n. 01</title>
   <style>
     :root {
-      --paper: #efe5d8;
-      --paper-tint: #f5ede2;
-      --ink: #1f3528;
-      --ink-soft: #4a443d;
-      --muted: #7a7167;
+      --bg-paper: #efe5d8;
+      --bg-card: #f5ede2;
+      --green-dark: #1f3528;
+      --green-deep: #16261d;
       --copper: #c96f3b;
       --copper-dark: #9f5227;
-      --pine: #16261d;
-      --line: rgba(31, 53, 40, 0.14);
+      --text-muted: #526158;
+      --border-subtle: rgba(31, 53, 40, 0.14);
+      --radius: 6px;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: #1b2820;
-      color: var(--ink);
-      line-height: 1.4;
+      background-color: #e4d8c8;
+      color: var(--green-dark);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      padding: 16px;
+      -webkit-font-smoothing: antialiased;
     }
-    a { color: inherit; text-decoration: none; }
 
-    .site-frame {
+    /* Cornice principale */
+    .page-frame {
       max-width: 980px;
       margin: 0 auto;
-      background: var(--paper);
-      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+      background-color: var(--bg-paper);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
       overflow: hidden;
+      box-shadow: 0 12px 32px rgba(22, 38, 29, 0.08);
     }
 
-    /* 1. HERO CON CREsta */
-    .hero {
-      position: relative;
-      min-height: 360px;
-      overflow: hidden;
-      background:
-        linear-gradient(180deg, rgba(22, 38, 29, 0.62) 0%, rgba(22, 38, 29, 0.25) 55%, rgba(22, 38, 29, 0.72) 100%),
-        radial-gradient(circle at 65% 32%, rgba(201, 111, 59, 0.42), transparent 52%),
-        linear-gradient(135deg, #273b2f 0%, #665947 52%, #1d2d24 100%);
-      color: var(--paper);
-    }
-    .topbar {
-      position: relative;
-      z-index: 3;
-      padding: 0.9rem 1.75rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.78rem;
-      font-weight: 900;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-    }
-    .nav {
-      display: flex;
-      gap: 1.4rem;
-      font-size: 0.66rem;
-      font-weight: 800;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      opacity: 0.95;
-    }
-    .nav a:hover { color: #f4be9a; }
-
-    .hero-copy {
-      position: relative;
-      z-index: 2;
-      padding: 3.1rem 1.75rem 5rem 3.8rem;
-      max-width: 520px;
-    }
-    h1 {
-      font-size: clamp(2.1rem, 4.4vw, 3.15rem);
-      font-weight: 900;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      line-height: 0.98;
-      margin-bottom: 0.95rem;
-      text-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
-    }
-    .cta-copper {
-      display: inline-block;
-      background: var(--copper);
-      color: var(--paper);
-      font-size: 0.66rem;
-      font-weight: 900;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      padding: 0.52rem 1.05rem;
-      border-radius: 2px;
-      border: 1px solid rgba(239, 229, 216, 0.35);
-    }
-    .ridge-cut {
-      position: absolute;
-      left: 0; right: 0; bottom: -1px;
-      width: 100%; height: 64px;
-      z-index: 3;
-      display: block;
-    }
-
-    /* 2. STRISCIA 5 ICONE */
-    .cat-strip {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      padding: 0.65rem 1.75rem 1.15rem;
-      border-bottom: 1px solid var(--line);
-      gap: 0.5rem;
-    }
-    .cat-btn {
-      background: none;
-      border: none;
-      color: var(--muted);
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 0.35rem;
-      padding: 0.35rem 0.25rem;
-      font-size: 0.62rem;
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-    .cat-btn svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 1.65; }
-    .cat-btn.active, .cat-btn:hover { color: var(--ink); }
-    .cat-btn.active svg { stroke: var(--copper-dark); }
-
-    /* 3. GRIGLIA 4x2 + TILE "KEEP BROWSING" */
-    .catalog-wrap {
-      padding: 1.8rem 1.75rem 1.2rem;
-    }
-    .prod-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1.7rem 1.2rem;
-      align-items: start;
-    }
-    .prod-item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 0.25rem;
-    }
-    .prod-thumb {
-      width: 100%;
-      height: 112px;
-      display: grid;
-      place-items: center;
-      cursor: pointer;
-    }
-    .prod-thumb svg { width: 88px; height: 88px; }
-    .prod-brand {
-      font-size: 0.58rem;
-      font-weight: 800;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-    .prod-name {
-      font-size: 0.68rem;
-      font-weight: 900;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--ink);
-    }
-    .prod-price {
-      font-size: 0.72rem;
-      font-weight: 800;
-      color: var(--copper-dark);
-    }
-    .prod-swatches {
-      display: flex;
-      gap: 0.28rem;
-      margin-top: 0.1rem;
-    }
-    .swatch {
-      background: none;
-      border: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 0.56rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      padding: 0.08rem 0.36rem;
-      cursor: pointer;
-    }
-    .swatch.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-    .prod-link {
-      font-size: 0.6rem;
-      font-weight: 800;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--copper-dark);
-      text-decoration: underline;
-      margin-top: 0.12rem;
-    }
-
-    .keep-browsing {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: flex-start;
-      text-align: left;
-      padding: 1.2rem 0.6rem 0.6rem 1.4rem;
-      gap: 0.45rem;
-    }
-    .keep-browsing h3 {
-      font-size: 0.88rem;
-      font-weight: 900;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--ink);
-    }
-    .keep-browsing p {
-      font-size: 0.72rem;
-      color: var(--ink-soft);
-      max-width: 20ch;
-    }
-
-    /* 4. BLOCCO BASSO A 2 COLONNE (AVVENTURA + SCHEDA IN EVIDENZA) */
-    .bottom-split {
-      padding: 1.4rem 1.75rem 2.2rem;
-      display: grid;
-      grid-template-columns: 0.92fr 1.08fr;
-      gap: 1rem;
-      align-items: stretch;
-    }
-    .adventure-tile {
-      position: relative;
-      min-height: 215px;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      background:
-        linear-gradient(180deg, rgba(22, 38, 29, 0.28) 0%, rgba(22, 38, 29, 0.82) 100%),
-        radial-gradient(circle at 75% 28%, rgba(201, 111, 59, 0.55), transparent 55%),
-        #2b3e31;
-      color: var(--paper);
-      padding: 1.35rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      gap: 0.45rem;
-    }
-    .adventure-tile h3 {
-      font-size: 1.12rem;
-      font-weight: 900;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      line-height: 1.08;
-    }
-    .adventure-tile p { font-size: 0.72rem; color: var(--paper); opacity: 0.9; max-width: 28ch; }
-
-    .featured-panel {
-      border: 1px solid rgba(201, 111, 59, 0.45);
-      background: var(--paper-tint);
-      padding: 1.25rem 1.35rem;
-      display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 0.9rem;
-      align-items: center;
-    }
-    .featured-kicker {
-      font-size: 0.58rem;
-      font-weight: 900;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--copper-dark);
-    }
-    .featured-panel h3 {
-      font-size: 0.96rem;
-      font-weight: 900;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      margin: 0.2rem 0 0.35rem;
-    }
-    .featured-panel p { font-size: 0.72rem; color: var(--ink-soft); margin-bottom: 0.55rem; }
-    .featured-price { font-size: 0.95rem; font-weight: 900; margin-bottom: 0.55rem; }
-    .featured-btns { display: flex; gap: 0.4rem; flex-wrap: wrap; }
-    .btn-view {
-      background: var(--ink);
-      color: var(--paper);
-      font-size: 0.62rem;
-      font-weight: 800;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      padding: 0.45rem 0.75rem;
-      border-radius: 2px;
-    }
-    .featured-art {
-      height: 155px;
-      display: grid;
-      place-items: center;
-    }
-    .featured-art svg { width: 128px; height: 128px; }
-
-    /* 5. FASCIA FORESTA + FOOTER */
-    .forest-footer {
-      position: relative;
-      background:
-        linear-gradient(180deg, var(--paper) 0%, rgba(239, 229, 216, 0.15) 34%, var(--pine) 78%),
-        repeating-linear-gradient(90deg, #1b2f24 0 12px, #274031 12px 24px);
-      padding-top: 4.5rem;
-      color: var(--paper);
-    }
-    .footer-bar {
-      background: var(--pine);
-      border-top: 1px solid rgba(239, 229, 216, 0.16);
-      padding: 1.05rem 1.75rem;
+    /* Navigazione */
+    header {
+      background-color: var(--green-dark);
+      color: var(--bg-paper);
+      padding: 18px 28px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
-      gap: 0.85rem;
-      font-size: 0.72rem;
+      gap: 12px;
     }
-    .footer-links button {
-      background: none;
-      border: none;
-      color: #f4be9a;
+
+    .brand-lockup {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.45rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-weight: normal;
+    }
+
+    .brand-claim {
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(239, 229, 216, 0.75);
+    }
+
+    .lot-badge {
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid rgba(239, 229, 216, 0.35);
+      padding: 4px 10px;
+      border-radius: 3px;
+    }
+
+    /* Hero + Cresta */
+    .hero {
+      background-color: var(--green-dark);
+      color: var(--bg-paper);
+      padding: 36px 28px 64px;
+      position: relative;
+    }
+
+    .hero-eyebrow {
+      color: var(--copper);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.1rem, 5vw, 3.1rem);
+      font-weight: normal;
+      line-height: 1.12;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      max-width: 580px;
+      font-size: 0.98rem;
+      color: rgba(239, 229, 216, 0.88);
+    }
+
+    .ridge-divider {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      width: 100%;
+      height: 36px;
+      display: block;
+    }
+
+    /* Barra Filtri */
+    .filter-bar {
+      padding: 20px 28px 12px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .filter-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-btn {
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--green-dark);
+      padding: 8px 14px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--green-dark);
+    }
+
+    .filter-btn.active {
+      background-color: var(--green-dark);
+      color: var(--bg-paper);
+      border-color: var(--green-dark);
+    }
+
+    .filter-btn svg {
+      width: 15px;
+      height: 15px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+    }
+
+    /* Griglia Catalogo */
+    .catalog-section {
+      padding: 24px 28px;
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .product-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .product-card:hover {
+      border-color: rgba(31, 53, 40, 0.4);
+    }
+
+    .product-visual {
+      height: 120px;
+      border-radius: 4px;
+      background-color: #e6dac8;
+      margin-bottom: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 10px;
+      text-align: center;
+      transition: background-color 0.25s ease;
+    }
+
+    .product-visual[data-tone="abete"] {
+      background-color: rgba(31, 53, 40, 0.11);
+      color: var(--green-dark);
+    }
+
+    .product-visual[data-tone="rame"] {
+      background-color: rgba(201, 111, 59, 0.16);
+      color: var(--copper-dark);
+    }
+
+    .tag-weight {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background: var(--bg-paper);
+      color: var(--green-dark);
+      padding: 2px 6px;
+      border-radius: 2px;
+    }
+
+    .product-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.02rem;
+      font-weight: normal;
+      margin-bottom: 4px;
+      color: var(--green-deep);
+    }
+
+    .product-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+
+    .product-controls {
+      margin-top: auto;
+    }
+
+    .color-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 0.75rem;
+    }
+
+    .swatches {
+      display: flex;
+      gap: 6px;
+    }
+
+    .swatch {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .swatch.abete { background-color: var(--green-dark); }
+    .swatch.rame { background-color: var(--copper); }
+
+    .swatch.selected {
+      outline: 2px solid var(--green-dark);
+      outline-offset: 2px;
+    }
+
+    .buy-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .price {
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+
+    .btn-buy {
+      background-color: var(--copper);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 7px 12px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-buy:hover {
+      background-color: var(--copper-dark);
+    }
+
+    /* Blocco Inferiore 2 Colonne */
+    .bottom-split {
+      padding: 8px 28px 32px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 18px;
+    }
+
+    .kit-box {
+      background-color: var(--green-dark);
+      color: var(--bg-paper);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .kit-label {
+      color: var(--copper);
       font-size: 0.72rem;
       font-weight: 700;
-      text-decoration: underline;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .kit-box h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.5rem;
+      font-weight: normal;
+      margin-bottom: 10px;
+    }
+
+    .kit-list {
+      list-style: none;
+      font-size: 0.85rem;
+      color: rgba(239, 229, 216, 0.85);
+      margin-bottom: 18px;
+    }
+
+    .kit-list li {
+      padding: 3px 0;
+    }
+
+    .kit-list li::before {
+      content: "— ";
+      color: var(--copper);
+    }
+
+    .featured-box {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .featured-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .featured-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--copper-dark);
+    }
+
+    .btn-cycle {
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--green-dark);
+      font-size: 0.72rem;
+      padding: 4px 8px;
+      border-radius: 3px;
       cursor: pointer;
-      margin-left: 0.85rem;
     }
 
+    /* Footer */
+    footer {
+      background-color: var(--green-deep);
+      color: rgba(239, 229, 216, 0.75);
+      padding: 24px 28px;
+      font-size: 0.78rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      border-top: 4px solid var(--green-dark);
+    }
+
+    .legal-links {
+      display: flex;
+      gap: 16px;
+    }
+
+    .legal-links button {
+      background: none;
+      border: none;
+      color: var(--bg-paper);
+      text-decoration: underline;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+
+    /* Modali Legali */
     dialog {
+      max-width: 520px;
+      width: 90%;
       margin: auto;
-      max-width: 600px;
-      width: calc(100% - 2rem);
-      background: var(--paper);
-      color: var(--ink);
-      border: 1px solid var(--ink);
-      padding: 1.35rem;
+      background-color: var(--bg-paper);
+      color: var(--green-dark);
+      border: 1px solid var(--green-dark);
+      border-radius: var(--radius);
+      padding: 24px;
     }
-    dialog::backdrop { background: rgba(22, 38, 29, 0.72); }
-    .dlg-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 0.5rem; margin-bottom: 0.8rem; }
-    .dlg-close { background: var(--ink); color: var(--paper); border: none; padding: 0.28rem 0.6rem; font-weight: 800; cursor: pointer; }
-    .dlg-body p { font-size: 0.84rem; color: var(--ink-soft); margin-bottom: 0.55rem; }
 
-    @media (max-width: 820px) {
-      .prod-grid { grid-template-columns: repeat(2, 1fr); }
-      .bottom-split, .featured-panel { grid-template-columns: 1fr; }
-      .hero-copy { padding: 2.4rem 1.25rem 4.6rem; }
+    dialog::backdrop {
+      background: rgba(22, 38, 29, 0.65);
     }
-    @media (max-width: 540px) {
-      .nav { display: none; }
-      .cat-strip { grid-template-columns: repeat(3, 1fr); }
-      .prod-grid { grid-template-columns: 1fr; }
+
+    dialog h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      margin-bottom: 10px;
+    }
+
+    dialog p {
+      font-size: 0.86rem;
+      margin-bottom: 16px;
+    }
+
+    /* Mobile-first & Responsive */
+    @media (max-width: 860px) {
+      .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .bottom-split {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 0;
+      }
+      .page-frame {
+        border-radius: 0;
+        border: none;
+      }
+      header, .hero, .filter-bar, .catalog-section, .bottom-split, footer {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+      .catalog-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+      .product-card {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .product-visual {
+        width: 96px;
+        height: auto;
+        min-height: 110px;
+        margin-bottom: 0;
+      }
+      .product-info {
+        flex: 1;
+        min-width: 170px;
+      }
+      .product-controls {
+        width: 100%;
+      }
     }
   </style>
 </head>
 <body>
 
-  <div class="site-frame">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="topbar">
-        <a href="#" class="brand">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M12 3L20 20H16.5L14.9 16.4H9.1L7.5 20H4L12 3Z" fill="#efe5d8" />
-          </svg>
-          <span>Atalanté</span>
-        </a>
-        <nav class="nav">
-          <a href="#catalogo">Catalogo</a>
-          <a href="#evidenza">Kit</a>
-          <a href="#footer">Info</a>
-          <a href="#footer">Legali</a>
-        </nav>
-      </div>
-
-      <div class="hero-copy">
-        <h1>Campo &amp;<br />Quota</h1>
-        <a href="#catalogo" class="cta-copper">Scopri ora</a>
-      </div>
-
-      <svg class="ridge-cut" viewBox="0 0 1000 66" preserveAspectRatio="none" aria-hidden="true">
-        <polygon points="0,66 0,34 105,18 220,40 365,12 520,42 690,14 845,36 1000,20 1000,66" fill="#efe5d8" />
-      </svg>
-    </section>
-
-    <!-- 5 ICONE -->
-    <div class="cat-strip" role="tablist" aria-label="Categorie">
-      <button class="cat-btn active" data-filter="all">
-        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 10h18" /></svg>
-        <span>Tutti</span>
-      </button>
-      <button class="cat-btn" data-filter="contatto">
-        <svg viewBox="0 0 24 24"><path d="M9 3h6v9l4 2-2 4-8-3V3z" /></svg>
-        <span>Contatto</span>
-      </button>
-      <button class="cat-btn" data-filter="isolamento">
-        <svg viewBox="0 0 24 24"><path d="M6 5h12l2 4-2 2v9H6v-9L4 9l2-4z" /></svg>
-        <span>Isolamento</span>
-      </button>
-      <button class="cat-btn" data-filter="cura">
-        <svg viewBox="0 0 24 24"><rect x="9" y="4" width="6" height="16" rx="2" /><path d="M12 2v2" /></svg>
-        <span>Cura</span>
-      </button>
-      <button class="cat-btn" data-filter="kit-jump">
-        <svg viewBox="0 0 24 24"><path d="M4 7h16v12H4z" /><path d="M8 7V5h8v2" /></svg>
-        <span>Kit</span>
-      </button>
+<div class="page-frame">
+  <header>
+    <div class="brand-lockup">
+      <span class="brand-name">Atalanté</span>
+      <span class="brand-claim">Custodi dell'equilibrio naturale</span>
     </div>
+    <span class="lot-badge">Lotto n. 01 — Edizione Essenziale</span>
+  </header>
 
-    <!-- GRIGLIA 4x2 (7 PRODOTTI + KEEP BROWSING) -->
-    <main class="catalog-wrap" id="catalogo">
-      <div class="prod-grid" id="prod-grid"></div>
-    </main>
+  <section class="hero">
+    <div class="hero-eyebrow">Strato Base &amp; Isolamento Termico</div>
+    <h1>Campo &amp; Quota</h1>
+    <p>Capi tecnici essenziali progettati per l'escursione termica del bosco, la progressione in salita e le ore ferme in appostamento. Nessun eccesso, solo protezione silenziosa e traspirante.</p>
+    <svg class="ridge-divider" viewBox="0 0 980 36" preserveAspectRatio="none">
+      <path d="M0,36 L0,22 L140,12 L290,26 L470,6 L650,24 L820,10 L980,20 L980,36 Z" fill="#efe5d8"/>
+    </svg>
+  </section>
 
-    <!-- BLOCCO BASSO: AVVENTURA + SCHEDA IN EVIDENZA -->
-    <section class="bottom-split" id="evidenza">
-      <div class="adventure-tile">
-        <h3>Strati per<br />quota e bosco</h3>
-        <p>Contatto, isolamento e cura in un unico lotto.</p>
-        <a href="https://buy.stripe.com/KIT-2" target="_blank" rel="noopener" class="cta-copper">Set Inverno · € 119</a>
+  <!-- Barra Filtri -->
+  <nav class="filter-bar" aria-label="Filtra categorie">
+    <button class="filter-btn active" data-filter="all">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      Tutti (8)
+    </button>
+    <button class="filter-btn" data-filter="contatto">
+      <svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg>
+      Contatto
+    </button>
+    <button class="filter-btn" data-filter="isolamento">
+      <svg viewBox="0 0 24 24"><path d="M12 3l9 18H3L12 3z"/></svg>
+      Isolamento
+    </button>
+    <button class="filter-btn" data-filter="accessori">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/></svg>
+      Accessori
+    </button>
+    <button class="filter-btn" data-filter="kit">
+      <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+      Kit
+    </button>
+  </nav>
+
+  <!-- Griglia Catalogo -->
+  <main class="catalog-section">
+    <div class="catalog-grid" id="catalogGrid"></div>
+  </main>
+
+  <!-- Blocco Inferiore 2 Colonne -->
+  <section class="bottom-split">
+    <div class="kit-box">
+      <div>
+        <div class="kit-label">Configurazione Completa</div>
+        <h2>Set Inverno — Appostamento &amp; Quota</h2>
+        <p style="font-size: 0.88rem; margin-bottom: 12px; color: rgba(239,229,216,0.9);">
+          Il sistema a tre livelli pensato per chi affronta gelo mattutino e sbalzi di quota senza appesantirsi.
+        </p>
+        <ul class="kit-list">
+          <li>Maglia Termica Pesante (strato base)</li>
+          <li>Pile Tecnico Silenzioso (isolamento)</li>
+          <li>Calze Termiche Pesanti + Cuffia e Scaldacollo</li>
+        </ul>
       </div>
-
-      <div class="featured-panel">
+      <div class="buy-row" style="border-color: rgba(239,229,216,0.2);">
         <div>
-          <span class="featured-kicker">Lotto n. 01 · In evidenza</span>
-          <h3 id="feat-title">Pile / Micropile</h3>
-          <p id="feat-desc">Calore continuo tra salite, creste e soste.</p>
-          <div class="featured-price" id="feat-price">€ 69</div>
-          <div class="featured-btns">
-            <a id="feat-buy" href="https://buy.stripe.com/PILE-1" target="_blank" rel="noopener" class="cta-copper">Acquista</a>
-            <a href="#catalogo" class="btn-view">Catalogo</a>
-          </div>
+          <span style="font-size: 0.72rem; display: block; opacity: 0.75;">Risparmio 15% sul lotto</span>
+          <span class="price" style="font-size: 1.15rem;">168,00 €</span>
         </div>
-        <div class="featured-art" id="feat-art"></div>
+        <a href="https://stripe.com" target="_blank" rel="noopener" class="btn-buy">Ordina il Set</a>
       </div>
-    </section>
-
-    <!-- FORESTA + FOOTER -->
-    <div class="forest-footer" id="footer">
-      <footer class="footer-bar">
-        <div><strong>ATALANTÉ</strong> · Custodi dell'equilibrio naturale · P.IVA <em>[INSERISCI]</em> · PEC <em>[INSERISCI]</em></div>
-        <div class="footer-links">
-          <button type="button" data-legal="privacy">Privacy</button>
-          <button type="button" data-legal="termini">Termini</button>
-          <button type="button" data-legal="recesso">Recesso</button>
-        </div>
-      </footer>
     </div>
-  </div>
 
-  <dialog id="legal-dlg">
-    <div class="dlg-head">
-      <strong id="dlg-title">Note Legali</strong>
-      <button type="button" class="dlg-close" id="dlg-close">Chiudi</button>
+    <div class="featured-box" id="featuredBox">
+      <!-- Popolato dinamicamente via JS -->
     </div>
-    <div class="dlg-body" id="dlg-body"></div>
-  </dialog>
+  </section>
 
-  <script>
-    const CATALOG = [
-      { id: "calze-1", area: "contatto", sub: "Contatto · 1/2", title: "Calze Leggere", desc: "Primo strato traspirante per camminate e avvicinamento.", shape: "sock", price: "€ 19", url: "https://buy.stripe.com/CALZE-1" },
-      { id: "calze-2", area: "contatto", sub: "Contatto · 2/2", title: "Calze Pesanti", desc: "Massima tenuta termica per appostamento e neve.", shape: "sock", price: "€ 22", url: "https://buy.stripe.com/CALZE-2" },
-      { id: "guanti-1", area: "contatto", sub: "Contatto · 1/2", title: "Guanti Tattili", desc: "Sensibilità e presa in bosco senza perdere calore.", shape: "glove", price: "€ 24", url: "https://buy.stripe.com/GUANTI-1" },
-      { id: "guanti-2", area: "contatto", sub: "Contatto · 2/2", title: "Guanti Termici", desc: "Isolamento rinforzato per le ore più fredde.", shape: "glove", price: "€ 28", url: "https://buy.stripe.com/GUANTI-2" },
-      { id: "scaldacollo", area: "contatto", sub: "Contatto · 1/1", title: "Scaldacollo", desc: "Protezione compatta per collo e nuca.", shape: "neck", price: "€ 20", url: "https://buy.stripe.com/SCALDACOLLO" },
-      { id: "termica-1", area: "contatto", sub: "Contatto · 1/2", title: "Termica Leggera", desc: "Maglia a contatto per salite e ritmo sostenuto.", shape: "tee", price: "€ 54", url: "https://buy.stripe.com/TERMICA-1" },
-      { id: "pile", area: "isolamento", sub: "Isolamento · Pile", title: "Pile / Micropile", desc: "Calore continuo tra salite, creste e soste.", shape: "fleece", price: "€ 69", url: "https://buy.stripe.com/PILE-1" }
-    ];
+  <footer>
+    <div>
+      <strong>Atalanté</strong> — Custodi dell'equilibrio naturale<br>
+      P.IVA 01234567890 · PEC: atalante@pec.it · Spedizioni tracciate in tutta Italia
+    </div>
+    <div class="legal-links">
+      <button onclick="openModal('privacy')">Privacy</button>
+      <button onclick="openModal('termini')">Termini</button>
+      <button onclick="openModal('recesso')">Recesso 14gg</button>
+    </div>
+  </footer>
+</div>
 
-    const EXTRA_ITEMS = [
-      { id: "termica-2", area: "contatto", sub: "Contatto · 2/2", title: "Termica Pesante", desc: "Maglia termica invernale ad alta tenuta.", shape: "tee", price: "€ 64", url: "https://buy.stripe.com/TERMICA-2" },
-      { id: "gilet", area: "isolamento", sub: "Isolamento · Gilet", title: "Gilet Tecnico", desc: "Libertà di braccia e protezione del busto.", shape: "vest", price: "€ 65", url: "https://buy.stripe.com/GILET-1" },
-      { id: "olio", area: "cura", sub: "Cura", title: "Olio Canna Liscia", desc: "Manutenzione rapida al rientro dal campo.", shape: "oil", price: "€ 17", url: "https://buy.stripe.com/OLIO" }
-    ];
+<!-- Modale Legale -->
+<dialog id="legalModal">
+  <h3 id="modalTitle">Informazioni Legali</h3>
+  <p id="modalBody"></p>
+  <button class="filter-btn active" onclick="document.getElementById('legalModal').close()">Chiudi</button>
+</dialog>
 
-    const LEGAL = {
-      privacy: ["Informativa Privacy: i dati raccolti via Stripe Payment Links sono usati solo per ordini, spedizioni e obblighi fiscali.", "Contatti: [INSERISCI EMAIL / PEC]."],
-      termini: ["Termini di vendita: Lotto n. 01 soggetto a disponibilità. Spedizione €6,90 (gratuita oltre €65).", "Esercente: ATALANTÉ · P.IVA [INSERISCI]."],
-      recesso: ["Diritto di recesso entro 14 giorni su prodotti integri e non utilizzati. Eccezioni igieniche per capi intimi aperti."]
-    };
-
-    function shapeSvg(shape, fill) {
-      const paths = {
-        sock: `<path d="M168 56 H232 V172 L292 202 L268 246 L168 212 Z" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
-        glove: `<rect x="132" y="76" width="136" height="148" rx="28" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
-        neck: `<rect x="108" y="86" width="184" height="128" rx="16" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
-        tee: `<path d="M112 86 H288 L322 144 L284 168 L264 136 V234 H136 V136 L116 168 L78 144 Z" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
-        fleece: `<path d="M108 84 H292 L326 146 L284 170 L264 138 V236 H136 V138 L116 170 L74 146 Z" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
-        vest: `<path d="M136 82 H264 L280 128 V236 H120 V128 Z" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`,
-        oil: `<rect x="166" y="66" width="68" height="172" rx="12" fill="${fill}" stroke="#efe5d8" stroke-width="3" />`
-      };
-      return `
-        <svg viewBox="0 0 400 300" aria-hidden="true">
-          ${paths[shape] || paths.neck}
-          <text x="200" y="164" text-anchor="middle" fill="#efe5d8" font-size="18" font-weight="900" letter-spacing="3">ATALANTÉ</text>
-        </svg>
-      `;
-    }
-
-    function setFeatured(item) {
-      document.getElementById("feat-title").textContent = item.title;
-      document.getElementById("feat-desc").textContent = item.desc;
-      document.getElementById("feat-price").textContent = item.price;
-      document.getElementById("feat-buy").href = item.url;
-      document.getElementById("feat-art").innerHTML = shapeSvg(item.shape, "#1f3528");
-    }
-
-    let showingAll = false;
-
-    function renderGrid(filter = "all") {
-      const grid = document.getElementById("prod-grid");
-      const allItems = [...CATALOG, ...EXTRA_ITEMS];
-      let items = filter === "all"
-        ? (showingAll ? allItems : CATALOG)
-        : allItems.filter(i => i.area === filter);
-
-      const cardsHtml = items.map(item => `
-        <article class="prod-item" data-id="${item.id}">
-          <div class="prod-thumb">${shapeSvg(item.shape, "#1f3528")}</div>
-          <span class="prod-brand">${item.sub}</span>
-          <div class="prod-name">${item.title}</div>
-          <div class="prod-price">${item.price}</div>
-          <div class="prod-swatches">
-            <button type="button" class="swatch active" data-color="abete">Abete</button>
-            <button type="button" class="swatch" data-color="rame">Rame</button>
-          </div>
-          <a class="prod-link" href="${item.url}" target="_blank" rel="noopener">Acquista</a>
-        </article>
-      `).join("");
-
-      const keepTile = `
-        <div class="keep-browsing">
-          <h3>${showingAll ? "Lotto completo" : "Continua a sfogliare"}</h3>
-          <p>${showingAll ? "Termiche, gilet e olio cura inclusi." : "Vedi anche termica pesante, gilet e olio cura."}</p>
-          <button type="button" class="cta-copper" id="toggle-more">${showingAll ? "Mostra 7" : "Vedi tutti"}</button>
-        </div>
-      `;
-
-      grid.innerHTML = cardsHtml + (filter === "all" ? keepTile : "");
-
-      grid.querySelectorAll(".prod-item").forEach((card, idx) => {
-        const item = items[idx];
-        const thumb = card.querySelector(".prod-thumb");
-        const btns = card.querySelectorAll(".swatch");
-        thumb.addEventListener("click", () => setFeatured(item));
-        btns.forEach(b => {
-          b.addEventListener("click", () => {
-            btns.forEach(s => s.classList.remove("active"));
-            b.classList.add("active");
-            thumb.innerHTML = shapeSvg(item.shape, b.dataset.color === "rame" ? "#c96f3b" : "#1f3528");
-          });
-        });
-      });
-
-      const toggleBtn = document.getElementById("toggle-more");
-      if (toggleBtn) {
-        toggleBtn.addEventListener("click", () => {
-          showingAll = !showingAll;
-          renderGrid("all");
-        });
+<script>
+  const products = [
+    {
+      id: "calze-leggere",
+      category: "contatto",
+      weight: "160 g/m²",
+      title: "Calze Termiche Leggere",
+      desc: "Asciugatura rapida e compressione calibrata per marce lunghe e dislivelli sostenuti.",
+      price: "22,00 €",
+      links: {
+        abete: "https://stripe.com",
+        rame: "https://stripe.com"
+      }
+    },
+    {
+      id: "calze-pesanti",
+      category: "contatto",
+      weight: "280 g/m²",
+      title: "Calze Termiche Pesanti",
+      desc: "Spugna interna rinforzata su tallone e punta per stazionamento prolungato sotto zero.",
+      price: "28,00 €",
+      links: {
+        abete: "https://stripe.com",
+        rame: "https://stripe.com"
+      }
+    },
+    {
+      id: "maglia-leggera",
+      category: "contatto",
+      weight: "150 g/m²",
+      title: "Maglia Termica Leggera",
+      desc: "Prima pelle traspirante con cuciture piatte antisfregamento sotto gli spallacci.",
+      price: "48,00 €",
+      links: {
+        abete: "https://stripe.com",
+        rame: "https://stripe.com"
+      }
+    },
+    {
+      id: "maglia-pesante",
+      category: "contatto",
+      weight: "240 g/m²",
+      title: "Maglia Termica Pesante",
+      desc: "Trama interna garzata per trattenere il calore corporeo durante l'appostamento statico.",
+      price: "62,00 €",
+      links: {
+        abete: "https://stripe.com",
+        rame: "https://stripe.com"
+      }
+    },
+    {
+      id: "micropile",
+      category: "isolamento",
+      weight: "190 g/m²",
+      title: "Micropile Tecnico",
+      desc: "Strato intermedio leggero e comprimibile con mezza zip per regolare la ventilazione in salita.",
+      price: "68,00 €",
+      links: {
+        abete: "https://stripe.com",
+        rame: "https://stripe.com"
+      }
+    },
+    {
+      id: "pile-termico",
+      category: "isolamento",
+      weight: "310 g/m²",
+      title: "Pile Termico Silenzioso",
+      desc: "Finitura esterna antifruscio ad alta tenuta termica per bosco fitto e vento di cresta.",
+      price: "84,00 €",
+      links: {
+        abete: "https://stripe.com",
+        rame: "https://stripe.com"
+      }
+    },
+    {
+      id: "cuffia-cappello",
+      category: "accessori",
+      weight: "Doppio strato",
+      title: "Cuffia & Cappello Quota",
+      desc: "Profilo basso aderente, utilizzabile anche sotto cappuccio o cuffie protettive senza ingombro.",
+      price: "26,00 €",
+      links: {
+        abete: "https://stripe.com",
+        rame: "https://stripe.com"
+      }
+    },
+    {
+      id: "scaldacollo",
+      category: "accessori",
+      weight: "220 g/m²",
+      title: "Scaldacollo Tubolare",
+      desc: "Protezione cervicale sagomata contro spifferi e aria gelida; alzabile sul viso all'occorrenza.",
+      price: "24,00 €",
+      links: {
+        abete: "https://stripe.com",
+        rame: "https://stripe.com"
       }
     }
+  ];
 
-    document.querySelectorAll(".cat-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const f = btn.dataset.filter;
-        if (f === "kit-jump") {
-          document.getElementById("evidenza").scrollIntoView({ behavior: "smooth" });
-          return;
-        }
-        document.querySelectorAll(".cat-btn").forEach(b => b.classList.toggle("active", b === btn));
-        renderGrid(f);
-      });
+  const selectedColors = {};
+  products.forEach(p => selectedColors[p.id] = "abete");
+
+  const grid = document.getElementById("catalogGrid");
+
+  function renderCatalog(filter = "all") {
+    grid.innerHTML = "";
+    const filtered = products.filter(p => {
+      if (filter === "all") return true;
+      if (filter === "kit") return ["maglia-pesante", "pile-termico", "calze-pesanti", "cuffia-cappello"].includes(p.id);
+      return p.category === filter;
     });
 
-    const dlg = document.getElementById("legal-dlg");
-    document.querySelectorAll("[data-legal]").forEach(b => {
-      b.addEventListener("click", () => {
-        const key = b.dataset.legal;
-        document.getElementById("dlg-title").textContent = key.toUpperCase();
-        document.getElementById("dlg-body").innerHTML = LEGAL[key].map(p => `<p>${p}</p>`).join("");
-        dlg.showModal();
-      });
+    filtered.forEach(p => {
+      const currentTone = selectedColors[p.id];
+      const card = document.createElement("article");
+      card.className = "product-card";
+      card.innerHTML = `
+        <div class="product-visual" data-tone="${currentTone}" id="vis-${p.id}">
+          <span class="tag-weight">${p.weight}</span>
+          <strong style="font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase;">
+            ${currentTone === "abete" ? "Verde Abete" : "Rame Bosco"}
+          </strong>
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">${p.title}</h3>
+          <p class="product-desc">${p.desc}</p>
+        </div>
+        <div class="product-controls">
+          <div class="color-row">
+            <span id="label-${p.id}">Tinta: <strong>${currentTone === "abete" ? "Abete" : "Rame"}</strong></span>
+            <div class="swatches">
+              <button class="swatch abete ${currentTone === "abete" ? "selected" : ""}" aria-label="Verde Abete" onclick="setColor('${p.id}', 'abete')"></button>
+              <button class="swatch rame ${currentTone === "rame" ? "selected" : ""}" aria-label="Rame" onclick="setColor('${p.id}', 'rame')"></button>
+            </div>
+          </div>
+          <div class="buy-row">
+            <span class="price">${p.price}</span>
+            <a href="${p.links[currentTone]}" id="link-${p.id}" target="_blank" rel="noopener" class="btn-buy">Acquista</a>
+          </div>
+        </div>
+      `;
+      grid.appendChild(card);
     });
-    document.getElementById("dlg-close").addEventListener("click", () => dlg.close());
-    dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  }
 
-    setFeatured(CATALOG[6]);
-    renderGrid("all");
-  </script>
+  window.setColor = function(id, tone) {
+    selectedColors[id] = tone;
+    const product = products.find(p => p.id === id);
+    const vis = document.getElementById(`vis-${id}`);
+    const label = document.getElementById(`label-${id}`);
+    const link = document.getElementById(`link-${id}`);
+
+    if (vis) {
+      vis.setAttribute("data-tone", tone);
+      vis.querySelector("strong").textContent = tone === "abete" ? "Verde Abete" : "Rame Bosco";
+    }
+    if (label) {
+      label.innerHTML = `Tinta: <strong>${tone === "abete" ? "Abete" : "Rame"}</strong>`;
+    }
+    if (link) {
+      link.href = product.links[tone];
+    }
+
+    const card = vis.closest(".product-card");
+    card.querySelectorAll(".swatch").forEach(btn => {
+      btn.classList.toggle("selected", btn.classList.contains(tone));
+    });
+  };
+
+  // Gestione Filtri
+  document.querySelectorAll(".filter-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderCatalog(btn.dataset.filter);
+    });
+  });
+
+  // Scheda In Evidenza Dinamica
+  const featuredIndices = [5, 3, 6]; // Pile, Maglia Pesante, Cuffia
+  let currentFeatured = 0;
+
+  function renderFeatured() {
+    const p = products[featuredIndices[currentFeatured]];
+    const box = document.getElementById("featuredBox");
+    box.innerHTML = `
+      <div>
+        <div class="featured-header">
+          <span class="featured-tag">In Evidenza · Lotto 01</span>
+          <button class="btn-cycle" onclick="nextFeatured()">Cambia capo →</button>
+        </div>
+        <h3 style="font-family: Georgia, serif; font-size: 1.3rem; font-weight: normal; margin-bottom: 6px;">${p.title}</h3>
+        <p style="font-size: 0.86rem; color: var(--text-muted); margin-bottom: 14px;">${p.desc}</p>
+        <span style="font-size: 0.75rem; background: #e6dac8; padding: 3px 8px; border-radius: 3px;">Grammatura: ${p.weight}</span>
+      </div>
+      <div class="buy-row" style="margin-top: 18px;">
+        <span class="price">${p.price}</span>
+        <a href="${p.links.abete}" target="_blank" rel="noopener" class="btn-buy">Acquista (Abete)</a>
+      </div>
+    `;
+  }
+
+  window.nextFeatured = function() {
+    currentFeatured = (currentFeatured + 1) % featuredIndices.length;
+    renderFeatured();
+  };
+
+  // Modali Legali
+  const legalContent = {
+    privacy: {
+      title: "Informativa Privacy (GDPR)",
+      body: "I dati raccolti in fase di checkout sono trattati esclusivamente da Atalanté per l'evasione dell'ordine, la fatturazione e le comunicazioni di spedizione, tramite infrastruttura crittografata Stripe."
+    },
+    termini: {
+      title: "Termini e Condizioni di Vendita",
+      body: "Tutti i capi del Lotto n. 01 sono realizzati in tiratura limitata. I prezzi sono espressi in Euro IVA inclusa. La spedizione avviene entro 24/48 ore lavorative dalla conferma del pagamento."
+    },
+    recesso: {
+      title: "Diritto di Recesso e Cambio Taglia",
+      body: "Hai 14 giorni dalla ricezione per richiedere il reso o il cambio taglia gratuito. I capi a contatto devono essere restituiti integri, non lavati e con sigillo di garanzia intatto."
+    }
+  };
+
+  window.openModal = function(key) {
+    document.getElementById("modalTitle").textContent = legalContent[key].title;
+    document.getElementById("modalBody").textContent = legalContent[key].body;
+    document.getElementById("legalModal").showModal();
+  };
+
+  renderCatalog();
+  renderFeatured();
+</script>
+
 </body>
 </html>
