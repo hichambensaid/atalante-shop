@@ -162,7 +162,6 @@
       overflow: hidden;
     }
 
-    /* Sfondo linee topografiche SVG */
     .topo-bg {
       position: absolute;
       inset: 0;
@@ -348,7 +347,6 @@
       color: #ebb59b;
     }
 
-    /* Mirino tecnico sottile sul fondo card */
     .card-visual::before {
       content: "";
       position: absolute;
@@ -786,16 +784,16 @@
     <div class="topo-bg"></div>
     <div class="container hero-grid">
       <div>
-        <div class="hero-kicker">Sistema Termico a Contatto · Lotto 01</div>
+        <div class="hero-kicker">Sistema Termico Integrale · Lotto 01</div>
         <h1>Ingegneria del silenzio <em>in campo &amp; quota.</em></h1>
         <p class="hero-lead">
-          Capi essenziali progettati per gestire la sudorazione durante la progressione in salita e preservare il calore corporeo nelle ore immobili di appostamento. Zero superfici riflettenti, zero fruscio.
+          11 referenze essenziali progettate per coprire il corpo dalla testa ai piedi: espulsione rapida della sudorazione in salita e protezione silenziosa nelle ore immobili di appostamento.
         </p>
       </div>
       <div class="hero-specs">
         <div class="spec-item">
           <span>Range Operativo</span>
-          <strong>-12°C / +10°C</strong>
+          <strong>-12°C / +15°C</strong>
         </div>
         <div class="spec-item">
           <span>Costruzione</span>
@@ -813,13 +811,13 @@
   <div class="container">
     <div class="controls-bar">
       <div class="filters" role="tablist">
-        <button class="filter-tab active" data-filter="all">Tutti i capi [08]</button>
-        <button class="filter-tab" data-filter="contatto">01 · Contatto [04]</button>
+        <button class="filter-tab active" data-filter="all">Tutti i capi [11]</button>
+        <button class="filter-tab" data-filter="contatto">01 · Contatto [05]</button>
         <button class="filter-tab" data-filter="isolamento">02 · Isolamento [02]</button>
-        <button class="filter-tab" data-filter="accessori">03 · Estremità [02]</button>
+        <button class="filter-tab" data-filter="accessori">03 · Estremità [04]</button>
         <button class="filter-tab" data-filter="kit">Configurazione Kit</button>
       </div>
-      <div class="catalog-count" id="resultCounter">Visualizzati: 8 modelli</div>
+      <div class="catalog-count" id="resultCounter">Visualizzati: 11 modelli</div>
     </div>
 
     <!-- Griglia Catalogo -->
@@ -831,22 +829,24 @@
     <section class="system-section">
       <div class="bundle-panel">
         <div>
-          <div class="bundle-tag">Sistema Completo · Risparmio 15%</div>
+          <div class="bundle-tag">Sistema Integrale 6 Pezzi · Risparmio 18%</div>
           <h2>Set Inverno: Appostamento &amp; Quota</h2>
           <p>
-            L'architettura completa a tre livelli calibrata per l'escursione termica alpina: espulsione rapida dell'umidità in salita, ritenzione termica silenziosa da fermo.
+            La dotazione completa testa-piedi calibrata per l'escursione termica alpina: strato base su busto e gambe, isolamento silenzioso e protezione delle estremità.
           </p>
           <div class="bundle-specs">
             <div><span>+</span>Maglia Termica Pesante 240g</div>
+            <div><span>+</span>Calzamaglia Termica 240g</div>
             <div><span>+</span>Pile Silenzioso Antifruscio 310g</div>
             <div><span>+</span>Calze Merino Pesanti 280g</div>
-            <div><span>+</span>Cuffia Quota + Scaldacollo</div>
+            <div><span>+</span>Sottoguanti Liner + Balaclava</div>
+            <div><span>+</span>Cuffia Quota Doppio Strato</div>
           </div>
         </div>
         <div class="action-row" style="border-top: 1px solid var(--border-hairline); padding-top: 20px;">
           <div>
-            <span style="font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-dim); display: block; text-transform: uppercase;">Prezzo Lotto Completo</span>
-            <span class="price" style="font-size: 1.3rem;">168,00 €</span>
+            <span style="font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-dim); display: block; text-transform: uppercase;">Prezzo Lotto Completo (6 Capi)</span>
+            <span class="price" style="font-size: 1.3rem;">218,00 €</span>
           </div>
           <a href="https://stripe.com" target="_blank" rel="noopener" class="btn-acquire" style="padding: 12px 22px;">Ordina il Set →</a>
         </div>
@@ -904,7 +904,7 @@
         <tr>
           <th>Taglia</th>
           <th>Torace (cm)</th>
-          <th>Vita (cm)</th>
+          <th>Vita / Bacino (cm)</th>
           <th>Altezza (cm)</th>
         </tr>
       </thead>
@@ -929,9 +929,12 @@
     const svgs = {
       sock: `<svg viewBox="0 0 64 64"><path d="M24 8h16v24c0 5-2 9-6 12l-9 6c-4 3-10 1-12-3s-1-9 3-12l8-6V8z"/><path d="M24 15h16M14 43c3 2 6 5 7 9"/></svg>`,
       shirt: `<svg viewBox="0 0 64 64"><path d="M22 11l-13 8 5 12 8-4v26h20V27l8 4 5-12-13-8c-3 4-7 6-10 6s-7-2-10-6z"/><path d="M22 19v34M42 19v34"/></svg>`,
+      leggings: `<svg viewBox="0 0 64 64"><path d="M21 10h22l4 44h-9l-6-26-6 26h-9l4-44z"/><path d="M21 16h22M20 48h7M37 48h7"/></svg>`,
       fleece: `<svg viewBox="0 0 64 64"><path d="M24 9h16l15 10-5 12-8-4v26H22V27l-8 4-5-12 15-10z"/><path d="M32 9v24"/><path d="M26 9v6h12V9"/></svg>`,
       beanie: `<svg viewBox="0 0 64 64"><path d="M15 39c0-12 7-21 17-21s17 9 17 21v8H15v-8z"/><path d="M15 39h34M21 39v8M28 39v8M36 39v8M43 39v8"/></svg>`,
-      neck: `<svg viewBox="0 0 64 64"><path d="M19 15c8 3 18 3 26 0l3 32c-10 4-22 4-32 0l3-32z"/><path d="M18 25c9 3 19 3 28 0M17 36c10 3 20 3 30 0"/></svg>`
+      neck: `<svg viewBox="0 0 64 64"><path d="M19 15c8 3 18 3 26 0l3 32c-10 4-22 4-32 0l3-32z"/><path d="M18 25c9 3 19 3 28 0M17 36c10 3 20 3 30 0"/></svg>`,
+      gloves: `<svg viewBox="0 0 64 64"><path d="M22 50V30l-5-4c-2-2-2-5 0-6s5-1 6 2l3 4V14c0-2 2-3 3-3s3 1 3 3v11V12c0-2 2-3 3-3s3 1 3 3v13V14c0-2 2-3 3-3s3 1 3 3v14V18c0-2 1.5-3 3-3s3 1 3 3v20c0 6-4 12-10 12H22z"/><path d="M22 44h22"/></svg>`,
+      balaclava: `<svg viewBox="0 0 64 64"><path d="M18 26c0-9 6-16 14-16s14 7 14 16v14l4 12H14l4-12V26z"/><ellipse cx="32" cy="24" rx="8" ry="4"/><path d="M17 44c10 3 20 3 30 0"/></svg>`
     };
 
     const catalog = [
@@ -964,7 +967,7 @@
       {
         id: "maglia-leggera",
         cat: "contatto",
-        layer: "01 · Strato Base",
+        layer: "01 · Strato Base Busto",
         temp: "0°C / +12°C",
         weight: "150 GSM",
         icon: "shirt",
@@ -977,13 +980,26 @@
       {
         id: "maglia-pesante",
         cat: "contatto",
-        layer: "01 · Strato Base",
+        layer: "01 · Strato Base Busto",
         temp: "-10°C / +4°C",
         weight: "240 GSM",
         icon: "shirt",
         title: "Maglia Termica Pesante",
         desc: "Interno micro-garzato per intrappolare l'aria calda durante le soste prolungate.",
         price: "62,00 €",
+        sizes: ["S", "M", "L", "XL"],
+        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
+      },
+      {
+        id: "calzamaglia-pesante",
+        cat: "contatto",
+        layer: "01 · Strato Base Gambe",
+        temp: "-12°C / +4°C",
+        weight: "240 GSM",
+        icon: "leggings",
+        title: "Calzamaglia Termica",
+        desc: "Strato base seamless senza cuciture interne per protezione termica integrale delle gambe.",
+        price: "56,00 €",
         sizes: ["S", "M", "L", "XL"],
         links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
       },
@@ -1016,7 +1032,7 @@
       {
         id: "cuffia-quota",
         cat: "accessori",
-        layer: "03 · Estremità",
+        layer: "03 · Estremità Capo",
         temp: "-10°C / +5°C",
         weight: "DOPPIO STRATO",
         icon: "beanie",
@@ -1029,13 +1045,39 @@
       {
         id: "scaldacollo",
         cat: "accessori",
-        layer: "03 · Estremità",
+        layer: "03 · Estremità Collo",
         temp: "-10°C / +5°C",
         weight: "220 GSM",
         icon: "neck",
         title: "Scaldacollo Tubolare",
         desc: "Barriera cervicale sagomata contro il vento di cresta, estendibile sul volto.",
         price: "24,00 €",
+        sizes: ["Unica"],
+        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
+      },
+      {
+        id: "sottoguanti",
+        cat: "accessori",
+        layer: "03 · Estremità Mani",
+        temp: "-8°C / +8°C",
+        weight: "180 GSM",
+        icon: "gloves",
+        title: "Sottoguanti Tecnici Liner",
+        desc: "Sensibilità tattile totale per maneggiare attrezzatura o grilletto senza scoprire le dita.",
+        price: "25,00 €",
+        sizes: ["S/M", "L/XL"],
+        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
+      },
+      {
+        id: "balaclava",
+        cat: "accessori",
+        layer: "03 · Estremità Viso",
+        temp: "-12°C / +2°C",
+        weight: "190 GSM",
+        icon: "balaclava",
+        title: "Balaclava Silenzioso",
+        desc: "Passamontagna sottile traspirante per proteggere nuca, zigomi e gola dal vento gelido.",
+        price: "29,00 €",
         sizes: ["Unica"],
         links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
       }
@@ -1051,7 +1093,7 @@
       gridEl.innerHTML = "";
       const list = catalog.filter(item => {
         if (filter === "all") return true;
-        if (filter === "kit") return ["maglia-pesante", "pile-silenzioso", "calze-pesanti", "cuffia-quota"].includes(item.id);
+        if (filter === "kit") return ["maglia-pesante", "calzamaglia-pesante", "pile-silenzioso", "calze-pesanti", "sottoguanti", "balaclava"].includes(item.id);
         return item.cat === filter;
       });
 
@@ -1126,8 +1168,8 @@
       });
     });
 
-    // Capo in evidenza
-    const spotlightIdx = [5, 3, 1];
+    // Capo in evidenza (ruota tra Pile, Calzamaglia, Sottoguanti e Balaclava)
+    const spotlightIdx = [6, 4, 9, 10];
     let curSpot = 0;
 
     function renderSpotlight() {
