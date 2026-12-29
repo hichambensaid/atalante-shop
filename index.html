@@ -6,7 +6,6 @@
   <title>ATALANTÉ — Sistemi Termici &amp; Strati Base | Lotto 01</title>
   <meta name="description" content="Sistemi di termoregolazione a contatto e isolamento silenzioso per alta quota, bosco fitto e appostamento statico.">
 
-  <!-- Google Fonts per tipografia editoriale e tecnica -->
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
@@ -31,15 +30,8 @@
       --font-mono: 'JetBrains Mono', monospace;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
 
     body {
       background-color: var(--bg-void);
@@ -47,17 +39,11 @@
       font-family: var(--font-sans);
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
-      background-image: 
-        radial-gradient(circle at 50% 0%, rgba(34, 52, 41, 0.35) 0%, transparent 60%);
+      background-image: radial-gradient(circle at 50% 0%, rgba(34, 52, 41, 0.35) 0%, transparent 60%);
     }
 
-    .container {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
 
-    /* Top Telemetry Bar */
     .telemetry-bar {
       border-bottom: 1px solid var(--border-hairline);
       background: rgba(11, 14, 12, 0.9);
@@ -69,12 +55,7 @@
       text-transform: uppercase;
     }
 
-    .telemetry-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-    }
+    .telemetry-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 
     .status-dot {
       display: inline-block;
@@ -86,55 +67,23 @@
       box-shadow: 0 0 8px var(--accent-signal);
     }
 
-    /* Header */
     header {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(11, 14, 12, 0.85);
+      background: rgba(11, 14, 12, 0.88);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-hairline);
     }
 
-    .nav-inner {
-      height: 72px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
+    .nav-inner { height: 72px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 14px;
-      text-decoration: none;
-      color: var(--text-primary);
-    }
+    .brand { display: flex; align-items: baseline; gap: 14px; text-decoration: none; color: var(--text-primary); }
+    .brand-logo { font-family: var(--font-serif); font-size: 1.85rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+    .brand-sub { font-family: var(--font-mono); font-size: 0.66rem; color: var(--text-secondary); letter-spacing: 0.12em; text-transform: uppercase; border-left: 1px solid var(--border-strong); padding-left: 14px; }
 
-    .brand-logo {
-      font-family: var(--font-serif);
-      font-size: 1.85rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-
-    .brand-sub {
-      font-family: var(--font-mono);
-      font-size: 0.66rem;
-      color: var(--text-secondary);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      border-left: 1px solid var(--border-strong);
-      padding-left: 14px;
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
+    .nav-actions { display: flex; align-items: center; gap: 12px; }
 
     .btn-ghost {
       background: transparent;
@@ -149,18 +98,30 @@
       transition: all 0.2s ease;
     }
 
-    .btn-ghost:hover {
-      border-color: var(--text-primary);
-      background: rgba(238, 242, 239, 0.06);
+    .btn-ghost:hover { border-color: var(--text-primary); background: rgba(238, 242, 239, 0.06); }
+
+    .btn-cart-trigger {
+      background: var(--bg-card);
+      border: 1px solid var(--accent-signal);
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 8px 14px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s ease;
     }
 
-    /* Hero Section */
-    .hero {
-      padding: 84px 0 72px;
-      border-bottom: 1px solid var(--border-hairline);
-      position: relative;
-      overflow: hidden;
-    }
+    .btn-cart-trigger:hover { background: var(--accent-signal); color: #fff; }
+    .cart-badge { background: var(--accent-signal); color: #fff; font-size: 0.68rem; padding: 1px 6px; border-radius: 2px; }
+    .btn-cart-trigger:hover .cart-badge { background: var(--bg-void); }
+
+    .hero { padding: 76px 0 64px; border-bottom: 1px solid var(--border-hairline); position: relative; overflow: hidden; }
 
     .topo-bg {
       position: absolute;
@@ -170,14 +131,7 @@
       background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://w3.org d='M0 120 Q 150 60 300 130 T 600 100 M0 220 Q 180 150 320 240 T 600 200 M0 320 Q 140 280 290 340 T 600 310 M0 420 Q 200 370 350 440 T 600 410 M0 520 Q 160 470 310 530 T 600 500' fill='none' stroke='%23eef2ef' stroke-width='1'/%3E%3C/svg%3E");
     }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.35fr 0.65fr;
-      gap: 48px;
-      align-items: end;
-      position: relative;
-      z-index: 2;
-    }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 48px; align-items: end; position: relative; z-index: 2; }
 
     .hero-kicker {
       font-family: var(--font-mono);
@@ -191,80 +145,19 @@
       gap: 10px;
     }
 
-    .hero-kicker::before {
-      content: "";
-      width: 28px;
-      height: 1px;
-      background: var(--accent-signal);
-    }
+    .hero-kicker::before { content: ""; width: 28px; height: 1px; background: var(--accent-signal); }
 
-    .hero h1 {
-      font-family: var(--font-serif);
-      font-size: clamp(3rem, 6.5vw, 5.2rem);
-      font-weight: 500;
-      line-height: 0.98;
-      letter-spacing: -0.01em;
-      margin-bottom: 24px;
-    }
+    .hero h1 { font-family: var(--font-serif); font-size: clamp(3rem, 6.5vw, 5.2rem); font-weight: 500; line-height: 0.98; letter-spacing: -0.01em; margin-bottom: 24px; }
+    .hero h1 em { font-style: italic; color: var(--text-secondary); }
+    .hero-lead { font-size: 1.05rem; color: var(--text-secondary); max-width: 560px; line-height: 1.65; }
 
-    .hero h1 em {
-      font-style: italic;
-      color: var(--text-secondary);
-    }
+    .hero-specs { border-left: 1px solid var(--border-strong); padding-left: 24px; display: flex; flex-direction: column; gap: 18px; }
+    .spec-item span { display: block; font-family: var(--font-mono); font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-dim); margin-bottom: 2px; }
+    .spec-item strong { font-family: var(--font-mono); font-size: 0.88rem; font-weight: 500; color: var(--text-primary); }
 
-    .hero-lead {
-      font-size: 1.05rem;
-      color: var(--text-secondary);
-      max-width: 560px;
-      line-height: 1.65;
-    }
-
-    .hero-specs {
-      border-left: 1px solid var(--border-strong);
-      padding-left: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-    .spec-item span {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 0.66rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--text-dim);
-      margin-bottom: 2px;
-    }
-
-    .spec-item strong {
-      font-family: var(--font-mono);
-      font-size: 0.88rem;
-      font-weight: 500;
-      color: var(--text-primary);
-    }
-
-    /* Filter Bar */
-    .controls-bar {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--border-hairline);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .filters {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-
-    .filters::-webkit-scrollbar {
-      display: none;
-    }
+    .controls-bar { padding: 28px 0; border-bottom: 1px solid var(--border-hairline); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .filters { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+    .filters::-webkit-scrollbar { display: none; }
 
     .filter-tab {
       background: transparent;
@@ -280,36 +173,12 @@
       white-space: nowrap;
     }
 
-    .filter-tab:hover {
-      border-color: var(--border-strong);
-      color: var(--text-primary);
-    }
+    .filter-tab:hover { border-color: var(--border-strong); color: var(--text-primary); }
+    .filter-tab.active { background: var(--text-primary); color: var(--bg-void); border-color: var(--text-primary); font-weight: 600; }
+    .catalog-count { font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em; }
 
-    .filter-tab.active {
-      background: var(--text-primary);
-      color: var(--bg-void);
-      border-color: var(--text-primary);
-      font-weight: 600;
-    }
-
-    .catalog-count {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--text-dim);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-    }
-
-    /* Catalog Grid */
-    .catalog-section {
-      padding: 40px 0 64px;
-    }
-
-    .catalog-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-    }
+    .catalog-section { padding: 40px 0 64px; }
+    .catalog-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 
     .card {
       background: var(--bg-card);
@@ -320,14 +189,10 @@
       transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
     }
 
-    .card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-strong);
-      background: var(--bg-card-hover);
-    }
+    .card:hover { transform: translateY(-3px); border-color: var(--border-strong); background: var(--bg-card-hover); }
 
     .card-visual {
-      height: 210px;
+      height: 200px;
       position: relative;
       display: flex;
       align-items: center;
@@ -337,434 +202,149 @@
       transition: background 0.35s ease;
     }
 
-    .card-visual[data-tone="muschio"] {
-      background: radial-gradient(circle at 50% 45%, rgba(44, 68, 53, 0.55) 0%, rgba(18, 23, 20, 0.95) 85%);
-      color: #c5d4ca;
-    }
+    .card-visual[data-tone="muschio"] { background: radial-gradient(circle at 50% 45%, rgba(44, 68, 53, 0.55) 0%, rgba(18, 23, 20, 0.95) 85%); color: #c5d4ca; }
+    .card-visual[data-tone="rame"] { background: radial-gradient(circle at 50% 45%, rgba(168, 76, 34, 0.45) 0%, rgba(18, 23, 20, 0.95) 85%); color: #ebb59b; }
+    .card-visual::before { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(238, 242, 239, 0.06); pointer-events: none; }
+    .card-visual svg { width: 74px; height: 74px; stroke: currentColor; fill: none; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; z-index: 2; transition: transform 0.3s ease; }
+    .card:hover .card-visual svg { transform: scale(1.05); }
 
-    .card-visual[data-tone="rame"] {
-      background: radial-gradient(circle at 50% 45%, rgba(168, 76, 34, 0.45) 0%, rgba(18, 23, 20, 0.95) 85%);
-      color: #ebb59b;
-    }
+    .badge-top-left { position: absolute; top: 12px; left: 12px; font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.06em; padding: 3px 7px; background: rgba(11, 14, 12, 0.75); border: 1px solid var(--border-hairline); color: var(--text-secondary); z-index: 3; }
+    .badge-top-right { position: absolute; top: 12px; right: 12px; font-family: var(--font-mono); font-size: 0.64rem; color: var(--text-dim); z-index: 3; }
 
-    .card-visual::before {
-      content: "";
-      position: absolute;
-      inset: 12px;
-      border: 1px solid rgba(238, 242, 239, 0.06);
-      pointer-events: none;
-    }
+    .card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .card-layer { font-family: var(--font-mono); font-size: 0.64rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-signal); margin-bottom: 6px; }
+    .card-title { font-family: var(--font-serif); font-size: 1.38rem; font-weight: 500; line-height: 1.15; margin-bottom: 8px; color: var(--text-primary); }
+    .card-desc { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 18px; }
+    .card-footer { margin-top: auto; }
 
-    .card-visual svg {
-      width: 78px;
-      height: 78px;
-      stroke: currentColor;
-      fill: none;
-      stroke-width: 1.25;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-      z-index: 2;
-      transition: transform 0.3s ease;
-    }
-
-    .card:hover .card-visual svg {
-      transform: scale(1.05);
-    }
-
-    .badge-top-left {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      font-family: var(--font-mono);
-      font-size: 0.64rem;
-      letter-spacing: 0.06em;
-      padding: 3px 7px;
-      background: rgba(11, 14, 12, 0.75);
-      border: 1px solid var(--border-hairline);
-      color: var(--text-secondary);
-      z-index: 3;
-    }
-
-    .badge-top-right {
-      position: absolute;
-      top: 12px;
-      right: 12px;
-      font-family: var(--font-mono);
-      font-size: 0.64rem;
-      color: var(--text-dim);
-      z-index: 3;
-    }
-
-    .card-body {
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-
-    .card-layer {
-      font-family: var(--font-mono);
-      font-size: 0.64rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--accent-signal);
-      margin-bottom: 6px;
-    }
-
-    .card-title {
-      font-family: var(--font-serif);
-      font-size: 1.38rem;
-      font-weight: 500;
-      line-height: 1.15;
-      margin-bottom: 8px;
-      color: var(--text-primary);
-    }
-
-    .card-desc {
-      font-size: 0.82rem;
-      color: var(--text-secondary);
-      line-height: 1.5;
-      margin-bottom: 18px;
-    }
-
-    .card-footer {
-      margin-top: auto;
-    }
-
-    .selectors {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 14px;
-      margin-bottom: 14px;
-      border-bottom: 1px solid var(--border-hairline);
-    }
-
-    .color-group {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .swatch {
-      width: 16px;
-      height: 16px;
-      border-radius: 50%;
-      border: 1px solid rgba(255,255,255,0.2);
-      cursor: pointer;
-      position: relative;
-      padding: 0;
-    }
-
+    .selectors { display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border-hairline); }
+    .color-group { display: flex; align-items: center; gap: 8px; }
+    .swatch { width: 16px; height: 16px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.2); cursor: pointer; padding: 0; }
     .swatch.muschio { background-color: var(--swatch-moss); }
     .swatch.rame { background-color: var(--swatch-copper); }
+    .swatch.active { outline: 1.5px solid var(--text-primary); outline-offset: 3px; }
+    .tone-name { font-family: var(--font-mono); font-size: 0.68rem; text-transform: uppercase; color: var(--text-secondary); }
+    .size-dropdown { background: var(--bg-void); border: 1px solid var(--border-strong); color: var(--text-primary); font-family: var(--font-mono); font-size: 0.7rem; padding: 4px 8px; cursor: pointer; }
+    .size-fixed { font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-dim); text-transform: uppercase; }
 
-    .swatch.active {
-      outline: 1.5px solid var(--text-primary);
-      outline-offset: 3px;
-    }
-
-    .tone-name {
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      text-transform: uppercase;
-      color: var(--text-secondary);
-    }
-
-    .size-dropdown {
-      background: var(--bg-void);
-      border: 1px solid var(--border-strong);
-      color: var(--text-primary);
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      padding: 4px 8px;
-      cursor: pointer;
-    }
-
-    .size-fixed {
-      font-family: var(--font-mono);
-      font-size: 0.68rem;
-      color: var(--text-dim);
-      text-transform: uppercase;
-    }
-
-    .action-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .price {
-      font-family: var(--font-mono);
-      font-size: 0.98rem;
-      font-weight: 600;
-      color: var(--text-primary);
-    }
+    .action-row { display: flex; justify-content: space-between; align-items: center; }
+    .price { font-family: var(--font-mono); font-size: 0.98rem; font-weight: 600; color: var(--text-primary); }
 
     .btn-acquire {
       background: var(--accent-signal);
       color: #fff;
-      text-decoration: none;
+      border: none;
       font-family: var(--font-mono);
       font-size: 0.72rem;
       font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       padding: 9px 14px;
-      transition: background 0.2s ease;
-    }
-
-    .btn-acquire:hover {
-      background: var(--accent-signal-hover);
-    }
-
-    /* Field System / Bundle + Featured Split */
-    .system-section {
-      padding: 0 0 72px;
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 24px;
-    }
-
-    .bundle-panel {
-      background: linear-gradient(135deg, #17221c 0%, #101512 100%);
-      border: 1px solid var(--border-strong);
-      padding: 36px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-    }
-
-    .bundle-tag {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      color: var(--accent-signal);
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 10px;
-    }
-
-    .bundle-panel h2 {
-      font-family: var(--font-serif);
-      font-size: 2.2rem;
-      font-weight: 500;
-      line-height: 1.1;
-      margin-bottom: 14px;
-    }
-
-    .bundle-panel p {
-      color: var(--text-secondary);
-      font-size: 0.9rem;
-      max-width: 500px;
-      margin-bottom: 24px;
-    }
-
-    .bundle-specs {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-      margin-bottom: 28px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border-hairline);
-    }
-
-    .bundle-specs div {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--text-primary);
-    }
-
-    .bundle-specs div span {
-      color: var(--accent-signal);
-      margin-right: 6px;
-    }
-
-    .featured-panel {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
-      padding: 32px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    /* Manifesto Bar */
-    .manifesto-box {
-      border-top: 1px solid var(--border-hairline);
-      border-bottom: 1px solid var(--border-hairline);
-      padding: 56px 0;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 48px;
-    }
-
-    .manifesto-box h3 {
-      font-family: var(--font-serif);
-      font-size: 1.9rem;
-      font-weight: 500;
-      margin-bottom: 12px;
-    }
-
-    .manifesto-box p {
-      color: var(--text-secondary);
-      font-size: 0.9rem;
-      line-height: 1.7;
-    }
-
-    .care-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-      align-content: center;
-    }
-
-    .care-cell {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
-      padding: 16px;
-    }
-
-    .care-cell strong {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--accent-signal);
-      margin-bottom: 6px;
-    }
-
-    .care-cell span {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      line-height: 1.4;
-      display: block;
-    }
-
-    /* Footer */
-    footer {
-      padding: 36px 0 48px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 20px;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--text-dim);
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 20px;
-    }
-
-    .footer-links button {
-      background: none;
-      border: none;
-      color: var(--text-secondary);
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
       cursor: pointer;
+      transition: background 0.2s ease, transform 0.1s ease;
     }
 
-    .footer-links button:hover {
-      color: var(--text-primary);
-    }
+    .btn-acquire:hover { background: var(--accent-signal-hover); }
+    .btn-acquire:active { transform: scale(0.97); }
 
-    /* Modals */
-    dialog {
-      background: var(--bg-surface);
-      color: var(--text-primary);
-      border: 1px solid var(--border-strong);
-      max-width: 640px;
-      width: 92%;
-      margin: auto;
-      padding: 32px;
-    }
+    .system-section { padding: 0 0 72px; display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 24px; }
+    .bundle-panel { background: linear-gradient(135deg, #17221c 0%, #101512 100%); border: 1px solid var(--border-strong); padding: 36px; display: flex; flex-direction: column; justify-content: space-between; }
+    .bundle-tag { font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent-signal); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
+    .bundle-panel h2 { font-family: var(--font-serif); font-size: 2.2rem; font-weight: 500; line-height: 1.1; margin-bottom: 14px; }
+    .bundle-panel p { color: var(--text-secondary); font-size: 0.9rem; max-width: 500px; margin-bottom: 24px; }
+    .bundle-specs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 28px; padding-top: 18px; border-top: 1px solid var(--border-hairline); }
+    .bundle-specs div { font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-primary); }
+    .bundle-specs div span { color: var(--accent-signal); margin-right: 6px; }
+    .featured-panel { background: var(--bg-surface); border: 1px solid var(--border-hairline); padding: 32px; display: flex; flex-direction: column; justify-content: space-between; }
 
-    dialog::backdrop {
-      background: rgba(5, 7, 6, 0.82);
-      backdrop-filter: blur(4px);
-    }
+    .manifesto-box { border-top: 1px solid var(--border-hairline); border-bottom: 1px solid var(--border-hairline); padding: 56px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+    .manifesto-box h3 { font-family: var(--font-serif); font-size: 1.9rem; font-weight: 500; margin-bottom: 12px; }
+    .manifesto-box p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; }
+    .care-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-content: center; }
+    .care-cell { background: var(--bg-surface); border: 1px solid var(--border-hairline); padding: 16px; }
+    .care-cell strong { display: block; font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-signal); margin-bottom: 6px; }
+    .care-cell span { font-size: 0.78rem; color: var(--text-secondary); line-height: 1.4; display: block; }
 
-    dialog h3 {
-      font-family: var(--font-serif);
-      font-size: 1.8rem;
-      font-weight: 500;
-      margin-bottom: 12px;
-    }
+    footer { padding: 36px 0 48px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim); }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links button { background: none; border: none; color: var(--text-secondary); font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; cursor: pointer; }
+    .footer-links button:hover { color: var(--text-primary); }
 
-    dialog p {
-      font-size: 0.88rem;
-      color: var(--text-secondary);
-      margin-bottom: 18px;
-    }
+    /* CARRELLO LATERALE */
+    .cart-backdrop { position: fixed; inset: 0; background: rgba(5, 7, 6, 0.78); backdrop-filter: blur(4px); z-index: 90; opacity: 0; pointer-events: none; transition: opacity 0.25s ease; }
+    .cart-backdrop.open { opacity: 1; pointer-events: auto; }
 
-    table {
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
       width: 100%;
-      border-collapse: collapse;
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      margin-bottom: 20px;
+      max-width: 440px;
+      background: var(--bg-surface);
+      border-left: 1px solid var(--border-strong);
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    th, td {
-      border: 1px solid var(--border-hairline);
-      padding: 10px;
-      text-align: left;
-    }
+    .cart-drawer.open { transform: translateX(0); }
+    .cart-header { padding: 20px 24px; border-bottom: 1px solid var(--border-hairline); display: flex; justify-content: space-between; align-items: center; }
+    .cart-header h3 { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 500; }
+    .shipping-meter { padding: 12px 24px; background: var(--bg-card); border-bottom: 1px solid var(--border-hairline); font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-secondary); }
+    .meter-bar { height: 3px; background: rgba(238, 242, 239, 0.1); margin-top: 8px; overflow: hidden; }
+    .meter-fill { height: 100%; background: var(--accent-signal); width: 0%; transition: width 0.3s ease; }
+    .cart-items { flex: 1; overflow-y: auto; padding: 20px 24px; display: flex; flex-direction: column; gap: 14px; }
+    .cart-empty { text-align: center; padding: 48px 16px; color: var(--text-dim); font-family: var(--font-mono); font-size: 0.78rem; }
+    .cart-item { background: var(--bg-card); border: 1px solid var(--border-hairline); padding: 14px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .cart-item-info h4 { font-family: var(--font-serif); font-size: 1.12rem; font-weight: 500; margin-bottom: 2px; }
+    .cart-item-meta { font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-secondary); text-transform: uppercase; }
+    .cart-item-controls { display: flex; align-items: center; gap: 8px; }
+    .qty-btn { width: 24px; height: 24px; background: var(--bg-void); border: 1px solid var(--border-strong); color: var(--text-primary); font-family: var(--font-mono); cursor: pointer; }
+    .cart-footer { padding: 20px 24px; border-top: 1px solid var(--border-strong); background: var(--bg-void); }
+    .summary-line { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-secondary); margin-bottom: 6px; }
+    .summary-total { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 1.05rem; font-weight: 600; color: var(--text-primary); padding-top: 10px; margin-top: 10px; border-top: 1px solid var(--border-hairline); margin-bottom: 14px; }
+    .checkout-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+    .checkout-inputs input { background: var(--bg-card); border: 1px solid var(--border-strong); color: var(--text-primary); font-family: var(--font-sans); font-size: 0.78rem; padding: 8px 10px; width: 100%; }
+    .checkout-inputs input.full { grid-column: span 2; }
+    .checkout-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .btn-order-wa { background: var(--accent-signal); color: #fff; border: none; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; padding: 12px 10px; cursor: pointer; }
+    .btn-order-email { background: transparent; color: var(--text-primary); border: 1px solid var(--border-strong); font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 12px 10px; cursor: pointer; }
 
-    th {
-      background: var(--bg-card);
-      color: var(--accent-signal);
-    }
+    .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--text-primary); color: var(--bg-void); font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600; padding: 10px 18px; z-index: 120; opacity: 0; pointer-events: none; transition: all 0.25s ease; }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    /* Responsive */
+    dialog { background: var(--bg-surface); color: var(--text-primary); border: 1px solid var(--border-strong); max-width: 640px; width: 92%; margin: auto; padding: 32px; }
+    dialog::backdrop { background: rgba(5, 7, 6, 0.82); backdrop-filter: blur(4px); }
+    dialog h3 { font-family: var(--font-serif); font-size: 1.8rem; font-weight: 500; margin-bottom: 12px; }
+    dialog p { font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 18px; }
+    table { width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 0.75rem; margin-bottom: 20px; }
+    th, td { border: 1px solid var(--border-hairline); padding: 10px; text-align: left; }
+    th { background: var(--bg-card); color: var(--accent-signal); }
+
     @media (max-width: 1024px) {
-      .catalog-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .hero-grid, .system-section, .manifesto-box {
-        grid-template-columns: 1fr;
-        gap: 32px;
-      }
-      .hero-specs {
-        border-left: none;
-        border-top: 1px solid var(--border-strong);
-        padding-left: 0;
-        padding-top: 20px;
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 28px;
-      }
+      .catalog-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-grid, .system-section, .manifesto-box { grid-template-columns: 1fr; gap: 32px; }
+      .hero-specs { border-left: none; border-top: 1px solid var(--border-strong); padding-left: 0; padding-top: 20px; flex-direction: row; flex-wrap: wrap; gap: 28px; }
     }
 
     @media (max-width: 560px) {
-      .catalog-grid {
-        grid-template-columns: 1fr;
-      }
-      .bundle-specs, .care-grid {
-        grid-template-columns: 1fr;
-      }
-      .brand-sub, .telemetry-hide-mobile {
-        display: none;
-      }
-      .hero {
-        padding: 52px 0 48px;
-      }
+      .catalog-grid { grid-template-columns: 1fr; }
+      .bundle-specs, .care-grid { grid-template-columns: 1fr; }
+      .brand-sub, .telemetry-hide-mobile, .hide-xs { display: none; }
+      .hero { padding: 52px 0 48px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Barra telemetria superiore -->
   <div class="telemetry-bar">
     <div class="container telemetry-inner">
       <div><span class="status-dot"></span>Lotto n. 01 · Tiratura Numerata</div>
       <div class="telemetry-hide-mobile">45°32'N 10°13'E · Alpi &amp; Prealpi</div>
-      <div>Spedizione 24/48h · Reso 14gg</div>
+      <div>Spedizione Gratuita da 75 € · Reso 14gg</div>
     </div>
   </div>
 
@@ -775,7 +355,10 @@
         <span class="brand-sub">Custodi dell'equilibrio naturale</span>
       </a>
       <div class="nav-actions">
-        <button class="btn-ghost" onclick="openGuide()">Tabella Taglie &amp; Strati</button>
+        <button class="btn-ghost hide-xs" onclick="openGuide()">Tabella Taglie</button>
+        <button class="btn-cart-trigger" onclick="toggleCart(true)">
+          Equipaggiamento <span class="cart-badge" id="cartCount">0</span>
+        </button>
       </div>
     </div>
   </header>
@@ -807,7 +390,6 @@
     </div>
   </section>
 
-  <!-- Barra Filtri -->
   <div class="container">
     <div class="controls-bar">
       <div class="filters" role="tablist">
@@ -820,12 +402,10 @@
       <div class="catalog-count" id="resultCounter">Visualizzati: 11 modelli</div>
     </div>
 
-    <!-- Griglia Catalogo -->
     <main class="catalog-section">
       <div class="catalog-grid" id="catalogGrid"></div>
     </main>
 
-    <!-- Blocco Sistema Inverno + Capo in Evidenza -->
     <section class="system-section">
       <div class="bundle-panel">
         <div>
@@ -848,16 +428,13 @@
             <span style="font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-dim); display: block; text-transform: uppercase;">Prezzo Lotto Completo (6 Capi)</span>
             <span class="price" style="font-size: 1.3rem;">218,00 €</span>
           </div>
-          <a href="https://stripe.com" target="_blank" rel="noopener" class="btn-acquire" style="padding: 12px 22px;">Ordina il Set →</a>
+          <button class="btn-acquire" style="padding: 12px 22px;" onclick="addBundleToCart()">+ Aggiungi Set al Carrello</button>
         </div>
       </div>
 
-      <div class="featured-panel" id="featuredPanel">
-        <!-- Dinamico via JS -->
-      </div>
+      <div class="featured-panel" id="featuredPanel"></div>
     </section>
 
-    <!-- Manifesto e Manutenzione -->
     <section class="manifesto-box">
       <div>
         <div class="hero-kicker" style="margin-bottom: 10px;">Filosofia Produttiva</div>
@@ -884,7 +461,7 @@
 
     <footer>
       <div>
-        ATALANTÉ · P.IVA 01234567890 · PEC: ATALANTE@PEC.IT
+        ATALANTÉ · TEL/WA: +39 334 729 6969 · P.IVA 01234567890
       </div>
       <div class="footer-links">
         <button onclick="openGuide()">Guida Taglie</button>
@@ -895,7 +472,50 @@
     </footer>
   </div>
 
-  <!-- Modale Guida Taglie -->
+  <!-- CARRELLO LATERALE -->
+  <div class="cart-backdrop" id="cartBackdrop" onclick="toggleCart(false)"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrello">
+    <div class="cart-header">
+      <h3>Lista Equipaggiamento</h3>
+      <button class="btn-ghost" style="padding: 5px 10px;" onclick="toggleCart(false)">Chiudi ✕</button>
+    </div>
+
+    <div class="shipping-meter">
+      <div id="shippingMsg">Aggiungi 75,00 € per la spedizione gratuita</div>
+      <div class="meter-bar"><div class="meter-fill" id="meterFill"></div></div>
+    </div>
+
+    <div class="cart-items" id="cartItemsContainer"></div>
+
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="summary-line">
+        <span>Subtotale capi</span>
+        <span id="subtotalVal">0,00 €</span>
+      </div>
+      <div class="summary-line">
+        <span>Spedizione tracciata (24/48h)</span>
+        <span id="shippingVal">6,00 €</span>
+      </div>
+      <div class="summary-total">
+        <span>Totale Ordine</span>
+        <span id="totalVal">0,00 €</span>
+      </div>
+
+      <div class="checkout-inputs">
+        <input type="text" id="custName" placeholder="Nome e Cognome *" required>
+        <input type="text" id="custCity" placeholder="Città e CAP *" required>
+        <input type="text" id="custNotes" class="full" placeholder="Note (es. taglie specifiche per Set Inverno)">
+      </div>
+
+      <div class="checkout-actions">
+        <button class="btn-order-wa" onclick="submitOrder('whatsapp')">Ordina su WhatsApp →</button>
+        <button class="btn-order-email" onclick="submitOrder('email')">Invia via Email</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toastMsg">Capo aggiunto all'equipaggiamento</div>
+
   <dialog id="guideModal">
     <h3>Tabella Taglie &amp; Stratificazione</h3>
     <p>Vestibilità tecnica aderente progettata per lavorare a diretto contatto con la pelle senza creare pieghe sotto gli spallacci o gli strati esterni.</p>
@@ -918,7 +538,6 @@
     <button class="btn-ghost" onclick="document.getElementById('guideModal').close()">Chiudi Scheda</button>
   </dialog>
 
-  <!-- Modale Legale -->
   <dialog id="legalModal">
     <h3 id="legalTitle"></h3>
     <p id="legalText"></p>
@@ -926,232 +545,257 @@
   </dialog>
 
   <script>
+    const BRAND_WHATSAPP = "393347296969";
+    const BRAND_EMAIL = "ordini@atalanteoutdoor.it";
+    const FREE_SHIPPING_THRESHOLD = 75;
+    const SHIPPING_COST = 6;
+
     const svgs = {
-      sock: `<svg viewBox="0 0 64 64"><path d="M24 8h16v24c0 5-2 9-6 12l-9 6c-4 3-10 1-12-3s-1-9 3-12l8-6V8z"/><path d="M24 15h16M14 43c3 2 6 5 7 9"/></svg>`,
-      shirt: `<svg viewBox="0 0 64 64"><path d="M22 11l-13 8 5 12 8-4v26h20V27l8 4 5-12-13-8c-3 4-7 6-10 6s-7-2-10-6z"/><path d="M22 19v34M42 19v34"/></svg>`,
-      leggings: `<svg viewBox="0 0 64 64"><path d="M21 10h22l4 44h-9l-6-26-6 26h-9l4-44z"/><path d="M21 16h22M20 48h7M37 48h7"/></svg>`,
-      fleece: `<svg viewBox="0 0 64 64"><path d="M24 9h16l15 10-5 12-8-4v26H22V27l-8 4-5-12 15-10z"/><path d="M32 9v24"/><path d="M26 9v6h12V9"/></svg>`,
-      beanie: `<svg viewBox="0 0 64 64"><path d="M15 39c0-12 7-21 17-21s17 9 17 21v8H15v-8z"/><path d="M15 39h34M21 39v8M28 39v8M36 39v8M43 39v8"/></svg>`,
-      neck: `<svg viewBox="0 0 64 64"><path d="M19 15c8 3 18 3 26 0l3 32c-10 4-22 4-32 0l3-32z"/><path d="M18 25c9 3 19 3 28 0M17 36c10 3 20 3 30 0"/></svg>`,
-      gloves: `<svg viewBox="0 0 64 64"><path d="M22 50V30l-5-4c-2-2-2-5 0-6s5-1 6 2l3 4V14c0-2 2-3 3-3s3 1 3 3v11V12c0-2 2-3 3-3s3 1 3 3v13V14c0-2 2-3 3-3s3 1 3 3v14V18c0-2 1.5-3 3-3s3 1 3 3v20c0 6-4 12-10 12H22z"/><path d="M22 44h22"/></svg>`,
-      balaclava: `<svg viewBox="0 0 64 64"><path d="M18 26c0-9 6-16 14-16s14 7 14 16v14l4 12H14l4-12V26z"/><ellipse cx="32" cy="24" rx="8" ry="4"/><path d="M17 44c10 3 20 3 30 0"/></svg>`
+      sock: '<svg viewBox="0 0 64 64"><path d="M24 8h16v24c0 5-2 9-6 12l-9 6c-4 3-10 1-12-3s-1-9 3-12l8-6V8z"/><path d="M24 15h16M14 43c3 2 6 5 7 9"/></svg>',
+      shirt: '<svg viewBox="0 0 64 64"><path d="M22 11l-13 8 5 12 8-4v26h20V27l8 4 5-12-13-8c-3 4-7 6-10 6s-7-2-10-6z"/><path d="M22 19v34M42 19v34"/></svg>',
+      leggings: '<svg viewBox="0 0 64 64"><path d="M21 10h22l4 44h-9l-6-26-6 26h-9l4-44z"/><path d="M21 16h22M20 48h7M37 48h7"/></svg>',
+      fleece: '<svg viewBox="0 0 64 64"><path d="M24 9h16l15 10-5 12-8-4v26H22V27l-8 4-5-12 15-10z"/><path d="M32 9v24"/><path d="M26 9v6h12V9"/></svg>',
+      beanie: '<svg viewBox="0 0 64 64"><path d="M15 39c0-12 7-21 17-21s17 9 17 21v8H15v-8z"/><path d="M15 39h34M21 39v8M28 39v8M36 39v8M43 39v8"/></svg>',
+      neck: '<svg viewBox="0 0 64 64"><path d="M19 15c8 3 18 3 26 0l3 32c-10 4-22 4-32 0l3-32z"/><path d="M18 25c9 3 19 3 28 0M17 36c10 3 20 3 30 0"/></svg>',
+      gloves: '<svg viewBox="0 0 64 64"><path d="M22 50V30l-5-4c-2-2-2-5 0-6s5-1 6 2l3 4V14c0-2 2-3 3-3s3 1 3 3v11V12c0-2 2-3 3-3s3 1 3 3v13V14c0-2 2-3 3-3s3 1 3 3v14V18c0-2 1.5-3 3-3s3 1 3 3v20c0 6-4 12-10 12H22z"/><path d="M22 44h22"/></svg>',
+      balaclava: '<svg viewBox="0 0 64 64"><path d="M18 26c0-9 6-16 14-16s14 7 14 16v14l4 12H14l4-12V26z"/><ellipse cx="32" cy="24" rx="8" ry="4"/><path d="M17 44c10 3 20 3 30 0"/></svg>'
     };
 
     const catalog = [
-      {
-        id: "calze-leggere",
-        cat: "contatto",
-        layer: "01 · Contatto Piede",
-        temp: "+2°C / +15°C",
-        weight: "160 GSM",
-        icon: "sock",
-        title: "Calze Termiche Leggere",
-        desc: "Filato idrofobo ad asciugatura rapida con compressione calibrata per marce lunghe.",
-        price: "22,00 €",
-        sizes: ["39-42", "43-46"],
-        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
-      },
-      {
-        id: "calze-pesanti",
-        cat: "contatto",
-        layer: "01 · Contatto Piede",
-        temp: "-12°C / +2°C",
-        weight: "280 GSM",
-        icon: "sock",
-        title: "Calze Termiche Pesanti",
-        desc: "Spugna merino ad alta densità su tallone e pianta per appostamento statico sotto zero.",
-        price: "28,00 €",
-        sizes: ["39-42", "43-46"],
-        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
-      },
-      {
-        id: "maglia-leggera",
-        cat: "contatto",
-        layer: "01 · Strato Base Busto",
-        temp: "0°C / +12°C",
-        weight: "150 GSM",
-        icon: "shirt",
-        title: "Maglia Termica Leggera",
-        desc: "Costruzione seamless con cuciture piatte antisfregamento sotto gli spallacci.",
-        price: "48,00 €",
-        sizes: ["S", "M", "L", "XL"],
-        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
-      },
-      {
-        id: "maglia-pesante",
-        cat: "contatto",
-        layer: "01 · Strato Base Busto",
-        temp: "-10°C / +4°C",
-        weight: "240 GSM",
-        icon: "shirt",
-        title: "Maglia Termica Pesante",
-        desc: "Interno micro-garzato per intrappolare l'aria calda durante le soste prolungate.",
-        price: "62,00 €",
-        sizes: ["S", "M", "L", "XL"],
-        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
-      },
-      {
-        id: "calzamaglia-pesante",
-        cat: "contatto",
-        layer: "01 · Strato Base Gambe",
-        temp: "-12°C / +4°C",
-        weight: "240 GSM",
-        icon: "leggings",
-        title: "Calzamaglia Termica",
-        desc: "Strato base seamless senza cuciture interne per protezione termica integrale delle gambe.",
-        price: "56,00 €",
-        sizes: ["S", "M", "L", "XL"],
-        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
-      },
-      {
-        id: "micropile",
-        cat: "isolamento",
-        layer: "02 · Termoregolazione",
-        temp: "-5°C / +8°C",
-        weight: "190 GSM",
-        icon: "fleece",
-        title: "Micropile Tecnico",
-        desc: "Strato intermedio comprimibile con mezza zip per scaricare il calore in salita.",
-        price: "68,00 €",
-        sizes: ["S", "M", "L", "XL"],
-        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
-      },
-      {
-        id: "pile-silenzioso",
-        cat: "isolamento",
-        layer: "02 · Isolamento Scudo",
-        temp: "-12°C / +2°C",
-        weight: "310 GSM",
-        icon: "fleece",
-        title: "Pile Termico Silenzioso",
-        desc: "Superficie esterna opaca antifruscio ad altissima tenuta termica per bosco fitto.",
-        price: "84,00 €",
-        sizes: ["S", "M", "L", "XL"],
-        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
-      },
-      {
-        id: "cuffia-quota",
-        cat: "accessori",
-        layer: "03 · Estremità Capo",
-        temp: "-10°C / +5°C",
-        weight: "DOPPIO STRATO",
-        icon: "beanie",
-        title: "Cuffia & Cappello Quota",
-        desc: "Profilo anatomico ribassato, compatibile con cappucci e cuffie protettive.",
-        price: "26,00 €",
-        sizes: ["Unica"],
-        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
-      },
-      {
-        id: "scaldacollo",
-        cat: "accessori",
-        layer: "03 · Estremità Collo",
-        temp: "-10°C / +5°C",
-        weight: "220 GSM",
-        icon: "neck",
-        title: "Scaldacollo Tubolare",
-        desc: "Barriera cervicale sagomata contro il vento di cresta, estendibile sul volto.",
-        price: "24,00 €",
-        sizes: ["Unica"],
-        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
-      },
-      {
-        id: "sottoguanti",
-        cat: "accessori",
-        layer: "03 · Estremità Mani",
-        temp: "-8°C / +8°C",
-        weight: "180 GSM",
-        icon: "gloves",
-        title: "Sottoguanti Tecnici Liner",
-        desc: "Sensibilità tattile totale per maneggiare attrezzatura o grilletto senza scoprire le dita.",
-        price: "25,00 €",
-        sizes: ["S/M", "L/XL"],
-        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
-      },
-      {
-        id: "balaclava",
-        cat: "accessori",
-        layer: "03 · Estremità Viso",
-        temp: "-12°C / +2°C",
-        weight: "190 GSM",
-        icon: "balaclava",
-        title: "Balaclava Silenzioso",
-        desc: "Passamontagna sottile traspirante per proteggere nuca, zigomi e gola dal vento gelido.",
-        price: "29,00 €",
-        sizes: ["Unica"],
-        links: { muschio: "https://stripe.com", rame: "https://stripe.com" }
-      }
+      { id: "calze-leggere", cat: "contatto", layer: "01 · Contatto Piede", temp: "+2°C / +15°C", weight: "160 GSM", icon: "sock", title: "Calze Termiche Leggere", desc: "Filato idrofobo ad asciugatura rapida con compressione calibrata per marce lunghe.", price: 22, sizes: ["39-42", "43-46"] },
+      { id: "calze-pesanti", cat: "contatto", layer: "01 · Contatto Piede", temp: "-12°C / +2°C", weight: "280 GSM", icon: "sock", title: "Calze Termiche Pesanti", desc: "Spugna merino ad alta densità su tallone e pianta per appostamento statico sotto zero.", price: 28, sizes: ["39-42", "43-46"] },
+      { id: "maglia-leggera", cat: "contatto", layer: "01 · Strato Base Busto", temp: "0°C / +12°C", weight: "150 GSM", icon: "shirt", title: "Maglia Termica Leggera", desc: "Costruzione seamless con cuciture piatte antisfregamento sotto gli spallacci.", price: 48, sizes: ["S", "M", "L", "XL"] },
+      { id: "maglia-pesante", cat: "contatto", layer: "01 · Strato Base Busto", temp: "-10°C / +4°C", weight: "240 GSM", icon: "shirt", title: "Maglia Termica Pesante", desc: "Interno micro-garzato per intrappolare l'aria calda durante le soste prolungate.", price: 62, sizes: ["S", "M", "L", "XL"] },
+      { id: "calzamaglia-pesante", cat: "contatto", layer: "01 · Strato Base Gambe", temp: "-12°C / +4°C", weight: "240 GSM", icon: "leggings", title: "Calzamaglia Termica", desc: "Strato base seamless senza cuciture interne per protezione termica integrale delle gambe.", price: 56, sizes: ["S", "M", "L", "XL"] },
+      { id: "micropile", cat: "isolamento", layer: "02 · Termoregolazione", temp: "-5°C / +8°C", weight: "190 GSM", icon: "fleece", title: "Micropile Tecnico", desc: "Strato intermedio comprimibile con mezza zip per scaricare il calore in salita.", price: 68, sizes: ["S", "M", "L", "XL"] },
+      { id: "pile-silenzioso", cat: "isolamento", layer: "02 · Isolamento Scudo", temp: "-12°C / +2°C", weight: "310 GSM", icon: "fleece", title: "Pile Termico Silenzioso", desc: "Superficie esterna opaca antifruscio ad altissima tenuta termica per bosco fitto.", price: 84, sizes: ["S", "M", "L", "XL"] },
+      { id: "cuffia-quota", cat: "accessori", layer: "03 · Estremità Capo", temp: "-10°C / +5°C", weight: "DOPPIO STRATO", icon: "beanie", title: "Cuffia & Cappello Quota", desc: "Profilo anatomico ribassato, compatibile con cappucci e cuffie protettive.", price: 26, sizes: ["Unica"] },
+      { id: "scaldacollo", cat: "accessori", layer: "03 · Estremità Collo", temp: "-10°C / +5°C", weight: "220 GSM", icon: "neck", title: "Scaldacollo Tubolare", desc: "Barriera cervicale sagomata contro il vento di cresta, estendibile sul volto.", price: 24, sizes: ["Unica"] },
+      { id: "sottoguanti", cat: "accessori", layer: "03 · Estremità Mani", temp: "-8°C / +8°C", weight: "180 GSM", icon: "gloves", title: "Sottoguanti Tecnici Liner", desc: "Sensibilità tattile totale per maneggiare attrezzatura o grilletto senza scoprire le dita.", price: 25, sizes: ["S/M", "L/XL"] },
+      { id: "balaclava", cat: "accessori", layer: "03 · Estremità Viso", temp: "-12°C / +2°C", weight: "190 GSM", icon: "balaclava", title: "Balaclava Silenzioso", desc: "Passamontagna sottile traspirante per proteggere nuca, zigomi e gola dal vento gelido.", price: 29, sizes: ["Unica"] }
     ];
 
     const state = {};
-    catalog.forEach(item => state[item.id] = { tone: "muschio", size: item.sizes[0] });
+    catalog.forEach(function(item) {
+      state[item.id] = { tone: "muschio", size: item.sizes[0] };
+    });
+
+    let cart = JSON.parse(localStorage.getItem("atalante_cart_v1") || "[]");
+
+    function formatEur(num) {
+      return num.toFixed(2).replace(".", ",") + " €";
+    }
+
+    function showToast(text) {
+      const t = document.getElementById("toastMsg");
+      t.textContent = text;
+      t.classList.add("show");
+      setTimeout(function() { t.classList.remove("show"); }, 2200);
+    }
+
+    function saveCart() {
+      localStorage.setItem("atalante_cart_v1", JSON.stringify(cart));
+      renderCart();
+    }
+
+    window.addToCart = function(id) {
+      const item = catalog.find(function(x) { return x.id === id; });
+      const sel = state[id];
+      const key = id + "_" + sel.tone + "_" + sel.size;
+      const existing = cart.find(function(c) { return c.key === key; });
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          key: key,
+          id: item.id,
+          title: item.title,
+          tone: sel.tone,
+          size: sel.size,
+          price: item.price,
+          qty: 1
+        });
+      }
+      saveCart();
+      showToast("+ " + item.title + " (" + sel.tone.toUpperCase() + " · " + sel.size + ")");
+    };
+
+    window.addBundleToCart = function() {
+      const key = "set_inverno_muschio_standard";
+      const existing = cart.find(function(c) { return c.key === key; });
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          key: key,
+          id: "set-inverno",
+          title: "Set Inverno Completo (6 Capi)",
+          tone: "muschio",
+          size: "Taglie da confermare",
+          price: 218,
+          qty: 1
+        });
+      }
+      saveCart();
+      toggleCart(true);
+    };
+
+    window.changeQty = function(key, delta) {
+      const idx = cart.findIndex(function(c) { return c.key === key; });
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        cart.splice(idx, 1);
+      }
+      saveCart();
+    };
+
+    window.toggleCart = function(open) {
+      document.getElementById("cartDrawer").classList.toggle("open", open);
+      document.getElementById("cartBackdrop").classList.toggle("open", open);
+    };
+
+    function renderCart() {
+      const container = document.getElementById("cartItemsContainer");
+      const footer = document.getElementById("cartFooter");
+      const countBadge = document.getElementById("cartCount");
+
+      const totalQty = cart.reduce(function(acc, c) { return acc + c.qty; }, 0);
+      countBadge.textContent = totalQty;
+
+      const subtotal = cart.reduce(function(acc, c) { return acc + (c.price * c.qty); }, 0);
+      const remaining = Math.max(0, FREE_SHIPPING_THRESHOLD - subtotal);
+      const pct = Math.min(100, (subtotal / FREE_SHIPPING_THRESHOLD) * 100);
+
+      document.getElementById("meterFill").style.width = pct + "%";
+      document.getElementById("shippingMsg").textContent = remaining === 0
+        ? "✓ Spedizione tracciata gratuita sbloccata"
+        : "Mancano " + formatEur(remaining) + " per la spedizione gratuita";
+
+      if (cart.length === 0) {
+        container.innerHTML = '<div class="cart-empty">Nessun capo selezionato nel Lotto n. 01.</div>';
+        footer.style.display = "none";
+        return;
+      }
+
+      footer.style.display = "block";
+      container.innerHTML = cart.map(function(c) {
+        return '<div class="cart-item">' +
+          '<div class="cart-item-info">' +
+            '<h4>' + c.title + '</h4>' +
+            '<div class="cart-item-meta">Tinta: ' + c.tone + ' · Tg: ' + c.size + ' · ' + formatEur(c.price) + '</div>' +
+          '</div>' +
+          '<div class="cart-item-controls">' +
+            '<button class="qty-btn" onclick="changeQty(\'' + c.key + '\', -1)">-</button>' +
+            '<span style="font-family:var(--font-mono); font-size:0.82rem; min-width:16px; text-align:center;">' + c.qty + '</span>' +
+            '<button class="qty-btn" onclick="changeQty(\'' + c.key + '\', 1)">+</button>' +
+          '</div>' +
+        '</div>';
+      }).join("");
+
+      const shipping = subtotal >= FREE_SHIPPING_THRESHOLD ? 0 : SHIPPING_COST;
+      const grandTotal = subtotal + shipping;
+
+      document.getElementById("subtotalVal").textContent = formatEur(subtotal);
+      document.getElementById("shippingVal").textContent = shipping === 0 ? "GRATUITA" : formatEur(shipping);
+      document.getElementById("totalVal").textContent = formatEur(grandTotal);
+    }
+
+    window.submitOrder = function(channel) {
+      const name = document.getElementById("custName").value.trim();
+      const city = document.getElementById("custCity").value.trim();
+      const notes = document.getElementById("custNotes").value.trim();
+
+      if (!name || !city) {
+        alert("Inserisci Nome e Città/CAP per preparare il riepilogo dell'ordine.");
+        return;
+      }
+
+      const subtotal = cart.reduce(function(acc, c) { return acc + (c.price * c.qty); }, 0);
+      const shipping = subtotal >= FREE_SHIPPING_THRESHOLD ? 0 : SHIPPING_COST;
+      const total = subtotal + shipping;
+
+      const lines = cart.map(function(c) {
+        return "- " + c.qty + "x " + c.title + " [" + c.tone.toUpperCase() + " / Tg. " + c.size + "] = " + formatEur(c.price * c.qty);
+      }).join("\n");
+
+      const message = "ORDINE ATALANTÉ — LOTTO N. 01\n\nCliente: " + name + "\nDestinazione: " + city + "\n" + (notes ? "Note: " + notes + "\n" : "") + "\nCapi richiesti:\n" + lines + "\n\nSpedizione: " + (shipping === 0 ? "Gratuita" : formatEur(shipping)) + "\nTOTALE: " + formatEur(total) + "\n\nAttendo link di pagamento / conferma disponibilità.";
+
+      if (channel === "whatsapp") {
+        window.open("https://wa.me" + BRAND_WHATSAPP + "?text=" + encodeURIComponent(message), "_blank");
+      } else {
+        window.location.href = "mailto:" + BRAND_EMAIL + "?subject=" + encodeURIComponent("Ordine Atalanté Lotto 01 - " + name) + "&body=" + encodeURIComponent(message);
+      }
+    };
 
     const gridEl = document.getElementById("catalogGrid");
     const counterEl = document.getElementById("resultCounter");
 
-    function renderGrid(filter = "all") {
+    function renderGrid(filter) {
+      filter = filter || "all";
       gridEl.innerHTML = "";
-      const list = catalog.filter(item => {
+      const list = catalog.filter(function(item) {
         if (filter === "all") return true;
-        if (filter === "kit") return ["maglia-pesante", "calzamaglia-pesante", "pile-silenzioso", "calze-pesanti", "sottoguanti", "balaclava"].includes(item.id);
+        if (filter === "kit") return ["maglia-pesante", "calzamaglia-pesante", "pile-silenzioso", "calze-pesanti", "sottoguanti", "balaclava"].indexOf(item.id) !== -1;
         return item.cat === filter;
       });
 
-      counterEl.textContent = `Visualizzati: ${list.length} modell${list.length === 1 ? 'o' : 'i'}`;
+      counterEl.textContent = "Visualizzati: " + list.length + " modell" + (list.length === 1 ? "o" : "i");
 
-      list.forEach(item => {
+      list.forEach(function(item) {
         const s = state[item.id];
-        const sizeUI = item.sizes.length > 1
-          ? `<select class="size-dropdown" aria-label="Taglia" onchange="updateSize('${item.id}', this.value)">
-              ${item.sizes.map(sz => `<option value="${sz}" ${s.size === sz ? 'selected' : ''}>TG. ${sz}</option>`).join("")}
-             </select>`
-          : `<span class="size-fixed">Taglia Unica</span>`;
+        let sizeUI = "";
+        if (item.sizes.length > 1) {
+          const opts = item.sizes.map(function(sz) {
+            return '<option value="' + sz + '"' + (s.size === sz ? ' selected' : '') + '>TG. ' + sz + '</option>';
+          }).join("");
+          sizeUI = '<select class="size-dropdown" aria-label="Taglia" onchange="updateSize(\'' + item.id + '\', this.value)">' + opts + '</select>';
+        } else {
+          sizeUI = '<span class="size-fixed">Taglia Unica</span>';
+        }
 
         const card = document.createElement("article");
         card.className = "card";
-        card.innerHTML = `
-          <div class="card-visual" data-tone="${s.tone}" id="vis-${item.id}">
-            <span class="badge-top-left">${item.weight}</span>
-            <span class="badge-top-right">${item.temp}</span>
-            ${svgs[item.icon]}
-          </div>
-          <div class="card-body">
-            <div class="card-layer">${item.layer}</div>
-            <h3 class="card-title">${item.title}</h3>
-            <p class="card-desc">${item.desc}</p>
-            <div class="card-footer">
-              <div class="selectors">
-                <div class="color-group">
-                  <button class="swatch muschio ${s.tone === 'muschio' ? 'active' : ''}" onclick="updateTone('${item.id}', 'muschio')" title="Verde Muschio"></button>
-                  <button class="swatch rame ${s.tone === 'rame' ? 'active' : ''}" onclick="updateTone('${item.id}', 'rame')" title="Rame Anodizzato"></button>
-                  <span class="tone-name" id="tname-${item.id}">${s.tone}</span>
-                </div>
-                ${sizeUI}
-              </div>
-              <div class="action-row">
-                <span class="price">${item.price}</span>
-                <a href="${item.links[s.tone]}" id="buy-${item.id}" target="_blank" rel="noopener" class="btn-acquire">Acquista</a>
-              </div>
-            </div>
-          </div>
-        `;
+        card.innerHTML =
+          '<div class="card-visual" data-tone="' + s.tone + '" id="vis-' + item.id + '">' +
+            '<span class="badge-top-left">' + item.weight + '</span>' +
+            '<span class="badge-top-right">' + item.temp + '</span>' +
+            svgs[item.icon] +
+          '</div>' +
+          '<div class="card-body">' +
+            '<div class="card-layer">' + item.layer + '</div>' +
+            '<h3 class="card-title">' + item.title + '</h3>' +
+            '<p class="card-desc">' + item.desc + '</p>' +
+            '<div class="card-footer">' +
+              '<div class="selectors">' +
+                '<div class="color-group">' +
+                  '<button class="swatch muschio' + (s.tone === 'muschio' ? ' active' : '') + '" onclick="updateTone(\'' + item.id + '\', \'muschio\')" title="Verde Muschio"></button>' +
+                  '<button class="swatch rame' + (s.tone === 'rame' ? ' active' : '') + '" onclick="updateTone(\'' + item.id + '\', \'rame\')" title="Rame Anodizzato"></button>' +
+                  '<span class="tone-name" id="tname-' + item.id + '">' + s.tone + '</span>' +
+                '</div>' +
+                sizeUI +
+              '</div>' +
+              '<div class="action-row">' +
+                '<span class="price">' + formatEur(item.price) + '</span>' +
+                '<button class="btn-acquire" onclick="addToCart(\'' + item.id + '\')">+ Aggiungi</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>';
         gridEl.appendChild(card);
       });
     }
 
     window.updateTone = function(id, tone) {
       state[id].tone = tone;
-      const item = catalog.find(x => x.id === id);
-      const vis = document.getElementById(`vis-${id}`);
-      const tname = document.getElementById(`tname-${id}`);
-      const buy = document.getElementById(`buy-${id}`);
+      const vis = document.getElementById("vis-" + id);
+      const tname = document.getElementById("tname-" + id);
 
       if (vis) vis.setAttribute("data-tone", tone);
       if (tname) tname.textContent = tone;
-      if (buy) buy.href = item.links[tone];
 
       const card = vis.closest(".card");
-      card.querySelectorAll(".swatch").forEach(btn => {
+      card.querySelectorAll(".swatch").forEach(function(btn) {
         btn.classList.toggle("active", btn.classList.contains(tone));
       });
     };
@@ -1160,39 +804,37 @@
       state[id].size = sz;
     };
 
-    document.querySelectorAll(".filter-tab").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".filter-tab").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".filter-tab").forEach(function(btn) {
+      btn.addEventListener("click", function() {
+        document.querySelectorAll(".filter-tab").forEach(function(b) { b.classList.remove("active"); });
         btn.classList.add("active");
         renderGrid(btn.dataset.filter);
       });
     });
 
-    // Capo in evidenza (ruota tra Pile, Calzamaglia, Sottoguanti e Balaclava)
     const spotlightIdx = [6, 4, 9, 10];
     let curSpot = 0;
 
     function renderSpotlight() {
       const p = catalog[spotlightIdx[curSpot]];
       const panel = document.getElementById("featuredPanel");
-      panel.innerHTML = `
-        <div>
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
-            <span class="bundle-tag" style="margin:0;">Focus Tecnico · Lotto 01</span>
-            <button class="btn-ghost" style="padding:4px 10px; font-size:0.66rem;" onclick="cycleSpotlight()">Prossimo →</button>
-          </div>
-          <h3 style="font-family:var(--font-serif); font-size:1.75rem; font-weight:500; margin-bottom:10px;">${p.title}</h3>
-          <p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:18px;">${p.desc}</p>
-          <div style="display:flex; gap:10px; flex-wrap:wrap; font-family:var(--font-mono); font-size:0.68rem; color:var(--text-primary);">
-            <span style="border:1px solid var(--border-strong); padding:4px 8px;">${p.weight}</span>
-            <span style="border:1px solid var(--border-strong); padding:4px 8px;">${p.temp}</span>
-          </div>
-        </div>
-        <div class="action-row" style="border-top:1px solid var(--border-hairline); padding-top:18px; margin-top:24px;">
-          <span class="price" style="font-size:1.15rem;">${p.price}</span>
-          <a href="${p.links.muschio}" target="_blank" rel="noopener" class="btn-acquire">Acquista</a>
-        </div>
-      `;
+      panel.innerHTML =
+        '<div>' +
+          '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">' +
+            '<span class="bundle-tag" style="margin:0;">Focus Tecnico · Lotto 01</span>' +
+            '<button class="btn-ghost" style="padding:4px 10px; font-size:0.66rem;" onclick="cycleSpotlight()">Prossimo →</button>' +
+          '</div>' +
+          '<h3 style="font-family:var(--font-serif); font-size:1.75rem; font-weight:500; margin-bottom:10px;">' + p.title + '</h3>' +
+          '<p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:18px;">' + p.desc + '</p>' +
+          '<div style="display:flex; gap:10px; flex-wrap:wrap; font-family:var(--font-mono); font-size:0.68rem; color:var(--text-primary);">' +
+            '<span style="border:1px solid var(--border-strong); padding:4px 8px;">' + p.weight + '</span>' +
+            '<span style="border:1px solid var(--border-strong); padding:4px 8px;">' + p.temp + '</span>' +
+          '</div>' +
+        '</div>' +
+        '<div class="action-row" style="border-top:1px solid var(--border-hairline); padding-top:18px; margin-top:24px;">' +
+          '<span class="price" style="font-size:1.15rem;">' + formatEur(p.price) + '</span>' +
+          '<button class="btn-acquire" onclick="addToCart(\'' + p.id + '\')">+ Aggiungi</button>' +
+        '</div>';
     }
 
     window.cycleSpotlight = function() {
@@ -1207,7 +849,7 @@
     const legals = {
       privacy: {
         title: "Informativa Privacy",
-        text: "I dati forniti durante l'ordine sono trattati esclusivamente da Atalanté per l'evasione della spedizione e gli obblighi fiscali, tramite gateway crittografato Stripe."
+        text: "I dati forniti durante l'ordine sono trattati esclusivamente da Atalanté per l'evasione della spedizione e gli obblighi fiscali."
       },
       termini: {
         title: "Termini di Vendita",
@@ -1227,6 +869,7 @@
 
     renderGrid();
     renderSpotlight();
+    renderCart();
   </script>
 </body>
 </html>
