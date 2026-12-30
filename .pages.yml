@@ -53,14 +53,27 @@ content:
             label: Prezzo Euro
             type: number
             required: true
-          - name: image_muschio
-            label: Foto Verde Muschio
-            type: image
-          - name: image_rame
-            label: Foto Rame / Nero
-            type: image
+          - name: colors
+            label: Varianti Colore (1 o più)
+            type: object
+            list:
+              collapsible:
+                collapsed: false
+                summary: "{fields.name}"
+            fields:
+              - name: name
+                label: Nome Colore (es. Verde Muschio)
+                type: string
+                required: true
+              - name: hex
+                label: Colore Pallino (es. #283b2f o #181818)
+                type: string
+                default: "#283b2f"
+              - name: image
+                label: Foto di questo colore
+                type: image
           - name: icon
-            label: Icona di riserva
+            label: Icona di riserva (se non carichi foto)
             type: select
             options:
               values:
