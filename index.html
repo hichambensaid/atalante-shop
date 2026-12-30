@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ATALANTÉ — Pre-Lancio Lotto n. 01 | Sistemi Termici &amp; Strati Base</title>
-  <meta name="description" content="Iscriviti alla lista prioritaria per il Lotto n. 01 di Atalanté: sistemi di termoregolazione a contatto e isolamento silenzioso per alta quota e appostamento.">
+  <meta name="description" content="Iscriviti alla lista prioritaria per il Lotto n. 01 di Atalanté: calze tecniche Merino 90%, calze dinamiche Thermostat e maglia termica 3D Q-Skin Made in Italy.">
 
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
@@ -223,9 +223,9 @@
     .filter-tab.active { background: var(--text-primary); color: var(--bg-void); border-color: var(--text-primary); font-weight: 600; }
     .catalog-count { font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em; }
 
-    /* CATALOGO */
+    /* CATALOGO A 3 COLONNE PIENE */
     .catalog-section { padding: 36px 0 64px; }
-    .catalog-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .catalog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 
     .card {
       background: var(--bg-card);
@@ -270,7 +270,7 @@
     }
 
     .card-visual {
-      height: 210px;
+      height: 230px;
       position: relative;
       display: flex;
       align-items: center;
@@ -283,17 +283,35 @@
     .card-visual[data-tone="muschio"] { background: radial-gradient(circle at 50% 45%, rgba(44, 68, 53, 0.55) 0%, rgba(18, 23, 20, 0.95) 85%); color: #c5d4ca; }
     .card-visual[data-tone="rame"] { background: radial-gradient(circle at 50% 45%, rgba(168, 76, 34, 0.45) 0%, rgba(18, 23, 20, 0.95) 85%); color: #ebb59b; }
     .card-visual::before { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(238, 242, 239, 0.06); pointer-events: none; z-index: 2; }
-    .card-visual svg { width: 74px; height: 74px; stroke: currentColor; fill: none; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; z-index: 1; transition: transform 0.3s ease; }
+    .card-visual svg { width: 82px; height: 82px; stroke: currentColor; fill: none; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; z-index: 1; transition: transform 0.3s ease; }
     .card-visual img.product-photo { width: 100%; height: 100%; object-fit: cover; z-index: 1; transition: transform 0.35s ease; }
     .card:hover .card-visual svg, .card:hover .card-visual img.product-photo { transform: scale(1.05); }
 
     .badge-top-left { position: absolute; top: 12px; left: 12px; font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.06em; padding: 3px 7px; background: rgba(11, 14, 12, 0.8); border: 1px solid var(--border-hairline); color: var(--text-secondary); z-index: 3; }
     .badge-top-right { position: absolute; top: 12px; right: 12px; font-family: var(--font-mono); font-size: 0.64rem; padding: 3px 6px; background: rgba(11, 14, 12, 0.65); color: var(--text-secondary); z-index: 3; }
 
-    .card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .card-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
     .card-layer { font-family: var(--font-mono); font-size: 0.64rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-signal); margin-bottom: 6px; }
-    .card-title { font-family: var(--font-serif); font-size: 1.38rem; font-weight: 500; line-height: 1.15; margin-bottom: 8px; color: var(--text-primary); }
-    .card-desc { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 18px; }
+    .card-title { font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; line-height: 1.15; margin-bottom: 8px; color: var(--text-primary); }
+    .card-desc { font-size: 0.84rem; color: var(--text-secondary); line-height: 1.55; margin-bottom: 14px; }
+
+    .tech-sheet {
+      background: rgba(11, 14, 12, 0.55);
+      border: 1px solid var(--border-hairline);
+      padding: 10px 12px;
+      margin-bottom: 18px;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      line-height: 1.45;
+      color: var(--text-secondary);
+    }
+
+    .tech-sheet strong {
+      color: var(--text-primary);
+      display: block;
+      margin-bottom: 3px;
+    }
+
     .card-footer { margin-top: auto; }
 
     .selectors { display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border-hairline); }
@@ -308,18 +326,18 @@
 
     .action-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     .price-block span { display: block; font-family: var(--font-mono); font-size: 0.58rem; color: var(--text-dim); text-transform: uppercase; }
-    .price { font-family: var(--font-mono); font-size: 0.96rem; font-weight: 600; color: var(--text-primary); }
+    .price { font-family: var(--font-mono); font-size: 1.02rem; font-weight: 600; color: var(--text-primary); }
 
     .btn-acquire {
       background: var(--accent-signal);
       color: #fff;
       border: none;
       font-family: var(--font-mono);
-      font-size: 0.68rem;
+      font-size: 0.7rem;
       font-weight: 600;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      padding: 9px 12px;
+      padding: 10px 14px;
       cursor: pointer;
       transition: background 0.2s ease, transform 0.1s ease;
       white-space: nowrap;
@@ -333,9 +351,9 @@
     .bundle-tag { font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent-signal); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
     .bundle-panel h2 { font-family: var(--font-serif); font-size: 2.2rem; font-weight: 500; line-height: 1.1; margin-bottom: 14px; }
     .bundle-panel p { color: var(--text-secondary); font-size: 0.9rem; max-width: 500px; margin-bottom: 24px; }
-    .bundle-specs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 28px; padding-top: 18px; border-top: 1px solid var(--border-hairline); }
-    .bundle-specs div { font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-primary); }
-    .bundle-specs div span { color: var(--accent-signal); margin-right: 6px; }
+    .bundle-specs { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 28px; padding-top: 18px; border-top: 1px solid var(--border-hairline); }
+    .bundle-specs div { font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-primary); }
+    .bundle-specs div span { color: var(--accent-signal); margin-right: 8px; }
     .featured-panel { background: var(--bg-surface); border: 1px solid var(--border-hairline); padding: 32px; display: flex; flex-direction: column; justify-content: space-between; }
 
     .manifesto-box { border-top: 1px solid var(--border-hairline); border-bottom: 1px solid var(--border-hairline); padding: 56px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
@@ -401,15 +419,15 @@
     th, td { border: 1px solid var(--border-hairline); padding: 10px; text-align: left; }
     th { background: var(--bg-card); color: var(--accent-signal); }
 
-    @media (max-width: 1024px) {
+    @media (max-width: 960px) {
       .catalog-grid { grid-template-columns: repeat(2, 1fr); }
       .hero-grid, .system-section, .manifesto-box { grid-template-columns: 1fr; gap: 32px; }
       .hero-specs { flex-direction: row; flex-wrap: wrap; gap: 28px; }
     }
 
-    @media (max-width: 560px) {
+    @media (max-width: 580px) {
       .catalog-grid { grid-template-columns: 1fr; }
-      .bundle-specs, .care-grid { grid-template-columns: 1fr; }
+      .care-grid { grid-template-columns: 1fr; }
       .brand-sub, .telemetry-hide-mobile, .hide-xs { display: none; }
       .hero { padding: 60px 0 52px; }
     }
@@ -420,7 +438,7 @@
   <div class="telemetry-bar">
     <div class="container telemetry-inner">
       <div><span class="status-dot"></span>Pre-Lancio Lotto n. 01 · Tiratura Numerata</div>
-      <div class="telemetry-hide-mobile">45°32'N 10°13'E · Alpi &amp; Prealpi</div>
+      <div class="telemetry-hide-mobile">100% Made in Italy · Brescia / Alpi</div>
       <div>Prenotazione Prioritaria Senza Impegno</div>
     </div>
   </div>
@@ -446,21 +464,21 @@
         <div class="hero-kicker">Pre-Lancio Ufficiale · Lotto 01</div>
         <h1>Ingegneria del silenzio <em>in campo &amp; quota.</em></h1>
         <p class="hero-lead">
-          11 referenze essenziali in fase di produzione limitata (50 capi per modello). Seleziona i capi e le taglie di tuo interesse per bloccare la priorità di accesso al Lotto n. 01 senza alcun pagamento anticipato.
+          Tre referenze essenziali progettate in Italia per il contatto diretto con la pelle: termoregolazione in salita, protezione termica da fermo e controllo naturale degli odori. Prenota la tua taglia senza impegno.
         </p>
       </div>
       <div class="hero-specs">
         <div class="spec-item">
           <span>Range Operativo</span>
-          <strong>-12°C / +15°C</strong>
+          <strong>-15°C / +10°C</strong>
         </div>
         <div class="spec-item">
-          <span>Costruzione</span>
-          <strong>Merino / Polipropilene / Pile 310g</strong>
+          <span>Filati Certificati</span>
+          <strong>Lana Merino 90% · Dryarn · Q-Skin</strong>
         </div>
         <div class="spec-item">
-          <span>Stato Lotto 01</span>
-          <strong>Apertura Lista Prioritaria</strong>
+          <span>Produzione</span>
+          <strong>Lotto 01 — 50 Capi / Modello</strong>
         </div>
       </div>
     </div>
@@ -471,23 +489,20 @@
     <div class="scenario-bar">
       <div>
         <span class="scenario-label">Configuratore Stratificazione</span>
-        <p class="scenario-hint" id="scenarioDesc">Seleziona le tue condizioni d'uso per evidenziare i capi calibrati per quel clima.</p>
+        <p class="scenario-hint" id="scenarioDesc">Seleziona la tua attività per evidenziare i capi calibrati per quel tipo di sforzo e temperatura.</p>
       </div>
       <div class="scenario-buttons">
         <button class="scenario-btn active" data-scenario="none">Tutti i capi</button>
-        <button class="scenario-btn" data-scenario="appostamento">Appostamento (-12°C / 0°C)</button>
-        <button class="scenario-btn" data-scenario="marcia">Progressione &amp; Salita (0°C / +12°C)</button>
-        <button class="scenario-btn" data-scenario="cresta">Quota &amp; Vento (-10°C / +2°C)</button>
+        <button class="scenario-btn" data-scenario="appostamento">Appostamento Statico (-15°C / 0°C)</button>
+        <button class="scenario-btn" data-scenario="marcia">Marcia &amp; Dislivello (-5°C / +10°C)</button>
       </div>
     </div>
 
     <div class="controls-bar">
       <div class="filters" role="tablist">
-        <button class="filter-tab active" data-filter="all">Tutti i capi</button>
-        <button class="filter-tab" data-filter="contatto">01 · Contatto</button>
-        <button class="filter-tab" data-filter="isolamento">02 · Isolamento</button>
-        <button class="filter-tab" data-filter="accessori">03 · Estremità</button>
-        <button class="filter-tab" data-filter="kit">Configurazione Kit</button>
+        <button class="filter-tab active" data-filter="all">Tutto il Lotto 01 [03]</button>
+        <button class="filter-tab" data-filter="contatto">01 · Contatto Piede [02]</button>
+        <button class="filter-tab" data-filter="isolamento">02 · Strato Base Busto [01]</button>
       </div>
       <div class="catalog-count" id="resultCounter">Caricamento catalogo...</div>
     </div>
@@ -499,26 +514,23 @@
     <section class="system-section">
       <div class="bundle-panel">
         <div>
-          <div class="bundle-tag">Sistema Integrale 6 Pezzi · Sconto Pre-Lancio 18%</div>
-          <h2>Set Inverno: Appostamento &amp; Quota</h2>
+          <div class="bundle-tag">Dotazione Completa Lotto 01 · Risparmio 14%</div>
+          <h2>Kit Base: Contatto Busto &amp; Piede</h2>
           <p>
-            La dotazione completa testa-piedi calibrata per l'escursione termica alpina: strato base su busto e gambe, isolamento silenzioso e protezione delle estremità.
+            I tre capi fondamentali del Lotto n. 01 riuniti in un'unica dotazione: strato base 3D batteriostatico per il busto più entrambe le calze tecniche per coprire sia la marcia attiva che l'appostamento al gelo.
           </p>
           <div class="bundle-specs">
-            <div><span>+</span>Maglia Termica Pesante 240g</div>
-            <div><span>+</span>Calzamaglia Termica 240g</div>
-            <div><span>+</span>Pile Silenzioso Antifruscio 310g</div>
-            <div><span>+</span>Calze Merino Pesanti 280g</div>
-            <div><span>+</span>Sottoguanti Liner + Balaclava</div>
-            <div><span>+</span>Cuffia Quota Doppio Strato</div>
+            <div><span>+</span>1x Maglia Termica Lupetto 3D (Dryarn + Q-Skin)</div>
+            <div><span>+</span>1x Calza Termica Merino 90% (Appostamento)</div>
+            <div><span>+</span>1x Calza Termica Dinamica 3D (Marcia Attiva)</div>
           </div>
         </div>
         <div class="action-row" style="border-top: 1px solid var(--border-hairline); padding-top: 20px;">
           <div class="price-block">
-            <span>Prezzo Stimato Lotto (6 Capi)</span>
-            <strong class="price" style="font-size: 1.3rem;">218,00 €</strong>
+            <span>Prezzo Stimato Kit (3 Capi)</span>
+            <strong class="price" style="font-size: 1.3rem;">108,00 €</strong>
           </div>
-          <button class="btn-acquire" style="padding: 12px 20px;" onclick="addBundleToCart()">+ Opziona il Set</button>
+          <button class="btn-acquire" style="padding: 12px 20px;" onclick="addBundleToCart()">+ Opziona il Kit</button>
         </div>
       </div>
 
@@ -528,9 +540,9 @@
     <section class="manifesto-box">
       <div>
         <div class="hero-kicker" style="margin-bottom: 10px;">Filosofia Produttiva</div>
-        <h3>Perché produciamo a Lotti Numerati.</h3>
+        <h3>Perché partiamo da tre capi essenziali.</h3>
         <p>
-          In ambiente ostile l'equipaggiamento superfluo diventa peso morto. Atalanté nasce per eliminare il rumore visivo e costruttivo dell'abbigliamento moderno: produciamo piccole tirature controllate, concentrando ogni grammo di filato su durata meccanica, isolamento reale e discrezione cromatica nel sottobosco.
+          In montagna e nel bosco la differenza la fa ciò che sta a diretto contatto con la pelle. Invece di proporre decine di capi superflui, Atalanté concentra il Lotto n. 01 su tre referenze lavorate in Italia con macchine seamless 3D: filati idrofobi che espellono il sudore e lana Merino certificata che trattiene il calore senza odori.
         </p>
       </div>
       <div class="care-grid">
@@ -543,8 +555,8 @@
           <span>La lista prioritaria ha accesso 48 ore prima dell'apertura pubblica.</span>
         </div>
         <div class="care-cell">
-          <strong>03 · QUALITÀ REALE</strong>
-          <span>Filati tecnici selezionati, cuciture piatte e superfici antifruscio.</span>
+          <strong>03 · MADE IN ITALY</strong>
+          <span>Filati tecnici selezionati, lavorazione senza cuciture e rinforzi 3D.</span>
         </div>
       </div>
     </section>
@@ -585,7 +597,7 @@
       <div class="checkout-inputs">
         <input type="text" id="custName" placeholder="Nome e Cognome *" required>
         <input type="text" id="custContact" placeholder="Email o WhatsApp *" required>
-        <input type="text" id="custNotes" class="full" placeholder="Note (es. taglie preferite per il Set)">
+        <input type="text" id="custNotes" class="full" placeholder="Note (es. taglie preferite per il Kit)">
       </div>
 
       <button class="btn-reserve" onclick="submitReservation()">Conferma Prelazione Gratuita →</button>
@@ -607,10 +619,9 @@
         </tr>
       </thead>
       <tbody>
-        <tr><td><strong>S</strong></td><td>90 – 95</td><td>78 – 83</td><td>168 – 175</td></tr>
-        <tr><td><strong>M</strong></td><td>96 – 101</td><td>84 – 89</td><td>174 – 180</td></tr>
-        <tr><td><strong>L</strong></td><td>102 – 107</td><td>90 – 95</td><td>179 – 185</td></tr>
-        <tr><td><strong>XL</strong></td><td>108 – 114</td><td>96 – 102</td><td>184 – 190</td></tr>
+        <tr><td><strong>S/M</strong></td><td>90 – 101</td><td>78 – 89</td><td>168 – 180</td></tr>
+        <tr><td><strong>L/XL</strong></td><td>102 – 114</td><td>90 – 102</td><td>179 – 190</td></tr>
+        <tr><td><strong>XXL/XXXL</strong></td><td>115 – 126</td><td>103 – 115</td><td>185 – 196</td></tr>
       </tbody>
     </table>
     <button class="btn-ghost" onclick="document.getElementById('guideModal').close()">Chiudi Scheda</button>
@@ -627,20 +638,16 @@
 
     const scenarios = {
       none: {
-        desc: "Seleziona le tue condizioni d'uso per evidenziare i capi calibrati per quel clima.",
+        desc: "Seleziona la tua attività per evidenziare i capi calibrati per quel tipo di sforzo e temperatura.",
         ids: []
       },
       appostamento: {
-        desc: "Appostamento Statico (-12°C / 0°C): massima ritenzione termica da fermo con strati pesanti garzati e pile silenzioso antifruscio.",
-        ids: ["calze-pesanti", "maglia-pesante", "calzamaglia-pesante", "pile-silenzioso", "sottoguanti", "balaclava"]
+        desc: "Appostamento Statico (-15°C / 0°C): Calza Merino 90% ad alto potere isolante abbinata alla Maglia Termica Lupetto 3D per trattenere il calore corporeo da fermo.",
+        ids: ["calza-merino", "maglia-tactical"]
       },
       marcia: {
-        desc: "Progressione & Salita (0°C / +12°C): grammature leggere ad asciugatura rapida e mezza zip per scaricare l'umidità sotto sforzo.",
-        ids: ["calze-leggere", "maglia-leggera", "micropile", "scaldacollo"]
-      },
-      cresta: {
-        desc: "Quota & Vento (-10°C / +2°C): protezione totale delle estremità esposte e isolamento intermedio contro il vento gelido.",
-        ids: ["calze-pesanti", "maglia-pesante", "pile-silenzioso", "cuffia-quota", "balaclava", "sottoguanti"]
+        desc: "Marcia & Dislivello (-5°C / +10°C): Calza Dinamica Thermostat + Maglia 3D in Dryarn per espellere rapidamente il sudore ed evitare il raffreddamento in sosta.",
+        ids: ["calza-dinamica", "maglia-tactical"]
       }
     };
 
@@ -649,13 +656,7 @@
 
     const svgs = {
       sock: '<svg viewBox="0 0 64 64"><path d="M24 8h16v24c0 5-2 9-6 12l-9 6c-4 3-10 1-12-3s-1-9 3-12l8-6V8z"/><path d="M24 15h16M14 43c3 2 6 5 7 9"/></svg>',
-      shirt: '<svg viewBox="0 0 64 64"><path d="M22 11l-13 8 5 12 8-4v26h20V27l8 4 5-12-13-8c-3 4-7 6-10 6s-7-2-10-6z"/><path d="M22 19v34M42 19v34"/></svg>',
-      leggings: '<svg viewBox="0 0 64 64"><path d="M21 10h22l4 44h-9l-6-26-6 26h-9l4-44z"/><path d="M21 16h22M20 48h7M37 48h7"/></svg>',
-      fleece: '<svg viewBox="0 0 64 64"><path d="M24 9h16l15 10-5 12-8-4v26H22V27l-8 4-5-12 15-10z"/><path d="M32 9v24"/><path d="M26 9v6h12V9"/></svg>',
-      beanie: '<svg viewBox="0 0 64 64"><path d="M15 39c0-12 7-21 17-21s17 9 17 21v8H15v-8z"/><path d="M15 39h34M21 39v8M28 39v8M36 39v8M43 39v8"/></svg>',
-      neck: '<svg viewBox="0 0 64 64"><path d="M19 15c8 3 18 3 26 0l3 32c-10 4-22 4-32 0l3-32z"/><path d="M18 25c9 3 19 3 28 0M17 36c10 3 20 3 30 0"/></svg>',
-      gloves: '<svg viewBox="0 0 64 64"><path d="M22 50V30l-5-4c-2-2-2-5 0-6s5-1 6 2l3 4V14c0-2 2-3 3-3s3 1 3 3v11V12c0-2 2-3 3-3s3 1 3 3v13V14c0-2 2-3 3-3s3 1 3 3v14V18c0-2 1.5-3 3-3s3 1 3 3v20c0 6-4 12-10 12H22z"/><path d="M22 44h22"/></svg>',
-      balaclava: '<svg viewBox="0 0 64 64"><path d="M18 26c0-9 6-16 14-16s14 7 14 16v14l4 12H14l4-12V26z"/><ellipse cx="32" cy="24" rx="8" ry="4"/><path d="M17 44c10 3 20 3 30 0"/></svg>'
+      shirt: '<svg viewBox="0 0 64 64"><path d="M22 11l-13 8 5 12 8-4v26h20V27l8 4 5-12-13-8c-3 4-7 6-10 6s-7-2-10-6z"/><path d="M22 19v34M42 19v34"/></svg>'
     };
 
     let catalog = [];
@@ -711,18 +712,18 @@
     };
 
     window.addBundleToCart = function() {
-      const key = "set_inverno_prelancio";
+      const key = "kit_base_lotto_01";
       const existing = cart.find(function(c) { return c.key === key; });
       if (existing) {
         existing.qty += 1;
       } else {
         cart.push({
           key: key,
-          id: "set-inverno",
-          title: "Set Inverno Completo (6 Capi)",
+          id: "kit-base",
+          title: "Kit Base Lotto 01 (Maglia + 2 Paia Calze)",
           tone: "muschio",
           size: "Taglie da indicare",
-          price: 218,
+          price: 108,
           qty: 1
         });
       }
@@ -804,7 +805,6 @@
       gridEl.innerHTML = "";
       const list = catalog.filter(function(item) {
         if (activeCategory === "all") return true;
-        if (activeCategory === "kit") return ["maglia-pesante", "calzamaglia-pesante", "pile-silenzioso", "calze-pesanti", "sottoguanti", "balaclava"].indexOf(item.id) !== -1;
         return item.cat === activeCategory;
       });
 
@@ -831,6 +831,13 @@
         const isRec = activeScenario !== "none" && recIds.indexOf(item.id) !== -1;
         const isDimmed = activeScenario !== "none" && !isRec;
 
+        const techBlock = (item.composition || item.origin)
+          ? '<div class="tech-sheet">' +
+              (item.composition ? '<strong>' + item.composition + '</strong>' : '') +
+              (item.origin ? '<span>' + item.origin + '</span>' : '') +
+            '</div>'
+          : '';
+
         const card = document.createElement("article");
         card.className = "card" + (isRec ? " recommended" : "") + (isDimmed ? " dimmed" : "");
         card.innerHTML =
@@ -844,11 +851,12 @@
             '<div class="card-layer">' + (item.layer || '') + '</div>' +
             '<h3 class="card-title">' + item.title + '</h3>' +
             '<p class="card-desc">' + (item.desc || '') + '</p>' +
+            techBlock +
             '<div class="card-footer">' +
               '<div class="selectors">' +
                 '<div class="color-group">' +
                   '<button class="swatch muschio' + (s.tone === 'muschio' ? ' active' : '') + '" onclick="updateTone(\'' + item.id + '\', \'muschio\')" title="Verde Muschio"></button>' +
-                  '<button class="swatch rame' + (s.tone === 'rame' ? ' active' : '') + '" onclick="updateTone(\'' + item.id + '\', \'rame\')" title="Rame Anodizzato"></button>' +
+                  '<button class="swatch rame' + (s.tone === 'rame' ? ' active' : '') + '" onclick="updateTone(\'' + item.id + '\', \'rame\')" title="Rame / Nero"></button>' +
                   '<span class="tone-name" id="tname-' + item.id + '">' + s.tone + '</span>' +
                 '</div>' +
                 sizeUI +
@@ -926,7 +934,8 @@
             '<button class="btn-ghost" style="padding:4px 10px; font-size:0.66rem;" onclick="cycleSpotlight()">Prossimo →</button>' +
           '</div>' +
           '<h3 style="font-family:var(--font-serif); font-size:1.75rem; font-weight:500; margin-bottom:10px;">' + p.title + '</h3>' +
-          '<p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:18px;">' + (p.desc || '') + '</p>' +
+          '<p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:14px;">' + (p.desc || '') + '</p>' +
+          (p.composition ? '<p style="font-family:var(--font-mono); font-size:0.7rem; color:var(--text-primary); margin-bottom:16px;">' + p.composition + '</p>' : '') +
           '<div style="display:flex; gap:10px; flex-wrap:wrap; font-family:var(--font-mono); font-size:0.68rem; color:var(--text-primary);">' +
             '<span style="border:1px solid var(--border-strong); padding:4px 8px;">' + (p.weight || '') + '</span>' +
             '<span style="border:1px solid var(--border-strong); padding:4px 8px;">' + (p.temp || '') + '</span>' +
