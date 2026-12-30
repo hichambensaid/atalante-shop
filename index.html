@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ATALANTÉ — Pre-Lancio Lotto n. 01 | Sistemi Termici &amp; Strati Base</title>
-  <meta name="description" content="Iscriviti alla lista prioritaria per il Lotto n. 01 di Atalanté: calze tecniche Merino 90%, calze dinamiche Thermostat e maglia termica 3D Q-Skin Made in Italy.">
+  <title>ATALANTÉ — Calze Tecniche &amp; Equipaggiamento | Pre-Lancio Lotto 01</title>
+  <meta name="description" content="Atalanté: calze tecniche Made in Italy progettate per la montagna e l'appostamento. Iscriviti alla lista prioritaria per il Lotto n. 01.">
 
   <link rel="preconnect" href="https://googleapis.com">
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
@@ -15,7 +15,7 @@
       --bg-void: #0b0e0c;
       --bg-surface: #121714;
       --bg-card: #171e1a;
-      --bg-card-hover: #1d2621;
+      --bg-card-hover: #1c2520;
       --border-hairline: rgba(232, 236, 233, 0.11);
       --border-strong: rgba(232, 236, 233, 0.24);
       --text-primary: #eef2ef;
@@ -39,11 +39,12 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
-    .telemetry-bar {
+    /* BARRA SUPERIORE */
+    .top-bar {
       border-bottom: 1px solid var(--border-hairline);
-      background: rgba(11, 14, 12, 0.95);
+      background: rgba(11, 14, 12, 0.96);
       font-family: var(--font-mono);
       font-size: 0.68rem;
       letter-spacing: 0.08em;
@@ -52,7 +53,7 @@
       text-transform: uppercase;
     }
 
-    .telemetry-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .top-bar-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 
     .status-dot {
       display: inline-block;
@@ -64,11 +65,12 @@
       box-shadow: 0 0 8px var(--accent-signal);
     }
 
+    /* HEADER */
     header {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(11, 14, 12, 0.85);
+      background: rgba(11, 14, 12, 0.88);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-hairline);
@@ -76,7 +78,7 @@
 
     .nav-inner { height: 72px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     .brand { display: flex; align-items: baseline; gap: 14px; text-decoration: none; color: var(--text-primary); }
-    .brand-logo { font-family: var(--font-serif); font-size: 1.85rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+    .brand-logo { font-family: var(--font-serif); font-size: 1.9rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
     .brand-sub { font-family: var(--font-mono); font-size: 0.66rem; color: var(--text-secondary); letter-spacing: 0.12em; text-transform: uppercase; border-left: 1px solid var(--border-strong); padding-left: 14px; }
     .nav-actions { display: flex; align-items: center; gap: 12px; }
 
@@ -116,83 +118,81 @@
     .cart-badge { background: var(--accent-signal); color: #fff; font-size: 0.68rem; padding: 1px 6px; border-radius: 2px; }
     .btn-cart-trigger:hover .cart-badge { background: var(--bg-void); }
 
+    /* HERO ESSENZIALE */
     .hero {
-      padding: 96px 0 84px;
+      padding: 84px 0 72px;
       border-bottom: 1px solid var(--border-hairline);
-      position: relative;
-      overflow: hidden;
       background-image:
-        linear-gradient(to bottom, rgba(11, 14, 12, 0.62) 0%, rgba(11, 14, 12, 0.84) 65%, var(--bg-void) 100%),
-        radial-gradient(circle at 75% 30%, rgba(28, 46, 35, 0.35), transparent 60%),
+        linear-gradient(to bottom, rgba(11, 14, 12, 0.62) 0%, rgba(11, 14, 12, 0.86) 70%, var(--bg-void) 100%),
         url('https://unsplash.com');
       background-size: cover;
       background-position: center 35%;
     }
 
-    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 48px; align-items: end; position: relative; z-index: 2; }
-    .hero-kicker { font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent-signal); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
-    .hero-kicker::before { content: ""; width: 28px; height: 1px; background: var(--accent-signal); }
-    .hero h1 { font-family: var(--font-serif); font-size: clamp(3rem, 6.5vw, 5.2rem); font-weight: 500; line-height: 0.98; letter-spacing: -0.01em; margin-bottom: 24px; text-shadow: 0 4px 24px rgba(0,0,0,0.65); }
-    .hero h1 em { font-style: italic; color: #c7d2cb; }
-    .hero-lead { font-size: 1.05rem; color: #ced6d1; max-width: 560px; line-height: 1.65; text-shadow: 0 2px 12px rgba(0,0,0,0.75); }
-    .hero-specs { background: rgba(11, 14, 12, 0.65); backdrop-filter: blur(8px); border: 1px solid var(--border-hairline); border-left: 2px solid var(--accent-signal); padding: 20px 24px; display: flex; flex-direction: column; gap: 16px; }
-    .spec-item span { display: block; font-family: var(--font-mono); font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary); margin-bottom: 2px; }
-    .spec-item strong { font-family: var(--font-mono); font-size: 0.88rem; font-weight: 500; color: var(--text-primary); }
-
-    .scenario-bar {
-      margin-top: 32px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-strong);
-      padding: 20px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .scenario-label { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-signal); display: block; margin-bottom: 4px; }
-    .scenario-hint { font-size: 0.84rem; color: var(--text-secondary); max-width: 480px; }
-    .scenario-buttons { display: flex; gap: 8px; flex-wrap: wrap; }
-
-    .scenario-btn {
-      background: var(--bg-void);
-      border: 1px solid var(--border-strong);
-      color: var(--text-secondary);
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      padding: 9px 14px;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .scenario-btn:hover { border-color: var(--text-primary); color: var(--text-primary); }
-    .scenario-btn.active { background: var(--accent-signal); border-color: var(--accent-signal); color: #fff; font-weight: 600; }
-
-    .controls-bar { padding: 24px 0; border-bottom: 1px solid var(--border-hairline); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
-    .filters { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
-    .filters::-webkit-scrollbar { display: none; }
-
-    .filter-tab {
-      background: transparent;
-      border: 1px solid var(--border-hairline);
-      color: var(--text-secondary);
+    .hero-kicker {
       font-family: var(--font-mono);
       font-size: 0.74rem;
-      letter-spacing: 0.06em;
+      color: var(--accent-signal);
+      letter-spacing: 0.16em;
       text-transform: uppercase;
-      padding: 9px 16px;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      white-space: nowrap;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
     }
 
-    .filter-tab:hover { border-color: var(--border-strong); color: var(--text-primary); }
-    .filter-tab.active { background: var(--text-primary); color: var(--bg-void); border-color: var(--text-primary); font-weight: 600; }
-    .catalog-count { font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em; }
+    .hero-kicker::before { content: ""; width: 28px; height: 1px; background: var(--accent-signal); }
 
-    .catalog-section { padding: 36px 0 64px; }
-    .catalog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.8rem, 6vw, 4.8rem);
+      font-weight: 500;
+      line-height: 1.02;
+      max-width: 780px;
+      margin-bottom: 20px;
+      text-shadow: 0 4px 24px rgba(0,0,0,0.65);
+    }
+
+    .hero h1 em { font-style: italic; color: #c7d2cb; }
+
+    .hero-lead {
+      font-size: 1.02rem;
+      color: #ced6d1;
+      max-width: 580px;
+      line-height: 1.65;
+    }
+
+    /* VETRINA PRODOTTI (2 COLONNE AMPIE E PULITE) */
+    .products-section { padding: 56px 0 64px; }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 28px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      font-weight: 500;
+    }
+
+    .section-head span {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
 
     .card {
       background: var(--bg-card);
@@ -200,125 +200,172 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, opacity 0.25s ease;
-      position: relative;
+      transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
     }
 
-    .card:hover { transform: translateY(-3px); border-color: var(--border-strong); background: var(--bg-card-hover); }
-    .card.recommended { border-color: var(--accent-signal); box-shadow: 0 0 24px rgba(217, 93, 36, 0.14); }
-    .card.dimmed { opacity: 0.42; }
-    .card.dimmed:hover { opacity: 0.9; }
-
-    .rec-ribbon {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      background: var(--accent-signal);
-      color: #fff;
-      font-family: var(--font-mono);
-      font-size: 0.62rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      text-align: center;
-      padding: 3px 0;
-      z-index: 4;
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
     }
 
     .card-visual {
-      height: 240px;
+      height: 340px;
       position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
       border-bottom: 1px solid var(--border-hairline);
       overflow: hidden;
-      background: radial-gradient(circle at 50% 45%, rgba(44, 68, 53, 0.55) 0%, rgba(18, 23, 20, 0.95) 85%);
+      background: radial-gradient(circle at 50% 45%, rgba(44, 68, 53, 0.45) 0%, rgba(18, 23, 20, 0.96) 85%);
       color: #c5d4ca;
     }
 
-    .card-visual::before { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(238, 242, 239, 0.06); pointer-events: none; z-index: 2; }
-    .card-visual svg { width: 82px; height: 82px; stroke: currentColor; fill: none; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; z-index: 1; transition: transform 0.3s ease; }
-    .card-visual img.product-photo { width: 100%; height: 100%; object-fit: cover; z-index: 1; transition: transform 0.35s ease; }
-    .card:hover .card-visual svg, .card:hover .card-visual img.product-photo { transform: scale(1.05); }
+    .card-visual img.product-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
 
-    .badge-top-left { position: absolute; top: 12px; left: 12px; font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.06em; padding: 3px 7px; background: rgba(11, 14, 12, 0.8); border: 1px solid var(--border-hairline); color: var(--text-secondary); z-index: 3; }
-    .badge-top-right { position: absolute; top: 12px; right: 12px; font-family: var(--font-mono); font-size: 0.64rem; padding: 3px 6px; background: rgba(11, 14, 12, 0.65); color: var(--text-secondary); z-index: 3; }
+    .card:hover .card-visual img.product-photo { transform: scale(1.04); }
 
-    .card-body { padding: 20px; display: flex; flex-direction: column; flex: 1; }
-    .card-layer { font-family: var(--font-mono); font-size: 0.64rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-signal); margin-bottom: 6px; }
-    .card-title { font-family: var(--font-serif); font-size: 1.48rem; font-weight: 500; line-height: 1.15; margin-bottom: 8px; color: var(--text-primary); }
-    .card-desc { font-size: 0.84rem; color: var(--text-secondary); line-height: 1.55; margin-bottom: 14px; }
+    .card-visual svg { width: 88px; height: 88px; stroke: currentColor; fill: none; stroke-width: 1.25; }
 
-    .tech-sheet {
-      background: rgba(11, 14, 12, 0.55);
-      border: 1px solid var(--border-hairline);
-      padding: 10px 12px;
-      margin-bottom: 18px;
+    .badge-origin {
+      position: absolute;
+      top: 14px;
+      right: 14px;
       font-family: var(--font-mono);
-      font-size: 0.66rem;
-      line-height: 1.45;
+      font-size: 0.64rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      background: rgba(11, 14, 12, 0.82);
+      border: 1px solid var(--border-hairline);
       color: var(--text-secondary);
     }
 
-    .tech-sheet strong { color: var(--text-primary); display: block; margin-bottom: 3px; }
+    .card-body { padding: 24px; display: flex; flex-direction: column; flex: 1; }
+    .card-sub { font-family: var(--font-mono); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-signal); margin-bottom: 6px; }
+    .card-title { font-family: var(--font-serif); font-size: 1.75rem; font-weight: 500; line-height: 1.15; margin-bottom: 10px; }
+    .card-desc { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 16px; }
+
+    .composition-box {
+      background: rgba(11, 14, 12, 0.55);
+      border: 1px solid var(--border-hairline);
+      padding: 10px 14px;
+      margin-bottom: 20px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--text-primary);
+    }
+
     .card-footer { margin-top: auto; }
 
-    .selectors { display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border-hairline); gap: 8px; }
-    .color-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .swatch { width: 16px; height: 16px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.28); cursor: pointer; padding: 0; }
-    .swatch.active { outline: 1.5px solid var(--text-primary); outline-offset: 3px; }
-    .swatch-dot-static { width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.28); display: inline-block; }
-    .tone-name { font-family: var(--font-mono); font-size: 0.68rem; text-transform: uppercase; color: var(--text-secondary); }
-    .size-dropdown { background: var(--bg-void); border: 1px solid var(--border-strong); color: var(--text-primary); font-family: var(--font-mono); font-size: 0.7rem; padding: 4px 8px; cursor: pointer; }
-    .size-fixed { font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-dim); text-transform: uppercase; }
+    .selectors {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-hairline);
+      gap: 12px;
+    }
 
-    .action-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .price-block span { display: block; font-family: var(--font-mono); font-size: 0.58rem; color: var(--text-dim); text-transform: uppercase; }
-    .price { font-family: var(--font-mono); font-size: 1.02rem; font-weight: 600; color: var(--text-primary); }
+    .color-group { display: flex; align-items: center; gap: 8px; }
+    .swatch { width: 16px; height: 16px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.3); cursor: pointer; padding: 0; }
+    .swatch.active { outline: 1.5px solid var(--text-primary); outline-offset: 3px; }
+    .swatch-dot-static { width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.3); display: inline-block; }
+    .tone-name { font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; color: var(--text-secondary); }
+
+    .size-dropdown {
+      background: var(--bg-void);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+
+    .action-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .price-block span { display: block; font-family: var(--font-mono); font-size: 0.62rem; color: var(--text-dim); text-transform: uppercase; }
+    .price { font-family: var(--font-mono); font-size: 1.18rem; font-weight: 600; color: var(--text-primary); }
 
     .btn-acquire {
       background: var(--accent-signal);
       color: #fff;
       border: none;
       font-family: var(--font-mono);
-      font-size: 0.7rem;
+      font-size: 0.74rem;
       font-weight: 600;
       letter-spacing: 0.06em;
       text-transform: uppercase;
-      padding: 10px 14px;
+      padding: 12px 18px;
       cursor: pointer;
-      transition: background 0.2s ease, transform 0.1s ease;
-      white-space: nowrap;
+      transition: background 0.2s ease;
     }
 
     .btn-acquire:hover { background: var(--accent-signal-hover); }
     .btn-acquire:disabled { background: var(--bg-void); border: 1px solid var(--border-strong); color: var(--text-dim); cursor: not-allowed; }
 
-    .system-section { padding: 0 0 72px; display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 24px; }
-    .bundle-panel { background: linear-gradient(135deg, #17221c 0%, #101512 100%); border: 1px solid var(--border-strong); padding: 36px; display: flex; flex-direction: column; justify-content: space-between; }
-    .bundle-tag { font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent-signal); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
-    .bundle-panel h2 { font-family: var(--font-serif); font-size: 2.2rem; font-weight: 500; line-height: 1.1; margin-bottom: 14px; }
-    .bundle-panel p { color: var(--text-secondary); font-size: 0.9rem; max-width: 500px; margin-bottom: 24px; }
-    .bundle-specs { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 28px; padding-top: 18px; border-top: 1px solid var(--border-hairline); }
-    .bundle-specs div { font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-primary); }
-    .bundle-specs div span { color: var(--accent-signal); margin-right: 8px; }
-    .featured-panel { background: var(--bg-surface); border: 1px solid var(--border-hairline); padding: 32px; display: flex; flex-direction: column; justify-content: space-between; }
+    /* PACK COMBINATO */
+    .pack-box {
+      background: linear-gradient(135deg, #17221c 0%, #101512 100%);
+      border: 1px solid var(--border-strong);
+      padding: 36px;
+      margin-bottom: 64px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
 
-    .manifesto-box { border-top: 1px solid var(--border-hairline); border-bottom: 1px solid var(--border-hairline); padding: 56px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
-    .manifesto-box h3 { font-family: var(--font-serif); font-size: 1.9rem; font-weight: 500; margin-bottom: 12px; }
+    .pack-info { max-width: 580px; }
+    .pack-tag { font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent-signal); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 8px; }
+    .pack-box h3 { font-family: var(--font-serif); font-size: 2rem; font-weight: 500; margin-bottom: 10px; }
+    .pack-box p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; }
+
+    .pack-cta { display: flex; align-items: center; gap: 20px; }
+
+    /* MANIFESTO & FOOTER */
+    .manifesto-box {
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 48px 0;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .manifesto-box h3 { font-family: var(--font-serif); font-size: 1.8rem; font-weight: 500; margin-bottom: 10px; }
     .manifesto-box p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.7; }
-    .care-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-content: center; }
-    .care-cell { background: var(--bg-surface); border: 1px solid var(--border-hairline); padding: 16px; }
-    .care-cell strong { display: block; font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-signal); margin-bottom: 6px; }
-    .care-cell span { font-size: 0.78rem; color: var(--text-secondary); line-height: 1.4; display: block; }
 
-    footer { padding: 36px 0 48px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim); }
+    .pillars { display: flex; flex-direction: column; gap: 12px; }
+    .pillar-item { background: var(--bg-surface); border: 1px solid var(--border-hairline); padding: 14px 16px; }
+    .pillar-item strong { font-family: var(--font-mono); font-size: 0.72rem; color: var(--accent-signal); display: block; margin-bottom: 3px; }
+    .pillar-item span { font-size: 0.8rem; color: var(--text-secondary); }
+
+    footer {
+      padding: 32px 0 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-dim);
+    }
+
     .footer-links { display: flex; gap: 20px; }
     .footer-links button { background: none; border: none; color: var(--text-secondary); font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; cursor: pointer; }
     .footer-links button:hover { color: var(--text-primary); }
 
+    /* LISTA PRIORITARIA LATERALE */
     .cart-backdrop { position: fixed; inset: 0; background: rgba(5, 7, 6, 0.78); backdrop-filter: blur(4px); z-index: 90; opacity: 0; pointer-events: none; transition: opacity 0.25s ease; }
     .cart-backdrop.open { opacity: 1; pointer-events: auto; }
 
@@ -360,7 +407,7 @@
     .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--text-primary); color: var(--bg-void); font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600; padding: 10px 18px; z-index: 120; opacity: 0; pointer-events: none; transition: all 0.25s ease; }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    dialog { background: var(--bg-surface); color: var(--text-primary); border: 1px solid var(--border-strong); max-width: 640px; width: 92%; margin: auto; padding: 32px; }
+    dialog { background: var(--bg-surface); color: var(--text-primary); border: 1px solid var(--border-strong); max-width: 560px; width: 92%; margin: auto; padding: 32px; }
     dialog::backdrop { background: rgba(5, 7, 6, 0.82); backdrop-filter: blur(4px); }
     dialog h3 { font-family: var(--font-serif); font-size: 1.8rem; font-weight: 500; margin-bottom: 12px; }
     dialog p { font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 16px; line-height: 1.6; }
@@ -368,26 +415,19 @@
     th, td { border: 1px solid var(--border-hairline); padding: 10px; text-align: left; }
     th { background: var(--bg-card); color: var(--accent-signal); }
 
-    @media (max-width: 960px) {
-      .catalog-grid { grid-template-columns: repeat(2, 1fr); }
-      .hero-grid, .system-section, .manifesto-box { grid-template-columns: 1fr; gap: 32px; }
-      .hero-specs { flex-direction: row; flex-wrap: wrap; gap: 28px; }
-    }
-
-    @media (max-width: 580px) {
-      .catalog-grid { grid-template-columns: 1fr; }
-      .care-grid { grid-template-columns: 1fr; }
-      .brand-sub, .telemetry-hide-mobile, .hide-xs { display: none; }
-      .hero { padding: 60px 0 52px; }
+    @media (max-width: 820px) {
+      .products-grid, .manifesto-box { grid-template-columns: 1fr; }
+      .brand-sub, .hide-mobile { display: none; }
+      .card-visual { height: 280px; }
     }
   </style>
 </head>
 <body>
 
-  <div class="telemetry-bar">
-    <div class="container telemetry-inner">
+  <div class="top-bar">
+    <div class="container top-bar-inner">
       <div><span class="status-dot"></span>Pre-Lancio Lotto n. 01 · Tiratura Numerata</div>
-      <div class="telemetry-hide-mobile">100% Made in Italy · Brescia / Alpi</div>
+      <div class="hide-mobile">100% Made in Italy · Brescia / Alpi</div>
       <div>Prenotazione Prioritaria Senza Impegno</div>
     </div>
   </div>
@@ -399,7 +439,7 @@
         <span class="brand-sub">Custodi dell'equilibrio naturale</span>
       </a>
       <div class="nav-actions">
-        <button class="btn-ghost hide-xs" onclick="openGuide()">Tabella Taglie</button>
+        <button class="btn-ghost hide-mobile" onclick="openGuide()">Misure Calze</button>
         <button class="btn-cart-trigger" onclick="toggleCart(true)">
           Lista Priorità <span class="cart-badge" id="cartCount">0</span>
         </button>
@@ -408,115 +448,69 @@
   </header>
 
   <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <div class="hero-kicker">Pre-Lancio Ufficiale · Lotto 01</div>
-        <h1>Ingegneria del silenzio <em>in campo &amp; quota.</em></h1>
-        <p class="hero-lead">
-          Referenze essenziali progettate in Italia per il contatto diretto con la pelle: termoregolazione in salita, protezione termica da fermo e controllo naturale degli odori. Prenota la tua taglia senza impegno.
-        </p>
-      </div>
-      <div class="hero-specs">
-        <div class="spec-item">
-          <span>Range Operativo</span>
-          <strong>-15°C / +10°C</strong>
-        </div>
-        <div class="spec-item">
-          <span>Filati Certificati</span>
-          <strong>Lana Merino 90% · Dryarn · Q-Skin</strong>
-        </div>
-        <div class="spec-item">
-          <span>Produzione</span>
-          <strong>Lotto 01 — 50 Capi / Modello</strong>
-        </div>
-      </div>
+    <div class="container">
+      <div class="hero-kicker">Lotto n. 01 · Edizione Limitata</div>
+      <h1>Ingegneria del silenzio <em>a partire dal piede.</em></h1>
+      <p class="hero-lead">
+        Calze tecniche progettate e lavorate in Italia per l'alta quota e l'appostamento: termoregolazione reale, rinforzi strutturali 3D e zero dispersione termica. Prenota la tua taglia senza alcun pagamento anticipato.
+      </p>
     </div>
   </section>
 
   <div class="container">
-    <div class="scenario-bar">
-      <div>
-        <span class="scenario-label">Configuratore Stratificazione</span>
-        <p class="scenario-hint" id="scenarioDesc">Seleziona la tua attività per evidenziare i capi calibrati per quel tipo di sforzo e temperatura.</p>
+    <main class="products-section">
+      <div class="section-head">
+        <h2>Referenze Lotto n. 01</h2>
+        <span>Tiratura 50 Paia / Modello</span>
       </div>
-      <div class="scenario-buttons">
-        <button class="scenario-btn active" data-scenario="none">Tutti i capi</button>
-        <button class="scenario-btn" data-scenario="appostamento">Appostamento Statico (-15°C / 0°C)</button>
-        <button class="scenario-btn" data-scenario="marcia">Marcia &amp; Dislivello (-5°C / +10°C)</button>
-      </div>
-    </div>
-
-    <div class="controls-bar">
-      <div class="filters" role="tablist">
-        <button class="filter-tab active" data-filter="all">Tutto il Lotto 01</button>
-        <button class="filter-tab" data-filter="contatto">01 · Contatto Piede</button>
-        <button class="filter-tab" data-filter="isolamento">02 · Strato Base Busto</button>
-      </div>
-      <div class="catalog-count" id="resultCounter">Caricamento catalogo...</div>
-    </div>
-
-    <main class="catalog-section">
-      <div class="catalog-grid" id="catalogGrid"></div>
+      <div class="products-grid" id="productsGrid"></div>
     </main>
 
-    <section class="system-section">
-      <div class="bundle-panel">
-        <div>
-          <div class="bundle-tag">Dotazione Completa Lotto 01 · Risparmio 14%</div>
-          <h2>Kit Base: Contatto Busto &amp; Piede</h2>
-          <p>
-            I tre capi fondamentali del Lotto n. 01 riuniti in un'unica dotazione: strato base 3D batteriostatico per il busto più entrambe le calze tecniche per coprire sia la marcia attiva che l'appostamento al gelo.
-          </p>
-          <div class="bundle-specs">
-            <div><span>+</span>1x Maglia Termica Lupetto 3D (Dryarn + Q-Skin)</div>
-            <div><span>+</span>1x Calza Termica Merino 90% (Appostamento)</div>
-            <div><span>+</span>1x Calza Termica Dinamica 3D (Marcia Attiva)</div>
-          </div>
-        </div>
-        <div class="action-row" style="border-top: 1px solid var(--border-hairline); padding-top: 20px;">
-          <div class="price-block">
-            <span>Prezzo Stimato Kit (3 Capi)</span>
-            <strong class="price" style="font-size: 1.3rem;">108,00 €</strong>
-          </div>
-          <button class="btn-acquire" style="padding: 12px 20px;" onclick="addBundleToCart()">+ Opziona il Kit</button>
-        </div>
+    <section class="pack-box">
+      <div class="pack-info">
+        <div class="pack-tag">Dotazione Completa · Risparmio Pre-Lancio</div>
+        <h3>Pack Doppio: Marcia &amp; Appostamento</h3>
+        <p>
+          Un paio di <strong>Calze Termiche Dinamiche</strong> per l'avvicinamento e la camminata attiva più un paio di <strong>Calze Merino 90%</strong> per le ore immobili al freddo.
+        </p>
       </div>
-
-      <div class="featured-panel" id="featuredPanel"></div>
+      <div class="pack-cta">
+        <div class="price-block">
+          <span>Prezzo Stimato Pack (2 Paia)</span>
+          <strong class="price" style="font-size: 1.35rem;">41,00 €</strong>
+        </div>
+        <button class="btn-acquire" style="padding: 14px 22px;" onclick="addPackToCart()">+ Opziona il Pack</button>
+      </div>
     </section>
 
     <section class="manifesto-box">
       <div>
-        <div class="hero-kicker" style="margin-bottom: 10px;">Filosofia Produttiva</div>
-        <h3>Perché partiamo da tre capi essenziali.</h3>
+        <div class="hero-kicker" style="margin-bottom: 10px;">Filosofia Atalanté</div>
+        <h3>Pochi capi essenziali, costruiti senza compromessi.</h3>
         <p>
-          In montagna e nel bosco la differenza la fa ciò che sta a diretto contatto con la pelle. Invece di proporre decine di capi superflui, Atalanté concentra il Lotto n. 01 su tre referenze lavorate in Italia con macchine seamless 3D: filati idrofobi che espellono il sudore e lana Merino certificata che trattiene il calore senza odori.
+          Quando i piedi si raffreddano o restano umidi, l'uscita finisce. Per questo il Lotto n. 01 di Atalanté parte dalle fondamenta: filati tecnici italiani ad alta densità, lavorazione anatomica senza cuciture fastidiose e colori studiati per fondersi con il sottobosco.
         </p>
       </div>
-      <div class="care-grid">
-        <div class="care-cell">
-          <strong>01 · ZERO IMPEGNO</strong>
-          <span>Opzioni la tua taglia ora e ricevi avviso privato appena il lotto è pronto.</span>
+      <div class="pillars">
+        <div class="pillar-item">
+          <strong>01 · PRENOTAZIONE SENZA IMPEGNO</strong>
+          <span>Blocchi la tua misura oggi e paghi solo quando il lotto è pronto.</span>
         </div>
-        <div class="care-cell">
-          <strong>02 · TIRATURA 50 PZ</strong>
-          <span>La lista prioritaria ha accesso 48 ore prima dell'apertura pubblica.</span>
-        </div>
-        <div class="care-cell">
-          <strong>03 · MADE IN ITALY</strong>
-          <span>Filati tecnici selezionati, lavorazione senza cuciture e rinforzi 3D.</span>
+        <div class="pillar-item">
+          <strong>02 · PRODUZIONE ITALIANA</strong>
+          <span>Filati certificati Lana Merino e Polipropilene lavorati in Lombardia.</span>
         </div>
       </div>
     </section>
 
     <footer>
       <div>
-        ATALANTÉ — CUSTODI DELL'EQUILIBRIO NATURALE · PROGETTO INDIPENDENTE · CONTATTO: +39 334 729 6969
+        ATALANTÉ — CUSTODI DELL'EQUILIBRIO NATURALE · CONTATTO: +39 334 729 6969
       </div>
       <div class="footer-links">
-        <button onclick="openGuide()">Guida Taglie</button>
+        <button onclick="openGuide()">Tabella Misure</button>
         <button onclick="openLegal('privacy')">Privacy (GDPR)</button>
-        <button onclick="openLegal('infoprelancio')">Come Funziona</button>
+        <button onclick="openLegal('info')">Come Funziona</button>
       </div>
     </footer>
   </div>
@@ -531,7 +525,7 @@
 
     <div class="priority-notice">
       <strong>Nessun pagamento richiesto oggi.</strong><br>
-      Inviando la tua selezione blocchi la prelazione sulle taglie scelte e verrai avvisato in anteprima alla consegna del Lotto n. 01.
+      Inviando la tua selezione blocchi la prelazione sulle misure scelte e verrai avvisato in anteprima alla consegna del Lotto n. 01.
     </div>
 
     <div class="cart-items" id="cartItemsContainer"></div>
@@ -545,31 +539,29 @@
       <div class="checkout-inputs">
         <input type="text" id="custName" placeholder="Nome e Cognome *" required>
         <input type="text" id="custContact" placeholder="Email o WhatsApp *" required>
-        <input type="text" id="custNotes" class="full" placeholder="Note (es. taglie preferite per il Kit)">
+        <input type="text" id="custNotes" class="full" placeholder="Note o taglia preferita per il Pack">
       </div>
 
       <button class="btn-reserve" onclick="submitReservation()">Conferma Prelazione Gratuita →</button>
     </div>
   </aside>
 
-  <div class="toast" id="toastMsg">Capo aggiunto alla lista priorità</div>
+  <div class="toast" id="toastMsg">Aggiunto alla lista priorità</div>
 
   <dialog id="guideModal">
-    <h3>Tabella Taglie &amp; Stratificazione</h3>
-    <p>Vestibilità tecnica aderente progettata per lavorare a diretto contatto con la pelle senza creare pieghe sotto gli spallacci o gli strati esterni.</p>
+    <h3>Tabella Taglie Calze Tecniche</h3>
+    <p>Vestibilità anatomica aderente con fascia elastica stabilizzante sul collo del piede per evitare torsioni nello scarpone.</p>
     <table>
       <thead>
         <tr>
-          <th>Taglia</th>
-          <th>Torace (cm)</th>
-          <th>Vita / Bacino (cm)</th>
-          <th>Altezza (cm)</th>
+          <th>Taglia EU</th>
+          <th>Lunghezza Piede (cm)</th>
         </tr>
       </thead>
       <tbody>
-        <tr><td><strong>S/M</strong></td><td>90 – 101</td><td>78 – 89</td><td>168 – 180</td></tr>
-        <tr><td><strong>L/XL</strong></td><td>102 – 114</td><td>90 – 102</td><td>179 – 190</td></tr>
-        <tr><td><strong>XXL/XXXL</strong></td><td>115 – 126</td><td>103 – 115</td><td>185 – 196</td></tr>
+        <tr><td><strong>35 – 38</strong></td><td>22,0 – 24,5 cm</td></tr>
+        <tr><td><strong>39 – 42</strong></td><td>25,0 – 27,5 cm</td></tr>
+        <tr><td><strong>43 – 46</strong></td><td>28,0 – 30,5 cm</td></tr>
       </tbody>
     </table>
     <button class="btn-ghost" onclick="document.getElementById('guideModal').close()">Chiudi Scheda</button>
@@ -583,44 +575,21 @@
 
   <script>
     const BRAND_WHATSAPP = "393347296969";
+    const sockSvg = '<svg viewBox="0 0 64 64"><path d="M24 8h16v24c0 5-2 9-6 12l-9 6c-4 3-10 1-12-3s-1-9 3-12l8-6V8z"/><path d="M24 15h16M14 43c3 2 6 5 7 9"/></svg>';
 
-    const scenarios = {
-      none: {
-        desc: "Seleziona la tua attività per evidenziare i capi calibrati per quel tipo di sforzo e temperatura.",
-        ids: []
-      },
-      appostamento: {
-        desc: "Appostamento Statico (-15°C / 0°C): Calza Merino 90% ad alto potere isolante abbinata alla Maglia Termica Lupetto 3D per trattenere il calore corporeo da fermo.",
-        ids: ["calza-merino", "calze-pesanti", "maglia-tactical", "maglia-pesante"]
-      },
-      marcia: {
-        desc: "Marcia & Dislivello (-5°C / +10°C): Calza Dinamica Thermostat + Maglia 3D in Dryarn per espellere rapidamente il sudore ed evitare il raffreddamento in sosta.",
-        ids: ["calza-dinamica", "calze-leggere", "maglia-tactical", "maglia-leggera"]
-      }
-    };
-
-    let activeScenario = "none";
-    let activeCategory = "all";
-
-    const svgs = {
-      sock: '<svg viewBox="0 0 64 64"><path d="M24 8h16v24c0 5-2 9-6 12l-9 6c-4 3-10 1-12-3s-1-9 3-12l8-6V8z"/><path d="M24 15h16M14 43c3 2 6 5 7 9"/></svg>',
-      shirt: '<svg viewBox="0 0 64 64"><path d="M22 11l-13 8 5 12 8-4v26h20V27l8 4 5-12-13-8c-3 4-7 6-10 6s-7-2-10-6z"/><path d="M22 19v34M42 19v34"/></svg>'
-    };
-
-    let catalog = [];
+    let products = [];
     const state = {};
-    let cart = JSON.parse(localStorage.getItem("atalante_priority_v1") || "[]");
+    let cart = JSON.parse(localStorage.getItem("atalante_priority_v2") || "[]");
 
-    function getItemColors(item) {
+    function getColors(item) {
       if (item.colors && Array.isArray(item.colors) && item.colors.length > 0) {
         return item.colors;
       }
-      const list = [];
-      list.push({ name: "Verde Muschio", hex: "#283b2f", image: item.image_muschio || "" });
+      const fallback = [{ name: "Verde Muschio", hex: "#283b2f", image: item.image_muschio || "" }];
       if (item.image_rame && item.image_rame.trim() !== "") {
-        list.push({ name: "Rame / Nero", hex: "#b85627", image: item.image_rame });
+        fallback.push({ name: "Rame / Nero", hex: "#b85627", image: item.image_rame });
       }
-      return list;
+      return fallback;
     }
 
     function formatEur(num) {
@@ -635,24 +604,24 @@
     }
 
     function saveCart() {
-      localStorage.setItem("atalante_priority_v1", JSON.stringify(cart));
+      localStorage.setItem("atalante_priority_v2", JSON.stringify(cart));
       renderCart();
     }
 
-    function getVisualMarkup(item, colorObj) {
+    function getVisual(colorObj) {
       if (colorObj && colorObj.image && colorObj.image.trim() !== "") {
-        return '<img class="product-photo" src="' + colorObj.image + '" alt="' + item.title + ' - ' + colorObj.name + '">';
+        return '<img class="product-photo" src="' + colorObj.image + '" alt="' + colorObj.name + '">';
       }
-      return svgs[item.icon] || svgs.shirt;
+      return sockSvg;
     }
 
     window.addToCart = function(id) {
-      const item = catalog.find(function(x) { return x.id === id; });
+      const item = products.find(function(x) { return x.id === id; });
       if (!item || item.sold_out) return;
       const sel = state[id];
-      const colors = getItemColors(item);
-      const colorObj = colors[sel.colorIdx] || colors[0];
-      const key = id + "_" + colorObj.name + "_" + sel.size;
+      const colors = getColors(item);
+      const cObj = colors[sel.colorIdx] || colors[0];
+      const key = id + "_" + cObj.name + "_" + sel.size;
       const existing = cart.find(function(c) { return c.key === key; });
 
       if (existing) {
@@ -660,31 +629,29 @@
       } else {
         cart.push({
           key: key,
-          id: item.id,
           title: item.title,
-          tone: colorObj.name,
+          tone: cObj.name,
           size: sel.size,
           price: Number(item.price),
           qty: 1
         });
       }
       saveCart();
-      showToast("+ Opzionato: " + item.title + " (" + colorObj.name + " · " + sel.size + ")");
+      showToast("+ Opzionato: " + item.title + " (" + cObj.name + " · " + sel.size + ")");
     };
 
-    window.addBundleToCart = function() {
-      const key = "kit_base_lotto_01";
+    window.addPackToCart = function() {
+      const key = "pack_doppio_lotto_01";
       const existing = cart.find(function(c) { return c.key === key; });
       if (existing) {
         existing.qty += 1;
       } else {
         cart.push({
           key: key,
-          id: "kit-base",
-          title: "Kit Base Lotto 01 (Maglia + 2 Paia Calze)",
+          title: "Pack Doppio (Dinamica + Merino 90%)",
           tone: "Verde Muschio",
-          size: "Taglie da indicare",
-          price: 108,
+          size: "Taglia da indicare",
+          price: 41,
           qty: 1
         });
       }
@@ -696,9 +663,7 @@
       const idx = cart.findIndex(function(c) { return c.key === key; });
       if (idx === -1) return;
       cart[idx].qty += delta;
-      if (cart[idx].qty <= 0) {
-        cart.splice(idx, 1);
-      }
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
       saveCart();
     };
 
@@ -716,7 +681,7 @@
       countBadge.textContent = totalQty;
 
       if (cart.length === 0) {
-        container.innerHTML = '<div class="cart-empty">Nessun capo opzionato nella lista priorità.</div>';
+        container.innerHTML = '<div class="cart-empty">Nessun modello opzionato nella lista priorità.</div>';
         footer.style.display = "none";
         return;
       }
@@ -726,7 +691,7 @@
         return '<div class="cart-item">' +
           '<div class="cart-item-info">' +
             '<h4>' + c.title + '</h4>' +
-            '<div class="cart-item-meta">Tinta: ' + c.tone + ' · Tg: ' + c.size + ' · ' + formatEur(c.price) + '</div>' +
+            '<div class="cart-item-meta">' + c.tone + ' · Tg: ' + c.size + ' · ' + formatEur(c.price) + '</div>' +
           '</div>' +
           '<div class="cart-item-controls">' +
             '<button class="qty-btn" onclick="changeQty(\'' + c.key + '\', -1)">-</button>' +
@@ -751,42 +716,27 @@
       }
 
       const lines = cart.map(function(c) {
-        return "- " + c.qty + "x " + c.title + " [" + c.tone.toUpperCase() + " / Tg. " + c.size + "]";
+        return "- " + c.qty + "x " + c.title + " [" + c.tone + " / Tg. " + c.size + "]";
       }).join("\n");
 
-      const message = "LISTA PRIORITÀ ATALANTÉ — LOTTO N. 01\n\nNome: " + name + "\nRecapito: " + contact + "\n" + (notes ? "Note: " + notes + "\n" : "") + "\nCapi opzionati (senza impegno):\n" + lines + "\n\nVorrei essere avvisato in anteprima all'apertura delle vendite.";
+      const message = "LISTA PRIORITÀ ATALANTÉ — LOTTO N. 01\n\nNome: " + name + "\nRecapito: " + contact + "\n" + (notes ? "Note: " + notes + "\n" : "") + "\nModelli opzionati (senza impegno):\n" + lines + "\n\nVorrei essere avvisato in anteprima all'apertura delle vendite.";
 
       window.open("https://wa.me" + BRAND_WHATSAPP + "?text=" + encodeURIComponent(message), "_blank");
     };
 
-    const gridEl = document.getElementById("catalogGrid");
-    const counterEl = document.getElementById("resultCounter");
+    function renderProducts() {
+      const grid = document.getElementById("productsGrid");
+      grid.innerHTML = "";
 
-    function renderGrid() {
-      gridEl.innerHTML = "";
-      const list = catalog.filter(function(item) {
-        if (activeCategory === "all") return true;
-        return item.cat === activeCategory;
-      });
-
-      const recIds = scenarios[activeScenario].ids;
-      counterEl.textContent = "Visualizzati: " + list.length + " modell" + (list.length === 1 ? "o" : "i");
-
-      list.forEach(function(item) {
+      products.forEach(function(item) {
         const s = state[item.id];
-        const colors = getItemColors(item);
+        const colors = getColors(item);
         const curColor = colors[s.colorIdx] || colors[0];
+        const sizes = item.sizes && item.sizes.length ? item.sizes : ["35-38", "39-42", "43-46"];
 
-        const sizes = item.sizes && item.sizes.length ? item.sizes : ["Unica"];
-        let sizeUI = "";
-        if (sizes.length > 1) {
-          const opts = sizes.map(function(sz) {
-            return '<option value="' + sz + '"' + (s.size === sz ? ' selected' : '') + '>TG. ' + sz + '</option>';
-          }).join("");
-          sizeUI = '<select class="size-dropdown" aria-label="Taglia" onchange="updateSize(\'' + item.id + '\', this.value)">' + opts + '</select>';
-        } else {
-          sizeUI = '<span class="size-fixed">Taglia Unica</span>';
-        }
+        const sizeOpts = sizes.map(function(sz) {
+          return '<option value="' + sz + '"' + (s.size === sz ? ' selected' : '') + '>TG. ' + sz + '</option>';
+        }).join("");
 
         let colorUI = "";
         if (colors.length > 1) {
@@ -802,34 +752,22 @@
           ? '<button class="btn-acquire" disabled>Esaurito</button>'
           : '<button class="btn-acquire" onclick="addToCart(\'' + item.id + '\')">+ Prenota Priorità</button>';
 
-        const isRec = activeScenario !== "none" && recIds.indexOf(item.id) !== -1;
-        const isDimmed = activeScenario !== "none" && !isRec;
-
-        const techBlock = (item.composition || item.origin)
-          ? '<div class="tech-sheet">' +
-              (item.composition ? '<strong>' + item.composition + '</strong>' : '') +
-              (item.origin ? '<span>' + item.origin + '</span>' : '') +
-            '</div>'
-          : '';
-
         const card = document.createElement("article");
-        card.className = "card" + (isRec ? " recommended" : "") + (isDimmed ? " dimmed" : "");
+        card.className = "card";
         card.innerHTML =
           '<div class="card-visual" id="vis-' + item.id + '">' +
-            '<span class="badge-top-left">' + (item.weight || '') + '</span>' +
-            '<span class="badge-top-right">' + (item.temp || '') + '</span>' +
-            getVisualMarkup(item, curColor) +
-            (isRec ? '<div class="rec-ribbon">Consigliato per Scenario</div>' : '') +
+            '<span class="badge-origin">100% Made in Italy</span>' +
+            getVisual(curColor) +
           '</div>' +
           '<div class="card-body">' +
-            '<div class="card-layer">' + (item.layer || '') + '</div>' +
+            '<div class="card-sub">' + (item.subtitle || item.layer || '') + '</div>' +
             '<h3 class="card-title">' + item.title + '</h3>' +
             '<p class="card-desc">' + (item.desc || '') + '</p>' +
-            techBlock +
+            (item.composition ? '<div class="composition-box">' + item.composition + '</div>' : '') +
             '<div class="card-footer">' +
               '<div class="selectors">' +
                 colorUI +
-                sizeUI +
+                '<select class="size-dropdown" aria-label="Taglia" onchange="updateSize(\'' + item.id + '\', this.value)">' + sizeOpts + '</select>' +
               '</div>' +
               '<div class="action-row">' +
                 '<div class="price-block"><span>Prezzo lancio</span><strong class="price">' + formatEur(item.price) + '</strong></div>' +
@@ -837,90 +775,31 @@
               '</div>' +
             '</div>' +
           '</div>';
-        gridEl.appendChild(card);
+        grid.appendChild(card);
       });
     }
 
-    window.updateColor = function(id, colorIdx) {
-      state[id].colorIdx = colorIdx;
-      const item = catalog.find(function(x) { return x.id === id; });
-      const colors = getItemColors(item);
-      const curColor = colors[colorIdx] || colors[0];
+    window.updateColor = function(id, idx) {
+      state[id].colorIdx = idx;
+      const item = products.find(function(x) { return x.id === id; });
+      const colors = getColors(item);
+      const curColor = colors[idx] || colors[0];
       const vis = document.getElementById("vis-" + id);
       const tname = document.getElementById("tname-" + id);
 
       if (vis) {
-        const isRec = activeScenario !== "none" && scenarios[activeScenario].ids.indexOf(id) !== -1;
-        vis.innerHTML =
-          '<span class="badge-top-left">' + (item.weight || '') + '</span>' +
-          '<span class="badge-top-right">' + (item.temp || '') + '</span>' +
-          getVisualMarkup(item, curColor) +
-          (isRec ? '<div class="rec-ribbon">Consigliato per Scenario</div>' : '');
+        vis.innerHTML = '<span class="badge-origin">100% Made in Italy</span>' + getVisual(curColor);
       }
       if (tname) tname.textContent = curColor.name;
 
       const card = vis.closest(".card");
-      card.querySelectorAll(".swatch").forEach(function(btn, idx) {
-        btn.classList.toggle("active", idx === colorIdx);
+      card.querySelectorAll(".swatch").forEach(function(btn, i) {
+        btn.classList.toggle("active", i === idx);
       });
     };
 
     window.updateSize = function(id, sz) {
       state[id].size = sz;
-    };
-
-    document.querySelectorAll(".filter-tab").forEach(function(btn) {
-      btn.addEventListener("click", function() {
-        document.querySelectorAll(".filter-tab").forEach(function(b) { b.classList.remove("active"); });
-        btn.classList.add("active");
-        activeCategory = btn.dataset.filter;
-        renderGrid();
-      });
-    });
-
-    document.querySelectorAll(".scenario-btn").forEach(function(btn) {
-      btn.addEventListener("click", function() {
-        document.querySelectorAll(".scenario-btn").forEach(function(b) { b.classList.remove("active"); });
-        btn.classList.add("active");
-        activeScenario = btn.dataset.scenario;
-        document.getElementById("scenarioDesc").textContent = scenarios[activeScenario].desc;
-        renderGrid();
-      });
-    });
-
-    let curSpot = 0;
-
-    function renderSpotlight() {
-      if (!catalog.length) return;
-      const p = catalog[curSpot % catalog.length];
-      const panel = document.getElementById("featuredPanel");
-      const btnHTML = p.sold_out
-        ? '<button class="btn-acquire" disabled>Esaurito</button>'
-        : '<button class="btn-acquire" onclick="addToCart(\'' + p.id + '\')">+ Prenota Priorità</button>';
-
-      panel.innerHTML =
-        '<div>' +
-          '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">' +
-            '<span class="bundle-tag" style="margin:0;">Focus Tecnico · Lotto 01</span>' +
-            '<button class="btn-ghost" style="padding:4px 10px; font-size:0.66rem;" onclick="cycleSpotlight()">Prossimo →</button>' +
-          '</div>' +
-          '<h3 style="font-family:var(--font-serif); font-size:1.75rem; font-weight:500; margin-bottom:10px;">' + p.title + '</h3>' +
-          '<p style="font-size:0.86rem; color:var(--text-secondary); margin-bottom:14px;">' + (p.desc || '') + '</p>' +
-          (p.composition ? '<p style="font-family:var(--font-mono); font-size:0.7rem; color:var(--text-primary); margin-bottom:16px;">' + p.composition + '</p>' : '') +
-          '<div style="display:flex; gap:10px; flex-wrap:wrap; font-family:var(--font-mono); font-size:0.68rem; color:var(--text-primary);">' +
-            '<span style="border:1px solid var(--border-strong); padding:4px 8px;">' + (p.weight || '') + '</span>' +
-            '<span style="border:1px solid var(--border-strong); padding:4px 8px;">' + (p.temp || '') + '</span>' +
-          '</div>' +
-        '</div>' +
-        '<div class="action-row" style="border-top:1px solid var(--border-hairline); padding-top:18px; margin-top:24px;">' +
-          '<div class="price-block"><span>Prezzo lancio</span><strong class="price" style="font-size:1.15rem;">' + formatEur(p.price) + '</strong></div>' +
-          btnHTML +
-        '</div>';
-    }
-
-    window.cycleSpotlight = function() {
-      curSpot = (curSpot + 1) % catalog.length;
-      renderSpotlight();
     };
 
     window.openGuide = function() {
@@ -930,11 +809,11 @@
     const legals = {
       privacy: {
         title: "Informativa Privacy (Art. 13 Reg. UE 2016/679)",
-        text: "Titolare del trattamento: Hicham Bensaid — Progetto Atalanté (contatto: +39 334 729 6969). I dati conferiti volontariamente tramite la lista prioritaria (nome, recapito email/WhatsApp, taglie selezionate) sono trattati esclusivamente per ricontattarti all'apertura del Lotto n. 01. Il sito non utilizza cookie di profilazione né strumenti di tracciamento pubblicitario. Puoi richiedere in qualsiasi momento la cancellazione dei tuoi dati scrivendo al recapito indicato."
+        text: "Titolare del trattamento: Hicham Bensaid — Progetto Atalanté (contatto: +39 334 729 6969). I dati conferiti volontariamente tramite la lista prioritaria (nome, recapito email/WhatsApp, taglie selezionate) sono trattati esclusivamente per ricontattarti all'apertura del Lotto n. 01. Il sito non utilizza cookie di profilazione né strumenti di tracciamento pubblicitario."
       },
-      infoprelancio: {
+      info: {
         title: "Come funziona il Pre-Lancio Lotto n. 01",
-        text: "Atalanté produce in tirature numerate da 50 capi per modello. L'iscrizione alla lista prioritaria è gratuita, non comporta alcun pagamento anticipato né alcun obbligo di acquisto, e ti garantisce l'avviso riservato 48 ore prima della messa in vendita ufficiale."
+        text: "Atalanté produce in piccole tirature numerate da 50 paia per modello. L'iscrizione alla lista prioritaria è gratuita, senza impegno di acquisto, e ti garantisce l'avviso riservato 48 ore prima dell'apertura al pubblico."
       }
     };
 
@@ -947,17 +826,16 @@
     fetch("data/products.json")
       .then(function(res) { return res.json(); })
       .then(function(data) {
-        catalog = data.items || [];
-        catalog.forEach(function(item) {
-          const sizes = item.sizes && item.sizes.length ? item.sizes : ["Unica"];
+        products = data.items || [];
+        products.forEach(function(item) {
+          const sizes = item.sizes && item.sizes.length ? item.sizes : ["35-38", "39-42", "43-46"];
           state[item.id] = { colorIdx: 0, size: sizes[0] };
         });
-        renderGrid();
-        renderSpotlight();
+        renderProducts();
         renderCart();
       })
       .catch(function() {
-        counterEl.textContent = "Errore caricamento data/products.json";
+        document.getElementById("productsGrid").innerHTML = "<p>Errore nel caricamento di data/products.json</p>";
       });
   </script>
 </body>
