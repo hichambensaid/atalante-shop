@@ -3,8 +3,8 @@ media:
   output: images
 
 content:
-  - name: catalog
-    label: Catalogo Lotto 01
+  - name: products
+    label: I Miei Prodotti
     path: data/products.json
     type: file
     fields:
@@ -17,40 +17,24 @@ content:
             summary: "{fields.title} — {fields.price}€"
         fields:
           - name: id
-            label: Codice ID
+            label: Codice ID (es. calza-dinamica)
             type: string
             required: true
           - name: title
-            label: Nome Capo
+            label: Nome Prodotto
             type: string
             required: true
-          - name: cat
-            label: Categoria
-            type: select
-            options:
-              values:
-                - value: contatto
-                  label: 01 - Contatto Piede
-                - value: isolamento
-                  label: 02 - Strato Base Busto
-          - name: layer
-            label: Sottotitolo Tecnico
-            type: string
-          - name: weight
-            label: Costruzione / Spessore
-            type: string
-          - name: temp
-            label: Range Temperatura
+          - name: subtitle
+            label: Sottotitolo Breve (es. Uso Dinamico · -5°C / +10°C)
             type: string
           - name: composition
             label: Composizione Filati
             type: string
-          - name: origin
-            label: Origine Produzione
-            type: string
-            default: 100% Made in Italy
+          - name: desc
+            label: Descrizione
+            type: text
           - name: price
-            label: Prezzo Euro
+            label: Prezzo (€)
             type: number
             required: true
           - name: colors
@@ -66,24 +50,12 @@ content:
                 type: string
                 required: true
               - name: hex
-                label: Colore Pallino (es. #283b2f o #181818)
+                label: Colore Pallino (es. #283b2f)
                 type: string
                 default: "#283b2f"
               - name: image
-                label: Foto di questo colore
+                label: Foto Prodotto
                 type: image
-          - name: icon
-            label: Icona di riserva (se non carichi foto)
-            type: select
-            options:
-              values:
-                - value: sock
-                  label: Calza
-                - value: shirt
-                  label: Maglia
-          - name: desc
-            label: Descrizione Tecnica
-            type: text
           - name: sizes
             label: Taglie Disponibili
             type: string
