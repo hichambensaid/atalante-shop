@@ -39,14 +39,13 @@
       font-family: var(--font-sans);
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
-      background-image: radial-gradient(circle at 50% 0%, rgba(34, 52, 41, 0.35) 0%, transparent 60%);
     }
 
     .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
 
     .telemetry-bar {
       border-bottom: 1px solid var(--border-hairline);
-      background: rgba(11, 14, 12, 0.9);
+      background: rgba(11, 14, 12, 0.95);
       font-family: var(--font-mono);
       font-size: 0.68rem;
       letter-spacing: 0.08em;
@@ -71,7 +70,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(11, 14, 12, 0.88);
+      background: rgba(11, 14, 12, 0.85);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-hairline);
@@ -119,27 +118,90 @@
     .cart-badge { background: var(--accent-signal); color: #fff; font-size: 0.68rem; padding: 1px 6px; border-radius: 2px; }
     .btn-cart-trigger:hover .cart-badge { background: var(--bg-void); }
 
-    .hero { padding: 76px 0 64px; border-bottom: 1px solid var(--border-hairline); position: relative; overflow: hidden; }
-
-    .topo-bg {
-      position: absolute;
-      inset: 0;
-      opacity: 0.14;
-      pointer-events: none;
-      background-image: url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://w3.org d='M0 120 Q 150 60 300 130 T 600 100 M0 220 Q 180 150 320 240 T 600 200 M0 320 Q 140 280 290 340 T 600 310 M0 420 Q 200 370 350 440 T 600 410 M0 520 Q 160 470 310 530 T 600 500' fill='none' stroke='%23eef2ef' stroke-width='1'/%3E%3C/svg%3E");
+    /* HERO CON SFONDO FOTOGRAFICO ATMOSFERICO */
+    .hero {
+      padding: 96px 0 84px;
+      border-bottom: 1px solid var(--border-hairline);
+      position: relative;
+      overflow: hidden;
+      background-image:
+        linear-gradient(to bottom, rgba(11, 14, 12, 0.62) 0%, rgba(11, 14, 12, 0.84) 65%, var(--bg-void) 100%),
+        radial-gradient(circle at 75% 30%, rgba(28, 46, 35, 0.35), transparent 60%),
+        url('https://unsplash.com');
+      background-size: cover;
+      background-position: center 35%;
     }
 
     .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 48px; align-items: end; position: relative; z-index: 2; }
     .hero-kicker { font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent-signal); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
     .hero-kicker::before { content: ""; width: 28px; height: 1px; background: var(--accent-signal); }
-    .hero h1 { font-family: var(--font-serif); font-size: clamp(3rem, 6.5vw, 5.2rem); font-weight: 500; line-height: 0.98; letter-spacing: -0.01em; margin-bottom: 24px; }
-    .hero h1 em { font-style: italic; color: var(--text-secondary); }
-    .hero-lead { font-size: 1.05rem; color: var(--text-secondary); max-width: 560px; line-height: 1.65; }
-    .hero-specs { border-left: 1px solid var(--border-strong); padding-left: 24px; display: flex; flex-direction: column; gap: 18px; }
-    .spec-item span { display: block; font-family: var(--font-mono); font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-dim); margin-bottom: 2px; }
+    .hero h1 { font-family: var(--font-serif); font-size: clamp(3rem, 6.5vw, 5.2rem); font-weight: 500; line-height: 0.98; letter-spacing: -0.01em; margin-bottom: 24px; text-shadow: 0 4px 24px rgba(0,0,0,0.65); }
+    .hero h1 em { font-style: italic; color: #c7d2cb; }
+    .hero-lead { font-size: 1.05rem; color: #ced6d1; max-width: 560px; line-height: 1.65; text-shadow: 0 2px 12px rgba(0,0,0,0.75); }
+    .hero-specs { background: rgba(11, 14, 12, 0.65); backdrop-filter: blur(8px); border: 1px solid var(--border-hairline); border-left: 2px solid var(--accent-signal); padding: 20px 24px; display: flex; flex-direction: column; gap: 16px; }
+    .spec-item span { display: block; font-family: var(--font-mono); font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary); margin-bottom: 2px; }
     .spec-item strong { font-family: var(--font-mono); font-size: 0.88rem; font-weight: 500; color: var(--text-primary); }
 
-    .controls-bar { padding: 28px 0; border-bottom: 1px solid var(--border-hairline); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    /* SELETTORE SCENARIO INTERATTIVO */
+    .scenario-bar {
+      margin-top: 32px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .scenario-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-signal);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .scenario-hint {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      max-width: 480px;
+    }
+
+    .scenario-buttons {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .scenario-btn {
+      background: var(--bg-void);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 9px 14px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .scenario-btn:hover {
+      border-color: var(--text-primary);
+      color: var(--text-primary);
+    }
+
+    .scenario-btn.active {
+      background: var(--accent-signal);
+      border-color: var(--accent-signal);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* FILTRI CATEGORIA */
+    .controls-bar { padding: 24px 0; border-bottom: 1px solid var(--border-hairline); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
     .filters { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
     .filters::-webkit-scrollbar { display: none; }
 
@@ -161,7 +223,8 @@
     .filter-tab.active { background: var(--text-primary); color: var(--bg-void); border-color: var(--text-primary); font-weight: 600; }
     .catalog-count { font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em; }
 
-    .catalog-section { padding: 40px 0 64px; }
+    /* CATALOGO */
+    .catalog-section { padding: 36px 0 64px; }
     .catalog-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 
     .card {
@@ -170,10 +233,41 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+      transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease, opacity 0.25s ease;
+      position: relative;
     }
 
     .card:hover { transform: translateY(-3px); border-color: var(--border-strong); background: var(--bg-card-hover); }
+
+    .card.recommended {
+      border-color: var(--accent-signal);
+      box-shadow: 0 0 24px rgba(217, 93, 36, 0.14);
+    }
+
+    .card.dimmed {
+      opacity: 0.42;
+    }
+
+    .card.dimmed:hover {
+      opacity: 0.9;
+    }
+
+    .rec-ribbon {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--accent-signal);
+      color: #fff;
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 3px 0;
+      z-index: 4;
+    }
 
     .card-visual {
       height: 210px;
@@ -257,7 +351,7 @@
     .footer-links button { background: none; border: none; color: var(--text-secondary); font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; cursor: pointer; }
     .footer-links button:hover { color: var(--text-primary); }
 
-    /* LISTA PRIORITARIA LATERALE (DRAWER) */
+    /* LISTA PRIORITARIA LATERALE */
     .cart-backdrop { position: fixed; inset: 0; background: rgba(5, 7, 6, 0.78); backdrop-filter: blur(4px); z-index: 90; opacity: 0; pointer-events: none; transition: opacity 0.25s ease; }
     .cart-backdrop.open { opacity: 1; pointer-events: auto; }
 
@@ -310,14 +404,14 @@
     @media (max-width: 1024px) {
       .catalog-grid { grid-template-columns: repeat(2, 1fr); }
       .hero-grid, .system-section, .manifesto-box { grid-template-columns: 1fr; gap: 32px; }
-      .hero-specs { border-left: none; border-top: 1px solid var(--border-strong); padding-left: 0; padding-top: 20px; flex-direction: row; flex-wrap: wrap; gap: 28px; }
+      .hero-specs { flex-direction: row; flex-wrap: wrap; gap: 28px; }
     }
 
     @media (max-width: 560px) {
       .catalog-grid { grid-template-columns: 1fr; }
       .bundle-specs, .care-grid { grid-template-columns: 1fr; }
       .brand-sub, .telemetry-hide-mobile, .hide-xs { display: none; }
-      .hero { padding: 52px 0 48px; }
+      .hero { padding: 60px 0 52px; }
     }
   </style>
 </head>
@@ -347,7 +441,6 @@
   </header>
 
   <section class="hero">
-    <div class="topo-bg"></div>
     <div class="container hero-grid">
       <div>
         <div class="hero-kicker">Pre-Lancio Ufficiale · Lotto 01</div>
@@ -374,6 +467,20 @@
   </section>
 
   <div class="container">
+    <!-- CONFIGURATORE INTERATTIVO SCENARIO OPERATIVO -->
+    <div class="scenario-bar">
+      <div>
+        <span class="scenario-label">Configuratore Stratificazione</span>
+        <p class="scenario-hint" id="scenarioDesc">Seleziona le tue condizioni d'uso per evidenziare i capi calibrati per quel clima.</p>
+      </div>
+      <div class="scenario-buttons">
+        <button class="scenario-btn active" data-scenario="none">Tutti i capi</button>
+        <button class="scenario-btn" data-scenario="appostamento">Appostamento (-12°C / 0°C)</button>
+        <button class="scenario-btn" data-scenario="marcia">Progressione &amp; Salita (0°C / +12°C)</button>
+        <button class="scenario-btn" data-scenario="cresta">Quota &amp; Vento (-10°C / +2°C)</button>
+      </div>
+    </div>
+
     <div class="controls-bar">
       <div class="filters" role="tablist">
         <button class="filter-tab active" data-filter="all">Tutti i capi</button>
@@ -517,6 +624,28 @@
 
   <script>
     const BRAND_WHATSAPP = "393347296969";
+
+    const scenarios = {
+      none: {
+        desc: "Seleziona le tue condizioni d'uso per evidenziare i capi calibrati per quel clima.",
+        ids: []
+      },
+      appostamento: {
+        desc: "Appostamento Statico (-12°C / 0°C): massima ritenzione termica da fermo con strati pesanti garzati e pile silenzioso antifruscio.",
+        ids: ["calze-pesanti", "maglia-pesante", "calzamaglia-pesante", "pile-silenzioso", "sottoguanti", "balaclava"]
+      },
+      marcia: {
+        desc: "Progressione & Salita (0°C / +12°C): grammature leggere ad asciugatura rapida e mezza zip per scaricare l'umidità sotto sforzo.",
+        ids: ["calze-leggere", "maglia-leggera", "micropile", "scaldacollo"]
+      },
+      cresta: {
+        desc: "Quota & Vento (-10°C / +2°C): protezione totale delle estremità esposte e isolamento intermedio contro il vento gelido.",
+        ids: ["calze-pesanti", "maglia-pesante", "pile-silenzioso", "cuffia-quota", "balaclava", "sottoguanti"]
+      }
+    };
+
+    let activeScenario = "none";
+    let activeCategory = "all";
 
     const svgs = {
       sock: '<svg viewBox="0 0 64 64"><path d="M24 8h16v24c0 5-2 9-6 12l-9 6c-4 3-10 1-12-3s-1-9 3-12l8-6V8z"/><path d="M24 15h16M14 43c3 2 6 5 7 9"/></svg>',
@@ -671,15 +800,15 @@
     const gridEl = document.getElementById("catalogGrid");
     const counterEl = document.getElementById("resultCounter");
 
-    function renderGrid(filter) {
-      filter = filter || "all";
+    function renderGrid() {
       gridEl.innerHTML = "";
       const list = catalog.filter(function(item) {
-        if (filter === "all") return true;
-        if (filter === "kit") return ["maglia-pesante", "calzamaglia-pesante", "pile-silenzioso", "calze-pesanti", "sottoguanti", "balaclava"].indexOf(item.id) !== -1;
-        return item.cat === filter;
+        if (activeCategory === "all") return true;
+        if (activeCategory === "kit") return ["maglia-pesante", "calzamaglia-pesante", "pile-silenzioso", "calze-pesanti", "sottoguanti", "balaclava"].indexOf(item.id) !== -1;
+        return item.cat === activeCategory;
       });
 
+      const recIds = scenarios[activeScenario].ids;
       counterEl.textContent = "Visualizzati: " + list.length + " modell" + (list.length === 1 ? "o" : "i");
 
       list.forEach(function(item) {
@@ -699,13 +828,17 @@
           ? '<button class="btn-acquire" disabled>Esaurito</button>'
           : '<button class="btn-acquire" onclick="addToCart(\'' + item.id + '\')">+ Prenota Priorità</button>';
 
+        const isRec = activeScenario !== "none" && recIds.indexOf(item.id) !== -1;
+        const isDimmed = activeScenario !== "none" && !isRec;
+
         const card = document.createElement("article");
-        card.className = "card";
+        card.className = "card" + (isRec ? " recommended" : "") + (isDimmed ? " dimmed" : "");
         card.innerHTML =
           '<div class="card-visual" data-tone="' + s.tone + '" id="vis-' + item.id + '">' +
             '<span class="badge-top-left">' + (item.weight || '') + '</span>' +
             '<span class="badge-top-right">' + (item.temp || '') + '</span>' +
             getVisualMarkup(item, s.tone) +
+            (isRec ? '<div class="rec-ribbon">Consigliato per Scenario</div>' : '') +
           '</div>' +
           '<div class="card-body">' +
             '<div class="card-layer">' + (item.layer || '') + '</div>' +
@@ -737,11 +870,13 @@
       const tname = document.getElementById("tname-" + id);
 
       if (vis) {
+        const isRec = activeScenario !== "none" && scenarios[activeScenario].ids.indexOf(id) !== -1;
         vis.setAttribute("data-tone", tone);
         vis.innerHTML =
           '<span class="badge-top-left">' + (item.weight || '') + '</span>' +
           '<span class="badge-top-right">' + (item.temp || '') + '</span>' +
-          getVisualMarkup(item, tone);
+          getVisualMarkup(item, tone) +
+          (isRec ? '<div class="rec-ribbon">Consigliato per Scenario</div>' : '');
       }
       if (tname) tname.textContent = tone;
 
@@ -759,7 +894,18 @@
       btn.addEventListener("click", function() {
         document.querySelectorAll(".filter-tab").forEach(function(b) { b.classList.remove("active"); });
         btn.classList.add("active");
-        renderGrid(btn.dataset.filter);
+        activeCategory = btn.dataset.filter;
+        renderGrid();
+      });
+    });
+
+    document.querySelectorAll(".scenario-btn").forEach(function(btn) {
+      btn.addEventListener("click", function() {
+        document.querySelectorAll(".scenario-btn").forEach(function(b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        activeScenario = btn.dataset.scenario;
+        document.getElementById("scenarioDesc").textContent = scenarios[activeScenario].desc;
+        renderGrid();
       });
     });
 
@@ -826,7 +972,7 @@
           const sizes = item.sizes && item.sizes.length ? item.sizes : ["Unica"];
           state[item.id] = { tone: "muschio", size: sizes[0] };
         });
-        renderGrid("all");
+        renderGrid();
         renderSpotlight();
         renderCart();
       })
