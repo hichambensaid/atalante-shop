@@ -11,7 +11,10 @@ content:
       - name: items
         label: Prodotti in Vetrina
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title} — {fields.price}€"
         fields:
           - name: id
             label: Codice ID
@@ -27,20 +30,25 @@ content:
             options:
               values:
                 - value: contatto
-                  label: 01 - Contatto
+                  label: 01 - Contatto Piede
                 - value: isolamento
-                  label: 02 - Isolamento
-                - value: accessori
-                  label: 03 - Estremita
+                  label: 02 - Strato Base Busto
           - name: layer
             label: Sottotitolo Tecnico
             type: string
           - name: weight
-            label: Grammatura
+            label: Costruzione / Spessore
             type: string
           - name: temp
             label: Range Temperatura
             type: string
+          - name: composition
+            label: Composizione Filati
+            type: string
+          - name: origin
+            label: Origine Produzione
+            type: string
+            default: 100% Made in Italy
           - name: price
             label: Prezzo Euro
             type: number
@@ -49,7 +57,7 @@ content:
             label: Foto Verde Muschio
             type: image
           - name: image_rame
-            label: Foto Rame Anodizzato
+            label: Foto Rame / Nero
             type: image
           - name: icon
             label: Icona di riserva
@@ -60,18 +68,6 @@ content:
                   label: Calza
                 - value: shirt
                   label: Maglia
-                - value: leggings
-                  label: Calzamaglia
-                - value: fleece
-                  label: Pile
-                - value: beanie
-                  label: Cuffia
-                - value: neck
-                  label: Scaldacollo
-                - value: gloves
-                  label: Guanti
-                - value: balaclava
-                  label: Balaclava
           - name: desc
             label: Descrizione Tecnica
             type: text
