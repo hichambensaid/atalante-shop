@@ -27,6 +27,13 @@
       "composition": "90% LANA MERINO 6% X-DRY (PP) 4% ELASTANE",
       "desc": "Spugna merino ad alta densità su tallone e pianta per appostamento statico sotto zero.\nTemperatura di lavoro -20/+5",
       "price": 28,
+      "colors": [
+        {
+          "name": "Verde Militare",
+          "hex": "Verdone",
+          "image": "images/download.jpg"
+        }
+      ],
       "sizes": [
         "39-42",
         "43-46"
