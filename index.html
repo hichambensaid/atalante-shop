@@ -23,8 +23,6 @@
       --text-dim: #647068;
       --accent-signal: #d95d24;
       --accent-signal-hover: #e86b32;
-      --swatch-moss: #283b2f;
-      --swatch-copper: #b85627;
       --font-serif: 'Cormorant Garamond', Georgia, serif;
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
@@ -118,7 +116,6 @@
     .cart-badge { background: var(--accent-signal); color: #fff; font-size: 0.68rem; padding: 1px 6px; border-radius: 2px; }
     .btn-cart-trigger:hover .cart-badge { background: var(--bg-void); }
 
-    /* HERO CON SFONDO FOTOGRAFICO ATMOSFERICO */
     .hero {
       padding: 96px 0 84px;
       border-bottom: 1px solid var(--border-hairline);
@@ -142,7 +139,6 @@
     .spec-item span { display: block; font-family: var(--font-mono); font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary); margin-bottom: 2px; }
     .spec-item strong { font-family: var(--font-mono); font-size: 0.88rem; font-weight: 500; color: var(--text-primary); }
 
-    /* SELETTORE SCENARIO INTERATTIVO */
     .scenario-bar {
       margin-top: 32px;
       background: var(--bg-surface);
@@ -155,27 +151,9 @@
       gap: 16px;
     }
 
-    .scenario-label {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--accent-signal);
-      display: block;
-      margin-bottom: 4px;
-    }
-
-    .scenario-hint {
-      font-size: 0.84rem;
-      color: var(--text-secondary);
-      max-width: 480px;
-    }
-
-    .scenario-buttons {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .scenario-label { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-signal); display: block; margin-bottom: 4px; }
+    .scenario-hint { font-size: 0.84rem; color: var(--text-secondary); max-width: 480px; }
+    .scenario-buttons { display: flex; gap: 8px; flex-wrap: wrap; }
 
     .scenario-btn {
       background: var(--bg-void);
@@ -188,19 +166,9 @@
       transition: all 0.2s ease;
     }
 
-    .scenario-btn:hover {
-      border-color: var(--text-primary);
-      color: var(--text-primary);
-    }
+    .scenario-btn:hover { border-color: var(--text-primary); color: var(--text-primary); }
+    .scenario-btn.active { background: var(--accent-signal); border-color: var(--accent-signal); color: #fff; font-weight: 600; }
 
-    .scenario-btn.active {
-      background: var(--accent-signal);
-      border-color: var(--accent-signal);
-      color: #fff;
-      font-weight: 600;
-    }
-
-    /* FILTRI CATEGORIA */
     .controls-bar { padding: 24px 0; border-bottom: 1px solid var(--border-hairline); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
     .filters { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
     .filters::-webkit-scrollbar { display: none; }
@@ -223,7 +191,6 @@
     .filter-tab.active { background: var(--text-primary); color: var(--bg-void); border-color: var(--text-primary); font-weight: 600; }
     .catalog-count { font-family: var(--font-mono); font-size: 0.72rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 0.08em; }
 
-    /* CATALOGO A 3 COLONNE PIENE */
     .catalog-section { padding: 36px 0 64px; }
     .catalog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 
@@ -238,19 +205,9 @@
     }
 
     .card:hover { transform: translateY(-3px); border-color: var(--border-strong); background: var(--bg-card-hover); }
-
-    .card.recommended {
-      border-color: var(--accent-signal);
-      box-shadow: 0 0 24px rgba(217, 93, 36, 0.14);
-    }
-
-    .card.dimmed {
-      opacity: 0.42;
-    }
-
-    .card.dimmed:hover {
-      opacity: 0.9;
-    }
+    .card.recommended { border-color: var(--accent-signal); box-shadow: 0 0 24px rgba(217, 93, 36, 0.14); }
+    .card.dimmed { opacity: 0.42; }
+    .card.dimmed:hover { opacity: 0.9; }
 
     .rec-ribbon {
       position: absolute;
@@ -270,18 +227,17 @@
     }
 
     .card-visual {
-      height: 230px;
+      height: 240px;
       position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
       border-bottom: 1px solid var(--border-hairline);
       overflow: hidden;
-      transition: background 0.35s ease;
+      background: radial-gradient(circle at 50% 45%, rgba(44, 68, 53, 0.55) 0%, rgba(18, 23, 20, 0.95) 85%);
+      color: #c5d4ca;
     }
 
-    .card-visual[data-tone="muschio"] { background: radial-gradient(circle at 50% 45%, rgba(44, 68, 53, 0.55) 0%, rgba(18, 23, 20, 0.95) 85%); color: #c5d4ca; }
-    .card-visual[data-tone="rame"] { background: radial-gradient(circle at 50% 45%, rgba(168, 76, 34, 0.45) 0%, rgba(18, 23, 20, 0.95) 85%); color: #ebb59b; }
     .card-visual::before { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(238, 242, 239, 0.06); pointer-events: none; z-index: 2; }
     .card-visual svg { width: 82px; height: 82px; stroke: currentColor; fill: none; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; z-index: 1; transition: transform 0.3s ease; }
     .card-visual img.product-photo { width: 100%; height: 100%; object-fit: cover; z-index: 1; transition: transform 0.35s ease; }
@@ -306,20 +262,14 @@
       color: var(--text-secondary);
     }
 
-    .tech-sheet strong {
-      color: var(--text-primary);
-      display: block;
-      margin-bottom: 3px;
-    }
-
+    .tech-sheet strong { color: var(--text-primary); display: block; margin-bottom: 3px; }
     .card-footer { margin-top: auto; }
 
-    .selectors { display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border-hairline); }
-    .color-group { display: flex; align-items: center; gap: 8px; }
-    .swatch { width: 16px; height: 16px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.2); cursor: pointer; padding: 0; }
-    .swatch.muschio { background-color: var(--swatch-moss); }
-    .swatch.rame { background-color: var(--swatch-copper); }
+    .selectors { display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border-hairline); gap: 8px; }
+    .color-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .swatch { width: 16px; height: 16px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.28); cursor: pointer; padding: 0; }
     .swatch.active { outline: 1.5px solid var(--text-primary); outline-offset: 3px; }
+    .swatch-dot-static { width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.28); display: inline-block; }
     .tone-name { font-family: var(--font-mono); font-size: 0.68rem; text-transform: uppercase; color: var(--text-secondary); }
     .size-dropdown { background: var(--bg-void); border: 1px solid var(--border-strong); color: var(--text-primary); font-family: var(--font-mono); font-size: 0.7rem; padding: 4px 8px; cursor: pointer; }
     .size-fixed { font-family: var(--font-mono); font-size: 0.68rem; color: var(--text-dim); text-transform: uppercase; }
@@ -369,7 +319,6 @@
     .footer-links button { background: none; border: none; color: var(--text-secondary); font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; cursor: pointer; }
     .footer-links button:hover { color: var(--text-primary); }
 
-    /* LISTA PRIORITARIA LATERALE */
     .cart-backdrop { position: fixed; inset: 0; background: rgba(5, 7, 6, 0.78); backdrop-filter: blur(4px); z-index: 90; opacity: 0; pointer-events: none; transition: opacity 0.25s ease; }
     .cart-backdrop.open { opacity: 1; pointer-events: auto; }
 
@@ -464,7 +413,7 @@
         <div class="hero-kicker">Pre-Lancio Ufficiale · Lotto 01</div>
         <h1>Ingegneria del silenzio <em>in campo &amp; quota.</em></h1>
         <p class="hero-lead">
-          Tre referenze essenziali progettate in Italia per il contatto diretto con la pelle: termoregolazione in salita, protezione termica da fermo e controllo naturale degli odori. Prenota la tua taglia senza impegno.
+          Referenze essenziali progettate in Italia per il contatto diretto con la pelle: termoregolazione in salita, protezione termica da fermo e controllo naturale degli odori. Prenota la tua taglia senza impegno.
         </p>
       </div>
       <div class="hero-specs">
@@ -485,7 +434,6 @@
   </section>
 
   <div class="container">
-    <!-- CONFIGURATORE INTERATTIVO SCENARIO OPERATIVO -->
     <div class="scenario-bar">
       <div>
         <span class="scenario-label">Configuratore Stratificazione</span>
@@ -500,9 +448,9 @@
 
     <div class="controls-bar">
       <div class="filters" role="tablist">
-        <button class="filter-tab active" data-filter="all">Tutto il Lotto 01 [03]</button>
-        <button class="filter-tab" data-filter="contatto">01 · Contatto Piede [02]</button>
-        <button class="filter-tab" data-filter="isolamento">02 · Strato Base Busto [01]</button>
+        <button class="filter-tab active" data-filter="all">Tutto il Lotto 01</button>
+        <button class="filter-tab" data-filter="contatto">01 · Contatto Piede</button>
+        <button class="filter-tab" data-filter="isolamento">02 · Strato Base Busto</button>
       </div>
       <div class="catalog-count" id="resultCounter">Caricamento catalogo...</div>
     </div>
@@ -643,11 +591,11 @@
       },
       appostamento: {
         desc: "Appostamento Statico (-15°C / 0°C): Calza Merino 90% ad alto potere isolante abbinata alla Maglia Termica Lupetto 3D per trattenere il calore corporeo da fermo.",
-        ids: ["calza-merino", "maglia-tactical"]
+        ids: ["calza-merino", "calze-pesanti", "maglia-tactical", "maglia-pesante"]
       },
       marcia: {
         desc: "Marcia & Dislivello (-5°C / +10°C): Calza Dinamica Thermostat + Maglia 3D in Dryarn per espellere rapidamente il sudore ed evitare il raffreddamento in sosta.",
-        ids: ["calza-dinamica", "maglia-tactical"]
+        ids: ["calza-dinamica", "calze-leggere", "maglia-tactical", "maglia-leggera"]
       }
     };
 
@@ -662,6 +610,18 @@
     let catalog = [];
     const state = {};
     let cart = JSON.parse(localStorage.getItem("atalante_priority_v1") || "[]");
+
+    function getItemColors(item) {
+      if (item.colors && Array.isArray(item.colors) && item.colors.length > 0) {
+        return item.colors;
+      }
+      const list = [];
+      list.push({ name: "Verde Muschio", hex: "#283b2f", image: item.image_muschio || "" });
+      if (item.image_rame && item.image_rame.trim() !== "") {
+        list.push({ name: "Rame / Nero", hex: "#b85627", image: item.image_rame });
+      }
+      return list;
+    }
 
     function formatEur(num) {
       return Number(num).toFixed(2).replace(".", ",") + " €";
@@ -679,10 +639,9 @@
       renderCart();
     }
 
-    function getVisualMarkup(item, tone) {
-      const photo = tone === "rame" ? item.image_rame : item.image_muschio;
-      if (photo && photo.trim() !== "") {
-        return '<img class="product-photo" src="' + photo + '" alt="' + item.title + '">';
+    function getVisualMarkup(item, colorObj) {
+      if (colorObj && colorObj.image && colorObj.image.trim() !== "") {
+        return '<img class="product-photo" src="' + colorObj.image + '" alt="' + item.title + ' - ' + colorObj.name + '">';
       }
       return svgs[item.icon] || svgs.shirt;
     }
@@ -691,7 +650,9 @@
       const item = catalog.find(function(x) { return x.id === id; });
       if (!item || item.sold_out) return;
       const sel = state[id];
-      const key = id + "_" + sel.tone + "_" + sel.size;
+      const colors = getItemColors(item);
+      const colorObj = colors[sel.colorIdx] || colors[0];
+      const key = id + "_" + colorObj.name + "_" + sel.size;
       const existing = cart.find(function(c) { return c.key === key; });
 
       if (existing) {
@@ -701,14 +662,14 @@
           key: key,
           id: item.id,
           title: item.title,
-          tone: sel.tone,
+          tone: colorObj.name,
           size: sel.size,
           price: Number(item.price),
           qty: 1
         });
       }
       saveCart();
-      showToast("+ Opzionato: " + item.title + " (" + sel.tone.toUpperCase() + " · " + sel.size + ")");
+      showToast("+ Opzionato: " + item.title + " (" + colorObj.name + " · " + sel.size + ")");
     };
 
     window.addBundleToCart = function() {
@@ -721,7 +682,7 @@
           key: key,
           id: "kit-base",
           title: "Kit Base Lotto 01 (Maglia + 2 Paia Calze)",
-          tone: "muschio",
+          tone: "Verde Muschio",
           size: "Taglie da indicare",
           price: 108,
           qty: 1
@@ -813,6 +774,9 @@
 
       list.forEach(function(item) {
         const s = state[item.id];
+        const colors = getItemColors(item);
+        const curColor = colors[s.colorIdx] || colors[0];
+
         const sizes = item.sizes && item.sizes.length ? item.sizes : ["Unica"];
         let sizeUI = "";
         if (sizes.length > 1) {
@@ -822,6 +786,16 @@
           sizeUI = '<select class="size-dropdown" aria-label="Taglia" onchange="updateSize(\'' + item.id + '\', this.value)">' + opts + '</select>';
         } else {
           sizeUI = '<span class="size-fixed">Taglia Unica</span>';
+        }
+
+        let colorUI = "";
+        if (colors.length > 1) {
+          const swatches = colors.map(function(c, idx) {
+            return '<button class="swatch' + (idx === s.colorIdx ? ' active' : '') + '" style="background-color:' + (c.hex || '#283b2f') + ';" onclick="updateColor(\'' + item.id + '\', ' + idx + ')" title="' + c.name + '"></button>';
+          }).join("");
+          colorUI = '<div class="color-group">' + swatches + '<span class="tone-name" id="tname-' + item.id + '">' + curColor.name + '</span></div>';
+        } else {
+          colorUI = '<div class="color-group"><span class="swatch-dot-static" style="background-color:' + (curColor.hex || '#283b2f') + ';"></span><span class="tone-name">' + curColor.name + '</span></div>';
         }
 
         const btnHTML = item.sold_out
@@ -841,10 +815,10 @@
         const card = document.createElement("article");
         card.className = "card" + (isRec ? " recommended" : "") + (isDimmed ? " dimmed" : "");
         card.innerHTML =
-          '<div class="card-visual" data-tone="' + s.tone + '" id="vis-' + item.id + '">' +
+          '<div class="card-visual" id="vis-' + item.id + '">' +
             '<span class="badge-top-left">' + (item.weight || '') + '</span>' +
             '<span class="badge-top-right">' + (item.temp || '') + '</span>' +
-            getVisualMarkup(item, s.tone) +
+            getVisualMarkup(item, curColor) +
             (isRec ? '<div class="rec-ribbon">Consigliato per Scenario</div>' : '') +
           '</div>' +
           '<div class="card-body">' +
@@ -854,11 +828,7 @@
             techBlock +
             '<div class="card-footer">' +
               '<div class="selectors">' +
-                '<div class="color-group">' +
-                  '<button class="swatch muschio' + (s.tone === 'muschio' ? ' active' : '') + '" onclick="updateTone(\'' + item.id + '\', \'muschio\')" title="Verde Muschio"></button>' +
-                  '<button class="swatch rame' + (s.tone === 'rame' ? ' active' : '') + '" onclick="updateTone(\'' + item.id + '\', \'rame\')" title="Rame / Nero"></button>' +
-                  '<span class="tone-name" id="tname-' + item.id + '">' + s.tone + '</span>' +
-                '</div>' +
+                colorUI +
                 sizeUI +
               '</div>' +
               '<div class="action-row">' +
@@ -871,26 +841,27 @@
       });
     }
 
-    window.updateTone = function(id, tone) {
-      state[id].tone = tone;
+    window.updateColor = function(id, colorIdx) {
+      state[id].colorIdx = colorIdx;
       const item = catalog.find(function(x) { return x.id === id; });
+      const colors = getItemColors(item);
+      const curColor = colors[colorIdx] || colors[0];
       const vis = document.getElementById("vis-" + id);
       const tname = document.getElementById("tname-" + id);
 
       if (vis) {
         const isRec = activeScenario !== "none" && scenarios[activeScenario].ids.indexOf(id) !== -1;
-        vis.setAttribute("data-tone", tone);
         vis.innerHTML =
           '<span class="badge-top-left">' + (item.weight || '') + '</span>' +
           '<span class="badge-top-right">' + (item.temp || '') + '</span>' +
-          getVisualMarkup(item, tone) +
+          getVisualMarkup(item, curColor) +
           (isRec ? '<div class="rec-ribbon">Consigliato per Scenario</div>' : '');
       }
-      if (tname) tname.textContent = tone;
+      if (tname) tname.textContent = curColor.name;
 
       const card = vis.closest(".card");
-      card.querySelectorAll(".swatch").forEach(function(btn) {
-        btn.classList.toggle("active", btn.classList.contains(tone));
+      card.querySelectorAll(".swatch").forEach(function(btn, idx) {
+        btn.classList.toggle("active", idx === colorIdx);
       });
     };
 
@@ -979,7 +950,7 @@
         catalog = data.items || [];
         catalog.forEach(function(item) {
           const sizes = item.sizes && item.sizes.length ? item.sizes : ["Unica"];
-          state[item.id] = { tone: "muschio", size: sizes[0] };
+          state[item.id] = { colorIdx: 0, size: sizes[0] };
         });
         renderGrid();
         renderSpotlight();
