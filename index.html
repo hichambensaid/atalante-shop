@@ -302,7 +302,7 @@
     dialog { background: var(--bg-surface); color: var(--text-primary); border: 1px solid var(--border-strong); max-width: 640px; width: 92%; margin: auto; padding: 32px; }
     dialog::backdrop { background: rgba(5, 7, 6, 0.82); backdrop-filter: blur(4px); }
     dialog h3 { font-family: var(--font-serif); font-size: 1.8rem; font-weight: 500; margin-bottom: 12px; }
-    dialog p { font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 18px; }
+    dialog p { font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 16px; line-height: 1.6; }
     table { width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 0.75rem; margin-bottom: 20px; }
     th, td { border: 1px solid var(--border-hairline); padding: 10px; text-align: left; }
     th { background: var(--bg-card); color: var(--accent-signal); }
@@ -448,7 +448,7 @@
       </div>
       <div class="footer-links">
         <button onclick="openGuide()">Guida Taglie</button>
-        <button onclick="openLegal('privacy')">Privacy</button>
+        <button onclick="openLegal('privacy')">Privacy (GDPR)</button>
         <button onclick="openLegal('infoprelancio')">Come Funziona</button>
       </div>
     </footer>
@@ -803,12 +803,12 @@
 
     const legals = {
       privacy: {
-        title: "Informativa Privacy",
-        text: "I dati forniti nella lista prioritaria sono utilizzati esclusivamente da Atalanté per avvisarti al momento della disponibilità del Lotto n. 01 e non vengono ceduti a terzi."
+        title: "Informativa Privacy (Art. 13 Reg. UE 2016/679)",
+        text: "Titolare del trattamento: Hicham Bensaid — Progetto Atalanté (contatto: +39 334 729 6969). I dati conferiti volontariamente tramite la lista prioritaria (nome, recapito email/WhatsApp, taglie selezionate) sono trattati esclusivamente per ricontattarti all'apertura del Lotto n. 01. Il sito non utilizza cookie di profilazione né strumenti di tracciamento pubblicitario. Puoi richiedere in qualsiasi momento la cancellazione dei tuoi dati scrivendo al recapito indicato."
       },
       infoprelancio: {
         title: "Come funziona il Pre-Lancio Lotto n. 01",
-        text: "Atalanté produce in tirature numerate da 50 capi per modello. La prenotazione nella lista prioritaria è gratuita e senza obbligo di acquisto: ti garantisce l'accesso riservato 48 ore prima dell'apertura al pubblico."
+        text: "Atalanté produce in tirature numerate da 50 capi per modello. L'iscrizione alla lista prioritaria è gratuita, non comporta alcun pagamento anticipato né alcun obbligo di acquisto, e ti garantisce l'avviso riservato 48 ore prima della messa in vendita ufficiale."
       }
     };
 
