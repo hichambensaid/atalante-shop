@@ -1,0 +1,53 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: catalog
+    label: Catalogo Lotto 01
+    path: data/products.json
+    type: file
+    fields:
+      - name: items
+        label: Prodotti in Vetrina
+        type: object
+        list: true
+        fields:
+          - { name: id, label: Codice ID (es. calze-pesanti), type: string, required: true }
+          - { name: title, label: Nome Capo, type: string, required: true }
+          - name: cat
+            label: Categoria
+            type: select
+            required: true
+            options:
+              values:
+                - { value: contatto, label: "01 · Contatto" }
+                - { value: isolamento, label: "02 · Isolamento" }
+                - { value: accessori, label: "03 · Estremità" }
+          - { name: layer, label: Sottotitolo Tecnico, type: string }
+          - { name: weight, label: Grammatura (es. 280 GSM), type: string }
+          - { name: temp, label: Range Temperatura (es. -12°C / +2°C), type: string }
+          - name: price, label: Prezzo (€), type: number, required: true }
+          - { name: image_muschio, label: Foto Verde Muschio, type: image }
+          - { name: image_rame, label: Foto Rame Anodizzato, type: image }
+          - name: icon
+            label: Icona di riserva (se non carichi foto)
+            type: select
+            options:
+              values:
+                - { value: sock, label: Calza }
+                - { value: shirt, label: Maglia }
+                - { value: leggings, label: Calzamaglia }
+                - { value: fleece, label: Pile }
+                - { value: beanie, label: Cuffia }
+                - { value: neck, label: Scaldacollo }
+                - { value: gloves, label: Guanti }
+                - { value: balaclava, label: Balaclava }
+          - { name: desc, label: Descrizione Tecnica, type: text }
+          - name: sizes
+            label: Taglie Disponibili
+            type: select
+            options:
+              multiple: true
+              values: ["Unica", "39-42", "43-46", "S/M", "L/XL", "S", "M", "L", "XL"]
+          - { name: sold_out, label: Esaurito (Sold Out), type: boolean, default: false }
