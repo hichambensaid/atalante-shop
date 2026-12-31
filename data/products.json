@@ -79,6 +79,25 @@
         "XXL/XXXL"
       ],
       "sold_out": false
+    },
+    {
+      "id": "Scaldacollo",
+      "title": "Scaldacollo",
+      "subtitle": "Tubolare multiuso sottile e versatile. Grazie alle sue molteplici caratteristiche si adatta a tutti gli sport all’aria aperta.",
+      "composition": "80% X-PRO (PA) 12% X-DRY (PP) 8% ELASTANE",
+      "desc": "\n\nCaratteristiche principali:\n• Traspirazione massima (5/5): Favorisce la rapida espulsione dell'umidità verso l'esterno, mantenendo la pelle sempre asciutta e protetta.\n• Elevata termoregolazione (4/5): Trattiene il calore necessario per riparare dall'aria fredda senza surriscaldare.\n• Vestibilità Regular: Taglio comodo, morbido ed elastico che avvolge il collo senza stringere.\n• Design tubolare multiuso: Compatto, leggero e facile da riporre in tasca quando non viene utilizzato.\n\nIdeale per:\nCaccia, trekking, alpinismo, sci, trail running e tutte le attività outdoor in condizioni climatiche variabili.",
+      "price": 11.5,
+      "colors": [
+        {
+          "name": "Verde Militare",
+          "hex": "Verde militare",
+          "image": "images/download-1.jpg"
+        }
+      ],
+      "sizes": [
+        "UNICA"
+      ],
+      "sold_out": false
     }
   ]
 }
